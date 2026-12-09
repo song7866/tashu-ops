@@ -1,0 +1,92 @@
+[
+  {
+    "path": "modeling/required_stock_model.py",
+    "bytes": 29286,
+    "sha256": "6d57c5429b123a32ecdaefcd25e11667f4cc7a75d0fbeea8d46307d8469edd09"
+  },
+  {
+    "path": "tests/test_required_stock_model.py",
+    "bytes": 4715,
+    "sha256": "a54927f9e7928e32ea8d626b9a9deac5b1e412176c934245088a710b022dd1b4"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/summary.json",
+    "bytes": 36915,
+    "sha256": "e2a778868c752f0f8b5525933bcb5cad49e0080940b8c4fbe9950455ef596ee4"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/ablation.json",
+    "bytes": 7647,
+    "sha256": "a489943cc137a5d8cc3da1740984d32ecee610189e73dd9468af6f7d8f81ce2d"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/metadata.json",
+    "bytes": 4279,
+    "sha256": "d3a688b66d8e5946bf3f46f5d2fe4886b2a48a5f2d937ca401f28e30ee2f4b69"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/metrics.csv",
+    "bytes": 8197,
+    "sha256": "a8a1f910c89ffa34cb8b7c4bf859efdb178867701aaf4394b8493d380bb11307"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/ablation_without_holiday_calendar.joblib",
+    "bytes": 279591,
+    "sha256": "6812329523878aa1560eb7ad0b253e9d0be463e57af6737d151bfb34d698b60f"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/README.md",
+    "bytes": 4462,
+    "sha256": "c61d0363a9ac5b6176c387e5435b0e6c4f9fb6c37bb11fc8d2db10647dc47319"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/rebalance_geometry.json",
+    "bytes": 50288,
+    "sha256": "e6bdf30e0f277bbe034b5d2dcca2759dd50fe97f59e197ad26c2371dc19d8222"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/heldout_predictions.parquet",
+    "bytes": 3821212,
+    "sha256": "c89137dc2014ea00474e656919fd57502470b7e3d77234937145eb553351ee00"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/decision_metrics.csv",
+    "bytes": 2842,
+    "sha256": "86728d7e5dcb9c23161f57f8f068869f547e4bbafd62969e0158adab8d09c815"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/ablation.csv",
+    "bytes": 2904,
+    "sha256": "83ba313cf9e144e55cf33af419649e057b3ac687ba0340c63255425ea6dbb49d"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/validation.json",
+    "bytes": 786,
+    "sha256": "3eb1507d5fc8b40b8c8b91ffe00cba6aae6b850bcbd2f4b4c0a49c1dc6e9a5be"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/ablation_without_weather.joblib",
+    "bytes": 253415,
+    "sha256": "9d317368db06ea4de05684642b15b6d6b3bc0a6d742b5f3fff2b07921c6d57f3"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/runtime_parity.json",
+    "bytes": 324,
+    "sha256": "bdfbee1184f16fde56507095be27b11c8894224e67d96df565379c6c1304f31b"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/h60/selected.joblib",
+    "bytes": 1848989,
+    "sha256": "34e064e8ff4cabdb6252b8ce17bf620ec0565ccc1c75b4aafe143c2d80d3d549"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/h90/selected.joblib",
+    "bytes": 2044673,
+    "sha256": "0f79e17d6764e6c0c2c400744a001918a3ac0889e6f63f78e9e5556058172875"
+  },
+  {
+    "path": "modeling/runs/required_stock_v1/h30/selected.joblib",
+    "bytes": 1842845,
+    "sha256": "3e9a318b071ab11bde7476ac811fa255af18b8f1cf3f18f2211e43c48cdf0a4c"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "evaluation": "Chronological last-month holdout, profiles fitted using strictly earlier bins; exact-weekday profiles with >=12 samples only.",
+  "train_end_exclusive": "2026-03-01T00:00:00",
+  "test_start_inclusive": "2026-03-01T00:00:00",
+  "test_end_exclusive": "2026-04-01T00:00:00",
+  "service_quantile": 0.8,
+  "horizons": {
+    "30": {
+      "rows": 820012,
+      "dynamic": {
+        "empirical_requirement_covered_fraction": 0.9152097774178914,
+        "mean_target_stock": 0.5210813988087979,
+        "mean_requirement_shortfall": 0.1160873255513334,
+        "mean_requirement_surplus": 0.31122715277337404
+      },
+      "fixed6": {
+        "empirical_requirement_covered_fraction": 0.9972146749071965,
+        "mean_target_stock": 6.0,
+        "mean_requirement_shortfall": 0.014280278825187924,
+        "mean_requirement_surplus": 5.68833870723843
+      },
+      "equal_budget_proportional_diagnostic": {
+        "empirical_requirement_covered_fraction": 0.9496348833919503,
+        "mean_target_stock": 6.0,
+        "mean_requirement_shortfall": 0.06033326341565733,
+        "mean_requirement_surplus": 5.7343916918289
+      }
+    },
+    "60": {
+      "rows": 818683,
+      "dynamic": {
+        "empirical_requirement_covered_fraction": 0.8984564233042582,
+        "mean_target_stock": 0.813781402569737,
+        "mean_requirement_shortfall": 0.14957193443616149,
+        "mean_requirement_surplus": 0.45935972775787454
+      },
+      "fixed6": {
+        "empirical_requirement_covered_fraction": 0.994445957715013,
+        "mean_target_stock": 6.0,
+        "mean_requirement_shortfall": 0.02595021516264537,
+        "mean_requirement_surplus": 5.521956605914621
+      },
+      "equal_budget_proportional_diagnostic": {
+        "empirical_requirement_covered_fraction": 0.9529622576748266,
+        "mean_target_stock": 6.0,
+        "mean_requirement_shortfall": 0.05700497017771225,
+        "mean_requirement_surplus": 5.5530113609296885
+      }
+    },
+    "90": {
+      "rows": 817354,
+      "dynamic": {
+        "empirical_requirement_covered_fraction": 0.888726304636669,
+        "mean_target_stock": 1.0256571815883937,
+        "mean_requirement_shortfall": 0.17374601457875047,
+        "mean_requirement_surplus": 0.5589096034276458
+      },
+      "fixed6": {
+        "empirical_requirement_covered_fraction": 0.9914492374173247,
+        "mean_target_stock": 6.0,
+        "mean_requirement_shortfall": 0.03887177404160254,
+        "mean_requirement_surplus": 5.398378181302104
+      },
+      "equal_budget_proportional_diagnostic": {
+        "empirical_requirement_covered_fraction": 0.956216033689197,
+        "mean_target_stock": 6.0,
+        "mean_requirement_shortfall": 0.054295935420882506,
+        "mean_requirement_surplus": 5.413802342681384
+      }
+    }
+  },
+  "interpretation": "Inventory requirement coverage and stock burden on observed-trip traces, not measured service or causal rebalancing benefit.",
+  "equal_budget_diagnostic": "At each valid origin, allocate fixed6's total inventory in proportion to fitted q80 targets with integer largest remainder; all-zero weights use uniform6. No station capacity, routes, truck limits or optimality claim.",
+  "artifact_bytes": 7747017
+}

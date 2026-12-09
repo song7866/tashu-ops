@@ -1,0 +1,231 @@
+{
+  "site": "http://3.38.226.183/api/assistant",
+  "started": "2026-12-06T17:00:00+09:00",
+  "scope": "운영 문서 정답 ID 6문항. 순서 변경은 첨부 시연용 작업안 입력. 재고·예측 숫자·답변 정확성과 별도.",
+  "label_sha256": "e6bd5b2c413fe4f91a47c611b039aa1a7030aa7ae38366813cd584167c5db16c",
+  "results": [
+    {
+      "id": "O19",
+      "question": "청림학사 대여소 기본 보충이 왜 5대야?",
+      "mode": "chat",
+      "gold": [
+        "ops_replenishment"
+      ],
+      "ranked": [
+        "ops_replenishment",
+        "tashu_station_api",
+        "ops_event_adjustment"
+      ],
+      "metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        }
+      },
+      "status": 200,
+      "seconds": 7.14,
+      "source_links": [
+        "/operation-guide#ops_replenishment",
+        "/operation-guide#tashu_station_api",
+        "/operation-guide#ops_event_adjustment"
+      ]
+    },
+    {
+      "id": "O21",
+      "question": "대전역 재고 8대인데 몇 대를 남겨야 돼?",
+      "mode": "chat",
+      "gold": [
+        "ops_retention"
+      ],
+      "ranked": [
+        "ops_retention",
+        "ops_snapshot",
+        "ops_replenishment"
+      ],
+      "metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        }
+      },
+      "status": 200,
+      "seconds": 2.308,
+      "source_links": [
+        "/operation-guide#ops_retention",
+        "/operation-guide#ops_snapshot",
+        "/operation-guide#ops_replenishment"
+      ]
+    },
+    {
+      "id": "O23",
+      "question": "청림학사 60분 보충량과 행사 영향 확인",
+      "mode": "station",
+      "gold": [
+        "ops_event_adjustment",
+        "ops_replenishment"
+      ],
+      "ranked": [
+        "ops_forecast_window",
+        "ops_event_adjustment",
+        "ops_replenishment"
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0,
+          "rr": 0
+        },
+        "3": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 0.5
+        }
+      },
+      "status": 200,
+      "seconds": 3.439,
+      "source_links": [
+        "/operation-guide#ops_forecast_window",
+        "/operation-guide#ops_event_adjustment",
+        "/operation-guide#ops_replenishment"
+      ]
+    },
+    {
+      "id": "O24",
+      "question": "지금 기본 보충 후보 우선순위 알려줘",
+      "mode": "chat",
+      "gold": [
+        "ops_priority"
+      ],
+      "ranked": [
+        "ops_priority",
+        "ops_replenishment",
+        "ops_event_adjustment"
+      ],
+      "metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        }
+      },
+      "status": 200,
+      "seconds": 3.231,
+      "source_links": [
+        "/operation-guide#ops_priority",
+        "/operation-guide#ops_replenishment",
+        "/operation-guide#ops_event_adjustment"
+      ]
+    },
+    {
+      "id": "O28",
+      "question": "대전역 수거를 만저 하면 안될까?",
+      "mode": "chat",
+      "gold": [
+        "ops_route_order"
+      ],
+      "ranked": [
+        "ops_route_order",
+        "ops_retention",
+        "ops_plan_snapshot"
+      ],
+      "metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        }
+      },
+      "status": 200,
+      "seconds": 0.115,
+      "source_links": [
+        "/operation-guide#ops_route_order",
+        "/operation-guide#ops_retention",
+        "/operation-guide#ops_plan_snapshot"
+      ]
+    },
+    {
+      "id": "O29",
+      "question": "청림학사 공급부터 먼저 하면 안 돼?",
+      "mode": "chat",
+      "gold": [
+        "ops_route_order"
+      ],
+      "ranked": [
+        "ops_route_order",
+        "ops_retention",
+        "ops_priority"
+      ],
+      "metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1,
+          "rr": 1.0
+        }
+      },
+      "status": 200,
+      "seconds": 0.093,
+      "source_links": [
+        "/operation-guide#ops_route_order",
+        "/operation-guide#ops_retention",
+        "/operation-guide#ops_priority"
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "k": 1,
+      "n": 6,
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "hit": 0.8333333333333334,
+      "mrr": 0.8333333333333334
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "precision": 0.38888888888888884,
+      "recall": 1.0,
+      "hit": 1,
+      "mrr": 0.9166666666666666
+    }
+  ]
+}

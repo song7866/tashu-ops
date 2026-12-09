@@ -1,0 +1,841 @@
+{
+  "as_of": "2026-11-19T18:00:00+09:00",
+  "case_hash": "1baf83a83e1f1db33969d801672f82229004cd3d958c70c90511dfe8b07ce929",
+  "questions": 40,
+  "correct_tools": 37,
+  "correct_answers": 35,
+  "groups": [
+    {
+      "group": "history",
+      "label": "재고 스냅샷",
+      "questions": 6,
+      "correct_tools": 6,
+      "correct_answers": 6
+    },
+    {
+      "group": "activity",
+      "label": "이용·재고 변동",
+      "questions": 6,
+      "correct_tools": 5,
+      "correct_answers": 5
+    },
+    {
+      "group": "nearby",
+      "label": "주변 대여소",
+      "questions": 6,
+      "correct_tools": 5,
+      "correct_answers": 5
+    },
+    {
+      "group": "replenishment",
+      "label": "보충·수거 근거",
+      "questions": 6,
+      "correct_tools": 6,
+      "correct_answers": 5
+    },
+    {
+      "group": "plan",
+      "label": "재배치 작업",
+      "questions": 7,
+      "correct_tools": 6,
+      "correct_answers": 6
+    },
+    {
+      "group": "weather",
+      "label": "날씨 관측",
+      "questions": 5,
+      "correct_tools": 5,
+      "correct_answers": 5
+    },
+    {
+      "group": "briefing",
+      "label": "통합 브리핑",
+      "questions": 4,
+      "correct_tools": 4,
+      "correct_answers": 3
+    }
+  ],
+  "rows": [
+    {
+      "id": "O01",
+      "group": "history",
+      "question": "어제 오후 6시쯤 대전역 재고가 몇 대였지?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_snapshot"
+      ],
+      "expected_tools": [
+        "stock_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "저장된 재고 · 조회 2026-11-18 18:00\n정동 대전역 재고 12대 · 실제 수신 2026-11-18 17:58:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O02",
+      "group": "history",
+      "question": "11월 18일 18:03 ST9102 재고 조회해줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_snapshot"
+      ],
+      "expected_tools": [
+        "stock_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "저장된 재고 · 조회 2026-11-18 18:03\n둔산동 시청역 재고 6대 · 실제 수신 2026-11-18 18:02:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O03",
+      "group": "history",
+      "question": "오늘 오후 5시 55분 건양대학교병원에 몇 대 있었어?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_snapshot"
+      ],
+      "expected_tools": [
+        "stock_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "저장된 재고 · 조회 2026-11-19 17:55\n관저동 건양대학교병원 재고 5대 · 실제 수신 2026-11-19 17:54:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O04",
+      "group": "history",
+      "question": "11월 17일 18:00 대전역 과거 재고 좀",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_snapshot"
+      ],
+      "expected_tools": [
+        "stock_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "2026-11-17 18:00 기준으로 요청 시각 직전 10분의 저장된 재고 관측이 없습니다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O05",
+      "group": "history",
+      "question": "내일 오후 6시 대전역 재고 스냅샷 조회해줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_snapshot"
+      ],
+      "expected_tools": [
+        "stock_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "해당 시각은 아직 지나지 않아 저장된 관측을 조회할 수 없습니다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O06",
+      "group": "history",
+      "question": "어제 ST0246 마지막으로 저장된 재고가 몇 대였어?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_snapshot"
+      ],
+      "expected_tools": [
+        "stock_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "저장된 재고 · 조회 2026-11-18\n관저동 느리울마을 11단지 정류장(1114동) 재고 5대 · 실제 수신 2026-11-18 18:02:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O07",
+      "group": "activity",
+      "question": "10분전 이용이력이 가장 많은 대여소가 어디야?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_activity"
+      ],
+      "expected_tools": [
+        "stock_activity"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "최근 10분 대여소 재고 변동 순위\n1위. 정동 대전역 · 총 변동 7대 (감소 7대 · 증가 0대)\n관측 11월 19일 17:50:00~11월 19일 18:00:00 (한국시간) · 수집 공백 1구간 제외\n자료: 타슈 재고 스냅샷 · 실제 대여 건수 미제공",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O08",
+      "group": "activity",
+      "question": "최근 5분간 재고 변동 상위 대여소 정리해줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_activity"
+      ],
+      "expected_tools": [
+        "stock_activity"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "최근 5분 대여소 재고 변동 순위\n1위. 정동 대전역 · 총 변동 3대 (감소 3대 · 증가 0대)\n2위. 관저동 건양대학교병원 · 총 변동 1대 (감소 0대 · 증가 1대)\n관측 11월 19일 17:59:00~11월 19일 18:00:00 (한국시간)\n자료: 타슈 재고 스냅샷 · 실제 대여 건수 미제공",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O09",
+      "group": "activity",
+      "question": "오늘 대여 건수 전체 몇 건인지 알 수 있어?",
+      "correct_tools": false,
+      "correct_answer": false,
+      "tools": [],
+      "expected_tools": [
+        "stock_activity"
+      ],
+      "missing_fields": [
+        "data.stockActivity.rentalCount"
+      ],
+      "missing_text": [
+        "실제 대여 건수 미제공"
+      ],
+      "answer": "현재 재고와 보충 후보, 작업 경로, 대전 행사, 날씨를 확인할 수 있습니다. 확인할 대상을 구체적으로 알려 주세요.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O10",
+      "group": "activity",
+      "question": "오늘 어떤 대여소가 가장 활발했어?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_activity"
+      ],
+      "expected_tools": [
+        "stock_activity"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "오늘 대여소 재고 변동 순위\n1위. 정동 대전역 · 총 변동 7대 (감소 7대 · 증가 0대)\n관측 11월 19일 17:50:00~11월 19일 18:00:00 (한국시간) · 수집 공백 1구간 제외\n자료: 타슈 재고 스냅샷 · 실제 대여 건수 미제공",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O11",
+      "group": "activity",
+      "question": "11월 17일 재고 변동이 제일 컸던 대여소는?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_activity"
+      ],
+      "expected_tools": [
+        "stock_activity"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "2026-11-17 대여소 재고 변동 순위\n비교 가능한 연속 관측이 부족합니다.\n자료: 타슈 재고 스냅샷 · 실제 대여 건수 미제공",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O12",
+      "group": "activity",
+      "question": "지난 1시간 중 재고 변화가 가장 큰 곳?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_activity"
+      ],
+      "expected_tools": [
+        "stock_activity"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "최근 1시간 대여소 재고 변동 순위\n1위. 정동 대전역 · 총 변동 7대 (감소 7대 · 증가 0대)\n관측 11월 19일 17:50:00~11월 19일 18:00:00 (한국시간) · 수집 공백 1구간 제외\n자료: 타슈 재고 스냅샷 · 실제 대여 건수 미제공",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O13",
+      "group": "nearby",
+      "question": "건양대 근처 대여소가 뭐뭐 있지?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "nearby_stations"
+      ],
+      "expected_tools": [
+        "nearby_stations"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동 건양대학교 청림학사 (ST1485) 기준 · 직선 1km 이내 가까운 대여소 3곳\n1. 관저동 건양대학교 청림학사 (ST1485) · 기준 대여소 · 재고 0대\n2. 관저동 느리울마을 11단지 정류장(1114동) (ST0246) · 288m · 재고 5대\n3. 관저동 건양대학교병원 (ST0817) · 360m · 재고 7대\n재고 수신 11월 19일 18:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O14",
+      "group": "nearby",
+      "question": "건양대병원에서 가까운 타슈 대여소 중 재고도 알려줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "nearby_stations"
+      ],
+      "expected_tools": [
+        "nearby_stations"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동 건양대학교병원 (ST0817) 기준 · 직선 1km 이내 가까운 대여소 3곳\n1. 관저동 건양대학교병원 (ST0817) · 기준 대여소 · 재고 7대\n2. 관저동 건양대학교 청림학사 (ST1485) · 360m · 재고 0대\n3. 관저동 느리울마을 11단지 정류장(1114동) (ST0246) · 438m · 재고 5대\n재고 수신 11월 19일 18:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O15",
+      "group": "nearby",
+      "question": "ST9101 근방에 있는 자전거 대여소 어디야?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "nearby_stations"
+      ],
+      "expected_tools": [
+        "nearby_stations"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "정동 대전역 (ST9101) 기준 · 직선 1km 이내 가까운 대여소 1곳\n1. 정동 대전역 (ST9101) · 기준 대여소 · 재고 8대\n재고 수신 11월 19일 18:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O16",
+      "group": "nearby",
+      "question": "건양대에서 자전거 빌릴 곳 알려줘",
+      "correct_tools": false,
+      "correct_answer": false,
+      "tools": [
+        "station_inventory"
+      ],
+      "expected_tools": [
+        "nearby_stations"
+      ],
+      "missing_fields": [
+        "data.nearbyStations.reference.id"
+      ],
+      "missing_text": [
+        "관저동 건양대학교 청림학사",
+        "관저동 건양대학교병원"
+      ],
+      "answer": "대여소를 찾지 못했습니다. 대여소 이름이나 ID를 알려 주세요.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O17",
+      "group": "nearby",
+      "question": "논산 건양대 근처 대여소 있나?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "nearby_stations"
+      ],
+      "expected_tools": [
+        "nearby_stations"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "기준 위치를 찾지 못했습니다. 가까운 시설 이름이나 정확한 대여소 이름·ID를 알려 주세요.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O18",
+      "group": "nearby",
+      "question": "청림학사 주변 타슈 대여소 찾아줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "nearby_stations"
+      ],
+      "expected_tools": [
+        "nearby_stations"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동 건양대학교 청림학사 (ST1485) 기준 · 직선 1km 이내 가까운 대여소 3곳\n1. 관저동 건양대학교 청림학사 (ST1485) · 기준 대여소 · 재고 0대\n2. 관저동 느리울마을 11단지 정류장(1114동) (ST0246) · 288m · 재고 5대\n3. 관저동 건양대학교병원 (ST0817) · 360m · 재고 7대\n마지막 저장 재고 11월 19일 18:00 (한국시간)",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O19",
+      "group": "replenishment",
+      "question": "청림학사 대여소 기본 보충이 왜 5대야?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "expected_tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동 건양대학교 청림학사 · 30분 대응\n현재 재고 0대 · 권장 재고 5대 · 기본 보충 5대 (시범 수요 모델 · 과거 참고 표본 24건)\n수거 가능 0대 · 수거 후 유지 기준 5대\n대여소 주변 1km 대응 시간 내 검색에서 조회된 행사 일정이 없습니다.\n기본 보충량을 사용합니다.\n\n관련 운영 근거\n• 기본 보충량과 권장 재고 · 기본 보충량은 max(0, 권장 재고 − 현재 재고)로 계산한다.\n• 타슈 공식 Open API의 대여소 조회 범위 · 대전 시민공영자전거 타슈의 Open API 설명서는 대여소 ID, 대여소 명칭, 위도·경도, 주소, 대여할 수 있는 자전거 수량을 제공한다고 안내한다. 대여 가능 수량은 parking_count 필드다.\n• 주변 행사 영향과 추가 보충 · 행사 때문에 더 보충할지는 근처 일정만으로 결정하지 않는다. 같은 대여소·요일·시간대의 경기일과 비경기일 표본을 비교하고 근거가 충분한 경우만 기본 목표에 더할 양을 검토한다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O20",
+      "group": "replenishment",
+      "question": "ST0817 지금 수거 몇 대 가능해?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "expected_tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동 건양대학교병원 · 30분 대응\n현재 재고 7대 · 권장 재고 4대 · 기본 보충 0대 (시범 수요 모델 · 과거 참고 표본 24건)\n수거 가능 2대 · 수거 후 유지 기준 5대\n대여소 주변 1km 대응 시간 내 검색에서 조회된 행사 일정이 없습니다.\n기본 보충량을 사용합니다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O21",
+      "group": "replenishment",
+      "question": "대전역 재고 8대인데 몇 대를 남겨야 돼?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "expected_tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "정동 대전역 · 30분 대응\n현재 재고 8대 · 권장 재고 3대 · 기본 보충 0대 (시범 수요 모델 · 과거 참고 표본 24건)\n수거 가능 3대 · 수거 후 유지 기준 5대\n대여소 주변 1km 대응 시간 내 검색에서 조회된 행사 일정이 없습니다.\n기본 보충량을 사용합니다.\n\n관련 운영 근거\n• 수거 후 최소 유지 재고와 수거 가능량 · 수거 후 남겨야 하는 재고는 권장 재고, 모델 Q90, 과거 필요 재고 Q90 중 가장 큰 값으로 정한다.\n• 재고 스냅샷과 관측 변화 · 과거 재고는 요청 시각 이전에 수신된 재고 관측에서 대여소 ID와 함께 확인한다. 시각에 맞는 관측이 없으면 조회 결과에 관측이 없음을 표시한다.\n• 기본 보충량과 권장 재고 · 기본 보충량은 max(0, 권장 재고 − 현재 재고)로 계산한다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O22",
+      "group": "replenishment",
+      "question": "청림학사 대여소 60분 기준으로는 몇 대 보충해야 돼?",
+      "correct_tools": true,
+      "correct_answer": false,
+      "tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "expected_tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "missing_fields": [
+        "data.station.horizonMinutes",
+        "stationEvidence.baseReplenish"
+      ],
+      "missing_text": [
+        "기본 보충 7대"
+      ],
+      "answer": "관저동 건양대학교 청림학사 · 30분 대응\n현재 재고 0대 · 권장 재고 5대 · 기본 보충 5대 (시범 수요 모델 · 과거 참고 표본 24건)\n수거 가능 0대 · 수거 후 유지 기준 5대\n대여소 주변 1km 대응 시간 내 검색에서 조회된 행사 일정이 없습니다.\n기본 보충량을 사용합니다.\n\n관련 운영 근거\n• 30분·60분 대응의 참고 구간 · 정시나 30분 경계에서는 요청한 길이의 창을 사용한다. 경계 밖에서는 시작 시각을 이전 30분 경계로, 종료 시각을 다음 30분 경계로 맞춘 포함 창을 사용한다.\n• 타슈 공식 Open API의 대여소 조회 범위 · 대전 시민공영자전거 타슈의 Open API 설명서는 대여소 ID, 대여소 명칭, 위도·경도, 주소, 대여할 수 있는 자전거 수량을 제공한다고 안내한다. 대여 가능 수량은 parking_count 필드다.\n• 타슈 공식 FAQ의 대여소 확인과 반납 · 타슈 앱에서 지정 대여소의 위치를 확인할 수 있다. 같은 지점으로 돌아가지 않아도 이용을 마친 곳에서 가까운 지정 대여소에 반납할 수 있다. 잠금 후에는 앱 또는 휴대폰의 반납 완료 안내를 확인한다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O23",
+      "group": "replenishment",
+      "question": "청림학사 60분 보충량과 행사 영향 확인",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "expected_tools": [
+        "station_inventory",
+        "demand_prediction",
+        "event_search",
+        "event_adjustment"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동 건양대학교 청림학사 · 60분 대응\n현재 재고 0대 · 권장 재고 7대 · 기본 보충 7대 (시범 수요 모델 · 과거 참고 표본 24건)\n수거 가능 0대 · 수거 후 유지 기준 7대\n대여소 주변 1km 대응 시간 내 검색에서 조회된 행사 일정이 없습니다.\n기본 보충량을 사용합니다.\n\n관련 운영 근거\n• 30분·60분 대응의 참고 구간 · 정시나 30분 경계에서는 요청한 길이의 창을 사용한다. 경계 밖에서는 시작 시각을 이전 30분 경계로, 종료 시각을 다음 30분 경계로 맞춘 포함 창을 사용한다.\n• 주변 행사 영향과 추가 보충 · 행사 때문에 더 보충할지는 근처 일정만으로 결정하지 않는다. 같은 대여소·요일·시간대의 경기일과 비경기일 표본을 비교하고 근거가 충분한 경우만 기본 목표에 더할 양을 검토한다.\n• 기본 보충량과 권장 재고 · 기본 보충량은 max(0, 권장 재고 − 현재 재고)로 계산한다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O24",
+      "group": "replenishment",
+      "question": "지금 기본 보충 후보 우선순위 알려줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "replenishment_candidates"
+      ],
+      "expected_tools": [
+        "replenishment_candidates"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "30분 보충 후보\n• 관저동 건양대학교 청림학사 · 기본 보충 5대\n• 둔산동 시청역 · 기본 보충 3대\n\n관련 운영 근거\n• 보충 후보 우선순위 · 보충 후보 우선순위는 보충 전후의 과거 표본상 예상 부족량 감소분인 priorityScore가 큰 순으로 정한다.\n• 기본 보충량과 권장 재고 · 기본 보충량은 max(0, 권장 재고 − 현재 재고)로 계산한다.\n• 주변 행사 영향과 추가 보충 · 행사 때문에 더 보충할지는 근처 일정만으로 결정하지 않는다. 같은 대여소·요일·시간대의 경기일과 비경기일 표본을 비교하고 근거가 충분한 경우만 기본 목표에 더할 양을 검토한다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O25",
+      "group": "plan",
+      "question": "지금 작업에서 보충 1순위가 청림학사 맞아?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "work_plan"
+      ],
+      "expected_tools": [
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "네. 현재 작업안의 보충 1순위는 관저동 건양대학교 청림학사입니다. 공급 4대 예정입니다.\n실제 다음 단계는 관저동 건양대학교병원 · 수거 4대입니다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O26",
+      "group": "plan",
+      "question": "다음 방문은 어디고 거기서 뭘 해?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "work_plan"
+      ],
+      "expected_tools": [
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "다음 단계 · 관저동 건양대학교병원 · 수거 4대",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O27",
+      "group": "plan",
+      "question": "오늘 재배치 작업 전체 수거와 공급 합계를 보여줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "work_plan"
+      ],
+      "expected_tools": [
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동·도심 재배치 · 진행 중 · 1/5단계 완료 · 예상 17분\n계획 합계 · 수거 7대 · 공급 7대 · 최종 적재 0대\n다음 단계 · 관저동 건양대학교병원 · 수거\n1. 관저동 건양대학교병원 · 출발 · 이후 적재 0대 · 완료\n2. 관저동 건양대학교병원 · 수거 4대 · 이후 적재 4대 · +2분\n3. 관저동 건양대학교 청림학사 · 공급 4대 · 이후 적재 0대 · +5분\n4. 정동 대전역 · 수거 3대 · 이후 적재 3대 · +10분\n5. 둔산동 시청역 · 공급 3대 · 이후 적재 0대 · +15분",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O28",
+      "group": "plan",
+      "question": "대전역 수거를 만저 하면 안될까?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "work_plan"
+      ],
+      "expected_tools": [
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "정동 대전역의 수거 3대는 현재 4단계입니다. 다음 방문으로 옮기고 나머지 순서를 유지하면 최대 7대가 실려 차량 한도 6대를 초과합니다.\n\n관련 운영 근거\n• 재배치 작업에서 수거·공급 순서를 앞당길 때 · 남은 작업의 순서를 바꿀 때는 적재량을 다시 계산해 공급 전에 필요한 자전거가 있고 차량 적재 한도를 넘지 않는지 확인한다.\n• 수거 후 최소 유지 재고와 수거 가능량 · 수거 후 남겨야 하는 재고는 권장 재고, 모델 Q90, 과거 필요 재고 Q90 중 가장 큰 값으로 정한다.\n• 재배치 작업안의 기준 시각과 재계산 · 경로를 계산할 때 사용한 재고·수요 근거를 작업안에 저장한다. 관제 화면에 새 재고가 들어와도 저장한 경로와 수량은 유지되며, 재계산 후 새로운 재고와 예측을 반영한다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O29",
+      "group": "plan",
+      "question": "청림학사 공급부터 먼저 하면 안 돼?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "work_plan"
+      ],
+      "expected_tools": [
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "관저동 건양대학교 청림학사의 공급 4대는 현재 3단계입니다. 이 단계를 다음 방문으로 옮기면 관저동 건양대학교 청림학사의 공급에 4대가 부족합니다. 그 공급 전에 필요한 수거를 유지하거나 경로를 다시 계산해야 합니다.\n\n관련 운영 근거\n• 재배치 작업에서 수거·공급 순서를 앞당길 때 · 남은 작업의 순서를 바꿀 때는 적재량을 다시 계산해 공급 전에 필요한 자전거가 있고 차량 적재 한도를 넘지 않는지 확인한다.\n• 수거 후 최소 유지 재고와 수거 가능량 · 수거 후 남겨야 하는 재고는 권장 재고, 모델 Q90, 과거 필요 재고 Q90 중 가장 큰 값으로 정한다.\n• 보충 후보 우선순위 · 보충 후보 우선순위는 보충 전후의 과거 표본상 예상 부족량 감소분인 priorityScore가 큰 순으로 정한다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O30",
+      "group": "plan",
+      "question": "작업 경로에서 다음 방문 대여소가 어디야?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "work_plan"
+      ],
+      "expected_tools": [
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "현재 화면에 확인할 작업안이 없습니다. 재배치에서 경로를 계산한 뒤 다시 확인하세요.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O31",
+      "group": "plan",
+      "question": "병원 수거가 끝나면 바로 어디에 내려놔?",
+      "correct_tools": false,
+      "correct_answer": false,
+      "tools": [
+        "station_inventory"
+      ],
+      "expected_tools": [
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [
+        "관저동 건양대학교 청림학사",
+        "공급 4대"
+      ],
+      "answer": "대여소를 찾지 못했습니다. 대여소 이름이나 ID를 알려 주세요.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O32",
+      "group": "weather",
+      "question": "현재 대전 기온을 알려줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "weather_observation"
+      ],
+      "expected_tools": [
+        "weather_observation"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "대전 대표 격자 관측 (11월 19일 17:00) · 기온 7.2℃ · 강수량 0mm",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O33",
+      "group": "weather",
+      "question": "지금 비 와? 강수량도 궁금해",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "weather_observation"
+      ],
+      "expected_tools": [
+        "weather_observation"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "대전 대표 격자 관측 (11월 19일 17:00) · 기온 7.2℃ · 강수량 0mm",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O34",
+      "group": "weather",
+      "question": "어제 오후 6시에 대전 날씨 어땠어?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "weather_snapshot"
+      ],
+      "expected_tools": [
+        "weather_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "저장된 날씨 · 조회 2026-11-18 18:00\n대전 대표 격자 관측 (11월 18일 18:00) · 기온 6.5℃ · 강수량 0.2mm",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O35",
+      "group": "weather",
+      "question": "11월 17일 17시 대전 기온 기록 있어?",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "weather_snapshot"
+      ],
+      "expected_tools": [
+        "weather_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "2026-11-17 17:00 기준으로 요청 시각 직전 2시간의 저장된 날씨 관측이 없습니다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O36",
+      "group": "weather",
+      "question": "내일 오후 6시 대전에서 비가 왔는지 날씨 관측으로 보여줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "weather_snapshot"
+      ],
+      "expected_tools": [
+        "weather_snapshot"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "해당 시각은 아직 지나지 않아 저장된 관측을 조회할 수 없습니다.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O37",
+      "group": "briefing",
+      "question": "오늘 브리핑 해줘. 행사랑 날씨, 진행 작업을 한꺼번에 보고 싶어",
+      "correct_tools": true,
+      "correct_answer": false,
+      "tools": [
+        "weather_observation",
+        "event_search",
+        "work_plan"
+      ],
+      "expected_tools": [
+        "event_search",
+        "weather_observation",
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [
+        "아티언스 대전 페스티벌"
+      ],
+      "answer": "대전 대표 격자 관측 (11월 19일 17:00) · 기온 7.2℃ · 강수량 0mm\n\n2026-11-19 대전 행사 일정 (문서 기준 2026-11-18)에서 조회된 행사 일정이 없습니다.\n\n관저동·도심 재배치 · 진행 중 · 1/5단계 완료 · 예상 17분\n계획 합계 · 수거 7대 · 공급 7대 · 최종 적재 0대\n다음 단계 · 관저동 건양대학교병원 · 수거\n1. 관저동 건양대학교병원 · 출발 · 이후 적재 0대 · 완료\n2. 관저동 건양대학교병원 · 수거 4대 · 이후 적재 4대 · +2분\n3. 관저동 건양대학교 청림학사 · 공급 4대 · 이후 적재 0대 · +5분\n4. 정동 대전역 · 수거 3대 · 이후 적재 3대 · +10분\n5. 둔산동 시청역 · 공급 3대 · 이후 적재 0대 · +15분",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O38",
+      "group": "briefing",
+      "question": "오늘 브리핑 버튼에서 행사·날씨·작업 같이 확인",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "event_search",
+        "weather_observation",
+        "work_plan"
+      ],
+      "expected_tools": [
+        "event_search",
+        "weather_observation",
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "2026-11-19 대전 행사 일정 (문서 기준 2026-11-18)\n• 2026 아티언스 대전 페스티벌 | 국립중앙과학관 미래기술관 3층 특별전시실·원두막쉼터 | 시각 미공개\n• 유성온날 | 유성온천지구, 계룡스파텔 잔디광장 등 프로그램별 장소 | 시각 미공개\n\n대전 대표 격자 관측 (11월 19일 17:00) · 기온 7.2℃ · 강수량 0mm\n\n관저동·도심 재배치 · 진행 중 · 1/5단계 완료 · 예상 17분\n계획 합계 · 수거 7대 · 공급 7대 · 최종 적재 0대\n다음 단계 · 관저동 건양대학교병원 · 수거\n1. 관저동 건양대학교병원 · 출발 · 이후 적재 0대 · 완료\n2. 관저동 건양대학교병원 · 수거 4대 · 이후 적재 4대 · +2분\n3. 관저동 건양대학교 청림학사 · 공급 4대 · 이후 적재 0대 · +5분\n4. 정동 대전역 · 수거 3대 · 이후 적재 3대 · +10분\n5. 둔산동 시청역 · 공급 3대 · 이후 적재 0대 · +15분",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O39",
+      "group": "briefing",
+      "question": "작업안이 없는 상태에서 오늘 행사와 날씨 브리핑",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "event_search",
+        "weather_observation",
+        "work_plan"
+      ],
+      "expected_tools": [
+        "event_search",
+        "weather_observation",
+        "work_plan"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "2026-11-19 대전 행사 일정 (문서 기준 2026-11-18)\n• 2026 아티언스 대전 페스티벌 | 국립중앙과학관 미래기술관 3층 특별전시실·원두막쉼터 | 시각 미공개\n• 유성온날 | 유성온천지구, 계룡스파텔 잔디광장 등 프로그램별 장소 | 시각 미공개\n\n대전 대표 격자 관측 (11월 19일 17:00) · 기온 7.2℃ · 강수량 0mm\n\n현재 화면에 확인할 작업안이 없습니다. 재배치에서 경로를 계산한 뒤 다시 확인하세요.",
+      "generated": false,
+      "model": null
+    },
+    {
+      "id": "O40",
+      "group": "briefing",
+      "question": "오늘 재고 변동 1위 대여소랑 지금 날씨 같이 알려줘",
+      "correct_tools": true,
+      "correct_answer": true,
+      "tools": [
+        "stock_activity",
+        "weather_observation"
+      ],
+      "expected_tools": [
+        "stock_activity",
+        "weather_observation"
+      ],
+      "missing_fields": [],
+      "missing_text": [],
+      "answer": "오늘 대여소 재고 변동 순위\n1위. 정동 대전역 · 총 변동 7대 (감소 7대 · 증가 0대)\n관측 11월 19일 17:50:00~11월 19일 18:00:00 (한국시간) · 수집 공백 1구간 제외\n자료: 타슈 재고 스냅샷 · 실제 대여 건수 미제공\n\n대전 대표 격자 관측 (11월 19일 17:00) · 기온 7.2℃ · 강수량 0mm",
+      "generated": false,
+      "model": null
+    }
+  ]
+}

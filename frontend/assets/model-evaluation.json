@@ -1,0 +1,117 @@
+{
+  "configurations": [
+    {
+      "target": "30·60분 후 재고",
+      "family": "HistGradientBoosting",
+      "rate": 0.03,
+      "iterations": 200,
+      "leaves": 15,
+      "min_leaf_samples": 150,
+      "l2": 10,
+      "applied": {
+        "alpha": 0.25
+      }
+    },
+    {
+      "target": "30분 후 새 부족",
+      "family": "LightGBM",
+      "rate": 0.05,
+      "iterations": 200,
+      "leaves": 15,
+      "min_leaf_samples": 80,
+      "l2": 5,
+      "applied": {
+        "threshold": 0.7849770004607834
+      }
+    },
+    {
+      "target": "60분 후 새 부족",
+      "family": "HistGradientBoosting",
+      "rate": 0.05,
+      "iterations": 150,
+      "leaves": 15,
+      "min_leaf_samples": 80,
+      "l2": 5,
+      "applied": {
+        "threshold": 0.7770123689435533
+      }
+    },
+    {
+      "target": "30·90분 필요 재고",
+      "family": "LightGBM",
+      "rate": 0.045,
+      "iterations": 240,
+      "leaves": 31,
+      "min_leaf_samples": 100,
+      "l2": 3.0,
+      "applied": {
+        "quantiles": [
+          0.8,
+          0.9
+        ]
+      }
+    },
+    {
+      "target": "60분 필요 재고",
+      "family": "HistGradientBoosting",
+      "rate": 0.06,
+      "iterations": 140,
+      "leaves": 23,
+      "min_leaf_samples": 100,
+      "l2": 3.0,
+      "applied": {
+        "quantiles": [
+          0.8,
+          0.9
+        ]
+      }
+    }
+  ],
+  "stock": [
+    {
+      "horizon": 30,
+      "baseline_rmse": 0.9236826003801198,
+      "rmse": 0.906934940276791
+    },
+    {
+      "horizon": 60,
+      "baseline_rmse": 1.288633942272581,
+      "rmse": 1.2562507204337434
+    }
+  ],
+  "shortage": [
+    {
+      "horizon": 30,
+      "baseline_f1": 0.4213440724893028,
+      "f1": 0.45839112343966715
+    },
+    {
+      "horizon": 60,
+      "baseline_f1": 0.4754783373652958,
+      "f1": 0.48114505917974126
+    }
+  ],
+  "required_stock": [
+    {
+      "horizon": 30,
+      "family": "lightgbm",
+      "hgb": 0.3508859959010556,
+      "lightgbm": 0.2565010912547166,
+      "baseline": 0.2558209082298351
+    },
+    {
+      "horizon": 60,
+      "family": "hgb",
+      "hgb": 0.33864950357859247,
+      "lightgbm": 0.33902738742682836,
+      "baseline": 0.33748949881429646
+    },
+    {
+      "horizon": 90,
+      "family": "lightgbm",
+      "hgb": 0.39451009095019923,
+      "lightgbm": 0.39225183071686376,
+      "baseline": 0.39063153980984755
+    }
+  ]
+}

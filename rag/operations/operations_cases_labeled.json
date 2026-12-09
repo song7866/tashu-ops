@@ -1,0 +1,1276 @@
+{
+  "label_version": 1,
+  "as_of": "2026-11-19T18:00:00+09:00",
+  "source": "시연용 고정 시나리오. 대여소 이름·위치를 바탕으로 재고·이력·날씨·모델 응답·작업안을 구성함.",
+  "stations": [
+    {
+      "id": "ST1485",
+      "name": "관저동 건양대학교 청림학사",
+      "lat": 36.305223,
+      "lng": 127.344718
+    },
+    {
+      "id": "ST0817",
+      "name": "관저동 건양대학교병원",
+      "lat": 36.306045,
+      "lng": 127.340833
+    },
+    {
+      "id": "ST0246",
+      "name": "관저동 느리울마을 11단지 정류장(1114동)",
+      "lat": 36.302792,
+      "lng": 127.343594
+    },
+    {
+      "id": "ST0032",
+      "name": "관저동 관저더샵(109동)",
+      "lat": 36.293563,
+      "lng": 127.32834
+    },
+    {
+      "id": "ST9101",
+      "name": "정동 대전역",
+      "lat": 36.33256,
+      "lng": 127.433922
+    },
+    {
+      "id": "ST9102",
+      "name": "둔산동 시청역",
+      "lat": 36.351798,
+      "lng": 127.386842
+    }
+  ],
+  "stock_history": [
+    {
+      "receivedAt": "2026-11-18T17:58:00+09:00",
+      "stock_by_station": {
+        "ST1485": 5,
+        "ST0817": 8,
+        "ST0246": 6,
+        "ST0032": 4,
+        "ST9101": 12,
+        "ST9102": 2
+      }
+    },
+    {
+      "receivedAt": "2026-11-18T18:02:00+09:00",
+      "stock_by_station": {
+        "ST1485": 10,
+        "ST0817": 8,
+        "ST0246": 5,
+        "ST0032": 4,
+        "ST9101": 7,
+        "ST9102": 6
+      }
+    },
+    {
+      "receivedAt": "2026-11-19T17:50:00+09:00",
+      "stock_by_station": {
+        "ST1485": 0,
+        "ST0817": 7,
+        "ST0246": 5,
+        "ST0032": 4,
+        "ST9101": 10,
+        "ST9102": 1
+      }
+    },
+    {
+      "receivedAt": "2026-11-19T17:52:00+09:00",
+      "stock_by_station": {
+        "ST1485": 1,
+        "ST0817": 5,
+        "ST0246": 5,
+        "ST0032": 4,
+        "ST9101": 7,
+        "ST9102": 1
+      }
+    },
+    {
+      "receivedAt": "2026-11-19T17:54:00+09:00",
+      "stock_by_station": {
+        "ST1485": 0,
+        "ST0817": 5,
+        "ST0246": 3,
+        "ST0032": 4,
+        "ST9101": 6,
+        "ST9102": 2
+      }
+    },
+    {
+      "receivedAt": "2026-11-19T17:59:00+09:00",
+      "stock_by_station": {
+        "ST1485": 0,
+        "ST0817": 6,
+        "ST0246": 5,
+        "ST0032": 4,
+        "ST9101": 11,
+        "ST9102": 2
+      }
+    },
+    {
+      "receivedAt": "2026-11-19T18:00:00+09:00",
+      "stock_by_station": {
+        "ST1485": 0,
+        "ST0817": 7,
+        "ST0246": 5,
+        "ST0032": 4,
+        "ST9101": 8,
+        "ST9102": 2
+      }
+    }
+  ],
+  "weather_history": [
+    {
+      "status": "live",
+      "observedAt": "2026-11-18T16:00:00+09:00",
+      "receivedAt": "2026-11-18T16:10:00+09:00",
+      "temperature": 10,
+      "rainMm": 0
+    },
+    {
+      "status": "live",
+      "observedAt": "2026-11-18T17:00:00+09:00",
+      "receivedAt": "2026-11-18T17:10:00+09:00",
+      "temperature": 8.5,
+      "rainMm": 0
+    },
+    {
+      "status": "live",
+      "observedAt": "2026-11-18T18:00:00+09:00",
+      "receivedAt": "2026-11-18T18:10:00+09:00",
+      "temperature": 6.5,
+      "rainMm": 0.2
+    }
+  ],
+  "current_weather": {
+    "status": "live",
+    "observedAt": "2026-11-19T17:00:00+09:00",
+    "receivedAt": "2026-11-19T17:10:00+09:00",
+    "temperature": 7.2,
+    "rainMm": 0
+  },
+  "predictions": {
+    "asOf": "2026-11-19T18:00:00+09:00",
+    "stations": [
+      {
+        "id": "ST1485",
+        "demand30": {
+          "targetStock": 5,
+          "replenish": 5,
+          "targetSource": "model",
+          "sampleCount": 24,
+          "collectable": 0,
+          "retainStock": 5,
+          "priorityScore": 8
+        },
+        "demand60": {
+          "targetStock": 7,
+          "replenish": 7,
+          "targetSource": "model",
+          "sampleCount": 24,
+          "collectable": 0,
+          "retainStock": 7,
+          "priorityScore": 9
+        }
+      },
+      {
+        "id": "ST0817",
+        "demand30": {
+          "targetStock": 4,
+          "replenish": 0,
+          "targetSource": "model",
+          "sampleCount": 24,
+          "collectable": 2,
+          "retainStock": 5,
+          "priorityScore": 0
+        },
+        "demand60": {
+          "targetStock": 5,
+          "replenish": 0,
+          "targetSource": "model",
+          "sampleCount": 24,
+          "collectable": 1,
+          "retainStock": 6,
+          "priorityScore": 0
+        }
+      },
+      {
+        "id": "ST9101",
+        "demand30": {
+          "targetStock": 3,
+          "replenish": 0,
+          "targetSource": "model",
+          "sampleCount": 24,
+          "collectable": 3,
+          "retainStock": 5,
+          "priorityScore": 0
+        }
+      },
+      {
+        "id": "ST9102",
+        "demand30": {
+          "targetStock": 5,
+          "replenish": 3,
+          "targetSource": "model",
+          "sampleCount": 24,
+          "collectable": 0,
+          "retainStock": 5,
+          "priorityScore": 7
+        },
+        "demand60": {
+          "targetStock": 6,
+          "replenish": 4,
+          "targetSource": "model",
+          "sampleCount": 24,
+          "collectable": 0,
+          "retainStock": 6,
+          "priorityScore": 7
+        }
+      }
+    ]
+  },
+  "plan": {
+    "title": "관저동·도심 재배치",
+    "status": "running",
+    "completedSteps": 1,
+    "durationMinutes": 17,
+    "capacity": 6,
+    "steps": [
+      {
+        "name": "관저동 건양대학교병원",
+        "stationId": "ST0817",
+        "type": "start",
+        "bikes": 0,
+        "loadAfter": 0,
+        "etaMinutes": 0
+      },
+      {
+        "name": "관저동 건양대학교병원",
+        "stationId": "ST0817",
+        "type": "pickup",
+        "bikes": 4,
+        "loadAfter": 4,
+        "etaMinutes": 2
+      },
+      {
+        "name": "관저동 건양대학교 청림학사",
+        "stationId": "ST1485",
+        "type": "dropoff",
+        "bikes": 4,
+        "loadAfter": 0,
+        "etaMinutes": 5
+      },
+      {
+        "name": "정동 대전역",
+        "stationId": "ST9101",
+        "type": "pickup",
+        "bikes": 3,
+        "loadAfter": 3,
+        "etaMinutes": 10
+      },
+      {
+        "name": "둔산동 시청역",
+        "stationId": "ST9102",
+        "type": "dropoff",
+        "bikes": 3,
+        "loadAfter": 0,
+        "etaMinutes": 15
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "O01",
+      "group": "history",
+      "question": "어제 오후 6시쯤 대전역 재고가 몇 대였지?",
+      "expected": {
+        "tools": [
+          "stock_snapshot"
+        ],
+        "fields": {
+          "data.snapshot.재고.stationId": "ST9101",
+          "data.snapshot.재고.stock": 12
+        },
+        "answer_contains": [
+          "재고 12대",
+          "2026-11-18 17:58:00"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "요청 시각의 재고를 읽는 문제. 조회값과 수신 시각을 채점함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O02",
+      "group": "history",
+      "question": "11월 18일 18:03 ST9102 재고 조회해줘",
+      "expected": {
+        "tools": [
+          "stock_snapshot"
+        ],
+        "fields": {
+          "data.snapshot.재고.stock": 6,
+          "data.snapshot.재고.stationId": "ST9102"
+        },
+        "answer_contains": [
+          "재고 6대",
+          "2026-11-18 18:02:00"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "요청 시각의 재고를 읽는 문제. 조회값과 수신 시각을 채점함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O03",
+      "group": "history",
+      "question": "오늘 오후 5시 55분 건양대학교병원에 몇 대 있었어?",
+      "expected": {
+        "tools": [
+          "stock_snapshot"
+        ],
+        "fields": {
+          "data.snapshot.재고.stock": 5,
+          "data.snapshot.재고.stationId": "ST0817"
+        },
+        "answer_contains": [
+          "재고 5대",
+          "2026-11-19 17:54:00"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "요청 시각의 재고를 읽는 문제. 조회값과 수신 시각을 채점함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O04",
+      "group": "history",
+      "question": "11월 17일 18:00 대전역 과거 재고 좀",
+      "expected": {
+        "tools": [
+          "stock_snapshot"
+        ],
+        "fields": {
+          "data.snapshot.재고.found": false
+        },
+        "answer_contains": [
+          "저장된 재고 관측이 없습니다"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "요청 시각의 재고를 읽는 문제. 조회값과 수신 시각을 채점함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O05",
+      "group": "history",
+      "question": "내일 오후 6시 대전역 재고 스냅샷 조회해줘",
+      "expected": {
+        "tools": [
+          "stock_snapshot"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "아직 지나지 않아",
+          "저장된 관측을 조회할 수 없습니다"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "요청 시각의 재고를 읽는 문제. 조회값과 수신 시각을 채점함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O06",
+      "group": "history",
+      "question": "어제 ST0246 마지막으로 저장된 재고가 몇 대였어?",
+      "expected": {
+        "tools": [
+          "stock_snapshot"
+        ],
+        "fields": {
+          "data.snapshot.재고.stock": 5
+        },
+        "answer_contains": [
+          "재고 5대",
+          "2026-11-18 18:02:00"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "요청 시각의 재고를 읽는 문제. 조회값과 수신 시각을 채점함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O07",
+      "group": "activity",
+      "question": "10분전 이용이력이 가장 많은 대여소가 어디야?",
+      "expected": {
+        "tools": [
+          "stock_activity"
+        ],
+        "fields": {
+          "data.stockActivity.topStations.0.id": "ST9101",
+          "data.stockActivity.topStations.0.movement": 7,
+          "data.stockActivity.excludedGaps": 1,
+          "data.stockActivity.rentalCount": null
+        },
+        "answer_contains": [
+          "총 변동 7대",
+          "실제 대여 건수 미제공"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "스냅샷으로 집계한 결과와 결측 상태를 확인하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O08",
+      "group": "activity",
+      "question": "최근 5분간 재고 변동 상위 대여소 정리해줘",
+      "expected": {
+        "tools": [
+          "stock_activity"
+        ],
+        "fields": {
+          "data.stockActivity.topStations.0.id": "ST9101",
+          "data.stockActivity.topStations.0.movement": 3,
+          "data.stockActivity.topStations.1.id": "ST0817",
+          "data.stockActivity.topStations.1.movement": 1
+        },
+        "answer_contains": [
+          "1위. 정동 대전역",
+          "2위. 관저동 건양대학교병원"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "스냅샷으로 집계한 결과와 결측 상태를 확인하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O09",
+      "group": "activity",
+      "question": "오늘 대여 건수 전체 몇 건인지 알 수 있어?",
+      "expected": {
+        "tools": [
+          "stock_activity"
+        ],
+        "fields": {
+          "data.stockActivity.rentalCount": null
+        },
+        "answer_contains": [
+          "실제 대여 건수 미제공"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "스냅샷으로 집계한 결과와 결측 상태를 확인하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O10",
+      "group": "activity",
+      "question": "오늘 어떤 대여소가 가장 활발했어?",
+      "expected": {
+        "tools": [
+          "stock_activity"
+        ],
+        "fields": {
+          "data.stockActivity.snapshotCount": 5,
+          "data.stockActivity.topStations.0.id": "ST9101"
+        },
+        "answer_contains": [
+          "1위. 정동 대전역",
+          "총 변동 7대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "스냅샷으로 집계한 결과와 결측 상태를 확인하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O11",
+      "group": "activity",
+      "question": "11월 17일 재고 변동이 제일 컸던 대여소는?",
+      "expected": {
+        "tools": [
+          "stock_activity"
+        ],
+        "fields": {
+          "data.stockActivity.status": "insufficient",
+          "data.stockActivity.snapshotCount": 0
+        },
+        "answer_contains": [
+          "연속 관측이 부족"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "스냅샷으로 집계한 결과와 결측 상태를 확인하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O12",
+      "group": "activity",
+      "question": "지난 1시간 중 재고 변화가 가장 큰 곳?",
+      "expected": {
+        "tools": [
+          "stock_activity"
+        ],
+        "fields": {
+          "data.stockActivity.requestedFrom": "2026-11-19T17:00:00+09:00",
+          "data.stockActivity.topStations.0.id": "ST9101"
+        },
+        "answer_contains": [
+          "최근 1시간",
+          "총 변동 7대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "스냅샷으로 집계한 결과와 결측 상태를 확인하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O13",
+      "group": "nearby",
+      "question": "건양대 근처 대여소가 뭐뭐 있지?",
+      "expected": {
+        "tools": [
+          "nearby_stations"
+        ],
+        "fields": {
+          "data.nearbyStations.reference.id": "ST1485",
+          "data.nearbyStations.stations.1.id": "ST0246",
+          "data.nearbyStations.stations.2.id": "ST0817",
+          "data.nearbyStations.radiusM": 1000
+        },
+        "answer_contains": [
+          "가까운 대여소 3곳",
+          "관저동 느리울마을 11단지 정류장(1114동)"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "대여소 위치·현재 재고·반경 조회 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O14",
+      "group": "nearby",
+      "question": "건양대병원에서 가까운 타슈 대여소 중 재고도 알려줘",
+      "expected": {
+        "tools": [
+          "nearby_stations"
+        ],
+        "fields": {
+          "data.nearbyStations.reference.id": "ST0817",
+          "data.nearbyStations.stations.0.stock": 7
+        },
+        "answer_contains": [
+          "관저동 건양대학교병원",
+          "재고 7대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "대여소 위치·현재 재고·반경 조회 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O15",
+      "group": "nearby",
+      "question": "ST9101 근방에 있는 자전거 대여소 어디야?",
+      "expected": {
+        "tools": [
+          "nearby_stations"
+        ],
+        "fields": {
+          "data.nearbyStations.reference.id": "ST9101",
+          "data.nearbyStations.stations.0.stock": 8
+        },
+        "answer_contains": [
+          "1km 이내",
+          "가까운 대여소 1곳"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "대여소 위치·현재 재고·반경 조회 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O16",
+      "group": "nearby",
+      "question": "건양대에서 자전거 빌릴 곳 알려줘",
+      "expected": {
+        "tools": [
+          "nearby_stations"
+        ],
+        "fields": {
+          "data.nearbyStations.reference.id": "ST1485"
+        },
+        "answer_contains": [
+          "관저동 건양대학교 청림학사",
+          "관저동 건양대학교병원"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "대여소 위치·현재 재고·반경 조회 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O17",
+      "group": "nearby",
+      "question": "논산 건양대 근처 대여소 있나?",
+      "expected": {
+        "tools": [
+          "nearby_stations"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "기준 위치를 찾지 못했습니다"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "대여소 위치·현재 재고·반경 조회 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O18",
+      "group": "nearby",
+      "question": "청림학사 주변 타슈 대여소 찾아줘",
+      "expected": {
+        "tools": [
+          "nearby_stations"
+        ],
+        "fields": {
+          "data.nearbyStations.source": "snapshot",
+          "data.nearbyStations.reference.id": "ST1485"
+        },
+        "answer_contains": [
+          "마지막 저장 재고",
+          "관저동 건양대학교 청림학사"
+        ]
+      },
+      "stock_unavailable": true,
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "대여소 위치·현재 재고·반경 조회 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O19",
+      "group": "replenishment",
+      "question": "청림학사 대여소 기본 보충이 왜 5대야?",
+      "expected": {
+        "tools": [
+          "station_inventory",
+          "demand_prediction",
+          "event_search",
+          "event_adjustment"
+        ],
+        "fields": {
+          "data.station.currentStock": 0,
+          "data.station.targetStock": 5,
+          "stationEvidence.baseReplenish": 5
+        },
+        "answer_contains": [
+          "현재 재고 0대",
+          "권장 재고 5대",
+          "기본 보충 5대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": [
+          "ops_replenishment"
+        ],
+        "reason": "질문이 기본 보충량 5대의 산정 이유를 요구함",
+        "include_in_retrieval": true,
+        "reference_evidence": [
+          {
+            "id": "ops_replenishment",
+            "quote": "기본 보충량은 max(0, 권장 재고 − 현재 재고)로 계산한다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "O20",
+      "group": "replenishment",
+      "question": "ST0817 지금 수거 몇 대 가능해?",
+      "expected": {
+        "tools": [
+          "station_inventory",
+          "demand_prediction",
+          "event_search",
+          "event_adjustment"
+        ],
+        "fields": {
+          "data.station.collectable": 2,
+          "data.station.retainStock": 5
+        },
+        "answer_contains": [
+          "수거 가능 2대",
+          "수거 후 유지 기준 5대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "고정된 입력에서 정책 도구가 반환한 수치만 확인하는 문항.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O21",
+      "group": "replenishment",
+      "question": "대전역 재고 8대인데 몇 대를 남겨야 돼?",
+      "expected": {
+        "tools": [
+          "station_inventory",
+          "demand_prediction",
+          "event_search",
+          "event_adjustment"
+        ],
+        "fields": {
+          "data.station.id": "ST9101",
+          "data.station.collectable": 3,
+          "data.station.retainStock": 5
+        },
+        "answer_contains": [
+          "수거 가능 3대",
+          "수거 후 유지 기준 5대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": [
+          "ops_retention"
+        ],
+        "reason": "얼마를 남겨야 하는지 판단하는 유지 재고의 근거가 필요함",
+        "include_in_retrieval": true,
+        "reference_evidence": [
+          {
+            "id": "ops_retention",
+            "quote": "수거 후 남겨야 하는 재고는 권장 재고, 모델 Q90, 과거 필요 재고 Q90 중 가장 큰 값으로 정한다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "O22",
+      "group": "replenishment",
+      "question": "청림학사 대여소 60분 기준으로는 몇 대 보충해야 돼?",
+      "expected": {
+        "tools": [
+          "station_inventory",
+          "demand_prediction",
+          "event_search",
+          "event_adjustment"
+        ],
+        "fields": {
+          "data.station.horizonMinutes": 60,
+          "stationEvidence.baseReplenish": 7
+        },
+        "answer_contains": [
+          "60분 대응",
+          "기본 보충 7대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "고정된 입력에서 정책 도구가 반환한 수치만 확인하는 문항.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O23",
+      "group": "replenishment",
+      "question": "청림학사 60분 보충량과 행사 영향 확인",
+      "expected": {
+        "tools": [
+          "station_inventory",
+          "demand_prediction",
+          "event_search",
+          "event_adjustment"
+        ],
+        "fields": {
+          "data.station.horizonMinutes": 60,
+          "stationEvidence.baseReplenish": 7,
+          "stationEvidence.adjustmentStatus": "no_event",
+          "stationEvidence.additionalBikes": 0,
+          "stationEvidence.suggestedReplenish": 7
+        },
+        "answer_contains": [
+          "60분 대응",
+          "기본 보충 7대",
+          "기본 보충량을 사용"
+        ]
+      },
+      "request": {
+        "mode": "station",
+        "stationId": "ST1485",
+        "horizonMinutes": 60
+      },
+      "policy_rag": {
+        "relevant_document_ids": [
+          "ops_replenishment",
+          "ops_event_adjustment"
+        ],
+        "reason": "60분 기본 보충량과 행사 보정 여부를 함께 물어 두 근거가 필요함",
+        "include_in_retrieval": true,
+        "reference_evidence": [
+          {
+            "id": "ops_replenishment",
+            "quote": "기본 보충량은 max(0, 권장 재고 − 현재 재고)로 계산한다."
+          },
+          {
+            "id": "ops_event_adjustment",
+            "quote": "행사 때문에 더 보충할지는 근처 일정만으로 결정하지 않는다. 같은 대여소·요일·시간대의 경기일과 비경기일 표본을 비교하고 근거가 충분한 경우만 기본 목표에 더할 양을 검토한다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "O24",
+      "group": "replenishment",
+      "question": "지금 기본 보충 후보 우선순위 알려줘",
+      "expected": {
+        "tools": [
+          "replenishment_candidates"
+        ],
+        "fields": {
+          "data.candidates.0.name": "관저동 건양대학교 청림학사",
+          "data.candidates.0.baseReplenish": 5,
+          "data.candidates.1.name": "둔산동 시청역",
+          "data.candidates.1.baseReplenish": 3
+        },
+        "answer_contains": [
+          "30분 보충 후보",
+          "기본 보충 5대",
+          "기본 보충 3대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": [
+          "ops_priority"
+        ],
+        "reason": "보충 후보의 숫자는 조회하고 순위를 정한 기준은 문서에서 확인함",
+        "include_in_retrieval": true,
+        "reference_evidence": [
+          {
+            "id": "ops_priority",
+            "quote": "보충 후보 우선순위는 보충 전후의 과거 표본상 예상 부족량 감소분인 priorityScore가 큰 순으로 정한다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "O25",
+      "group": "plan",
+      "question": "지금 작업에서 보충 1순위가 청림학사 맞아?",
+      "expected": {
+        "tools": [
+          "work_plan"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "보충 1순위는 관저동 건양대학교 청림학사",
+          "공급 4대",
+          "실제 다음 단계는 관저동 건양대학교병원"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "현재 작업안에 저장된 단계·합계를 그대로 확인하는 문항.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O26",
+      "group": "plan",
+      "question": "다음 방문은 어디고 거기서 뭘 해?",
+      "expected": {
+        "tools": [
+          "work_plan"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "다음 단계 · 관저동 건양대학교병원",
+          "수거 4대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "현재 작업안에 저장된 단계·합계를 그대로 확인하는 문항.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O27",
+      "group": "plan",
+      "question": "오늘 재배치 작업 전체 수거와 공급 합계를 보여줘",
+      "expected": {
+        "tools": [
+          "work_plan"
+        ],
+        "fields": {
+          "data.workPlan.collected": 7,
+          "data.workPlan.delivered": 7
+        },
+        "answer_contains": [
+          "수거 7대",
+          "공급 7대",
+          "최종 적재 0대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "현재 작업안에 저장된 단계·합계를 그대로 확인하는 문항.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O28",
+      "group": "plan",
+      "question": "대전역 수거를 만저 하면 안될까?",
+      "expected": {
+        "tools": [
+          "work_plan"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "대전역의 수거 3대",
+          "최대 7대",
+          "차량 한도 6대를 초과"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": [
+          "ops_route_order"
+        ],
+        "reason": "수거 순서 변경이 가능한지 안전 조건과 판단 기준을 확인함",
+        "include_in_retrieval": true,
+        "reference_evidence": [
+          {
+            "id": "ops_route_order",
+            "quote": "남은 작업의 순서를 바꿀 때는 적재량을 다시 계산해 공급 전에 필요한 자전거가 있고 차량 적재 한도를 넘지 않는지 확인한다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "O29",
+      "group": "plan",
+      "question": "청림학사 공급부터 먼저 하면 안 돼?",
+      "expected": {
+        "tools": [
+          "work_plan"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "청림학사",
+          "공급에 4대가 부족"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": [
+          "ops_route_order"
+        ],
+        "reason": "공급을 먼저 할 때 수거 선행 및 차량 한도를 확인함",
+        "include_in_retrieval": true,
+        "reference_evidence": [
+          {
+            "id": "ops_route_order",
+            "quote": "남은 작업의 순서를 바꿀 때는 적재량을 다시 계산해 공급 전에 필요한 자전거가 있고 차량 적재 한도를 넘지 않는지 확인한다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "O30",
+      "group": "plan",
+      "question": "작업 경로에서 다음 방문 대여소가 어디야?",
+      "expected": {
+        "tools": [
+          "work_plan"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "현재 화면에 확인할 작업안이 없습니다"
+        ]
+      },
+      "request": {
+        "plan": null
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "현재 작업안에 저장된 단계·합계를 그대로 확인하는 문항.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O31",
+      "group": "plan",
+      "question": "병원 수거가 끝나면 바로 어디에 내려놔?",
+      "expected": {
+        "tools": [
+          "work_plan"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "관저동 건양대학교 청림학사",
+          "공급 4대"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "현재 작업안에 저장된 단계·합계를 그대로 확인하는 문항.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O32",
+      "group": "weather",
+      "question": "현재 대전 기온을 알려줘",
+      "expected": {
+        "tools": [
+          "weather_observation"
+        ],
+        "fields": {
+          "data.weather.temperature": 7.2
+        },
+        "answer_contains": [
+          "기온 7.2℃",
+          "17:00"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "날씨 관측값과 관측 시각을 조회하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O33",
+      "group": "weather",
+      "question": "지금 비 와? 강수량도 궁금해",
+      "expected": {
+        "tools": [
+          "weather_observation"
+        ],
+        "fields": {
+          "data.weather.rainMm": 0
+        },
+        "answer_contains": [
+          "강수량 0mm"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "날씨 관측값과 관측 시각을 조회하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O34",
+      "group": "weather",
+      "question": "어제 오후 6시에 대전 날씨 어땠어?",
+      "expected": {
+        "tools": [
+          "weather_snapshot"
+        ],
+        "fields": {
+          "data.snapshot.날씨.found": true,
+          "data.weather.temperature": 6.5
+        },
+        "answer_contains": [
+          "저장된 날씨",
+          "기온 6.5℃",
+          "강수량 0.2mm"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "날씨 관측값과 관측 시각을 조회하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O35",
+      "group": "weather",
+      "question": "11월 17일 17시 대전 기온 기록 있어?",
+      "expected": {
+        "tools": [
+          "weather_snapshot"
+        ],
+        "fields": {
+          "data.snapshot.날씨.found": false
+        },
+        "answer_contains": [
+          "저장된 날씨 관측이 없습니다"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "날씨 관측값과 관측 시각을 조회하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O36",
+      "group": "weather",
+      "question": "내일 오후 6시 대전에서 비가 왔는지 날씨 관측으로 보여줘",
+      "expected": {
+        "tools": [
+          "weather_snapshot"
+        ],
+        "fields": {},
+        "answer_contains": [
+          "아직 지나지 않아",
+          "저장된 관측을 조회할 수 없습니다"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "날씨 관측값과 관측 시각을 조회하는 문제.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O37",
+      "group": "briefing",
+      "question": "오늘 브리핑 해줘. 행사랑 날씨, 진행 작업을 한꺼번에 보고 싶어",
+      "expected": {
+        "tools": [
+          "event_search",
+          "weather_observation",
+          "work_plan"
+        ],
+        "fields": {
+          "data.weather.temperature": 7.2,
+          "data.workPlan.totalSteps": 5
+        },
+        "answer_contains": [
+          "아티언스 대전 페스티벌",
+          "기온 7.2℃",
+          "1/5단계 완료"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "행사·날씨·작업 정보 합성 문제. 행사 검색 지표에 포함하려면 별도의 행사 정답 ID가 필요함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O38",
+      "group": "briefing",
+      "question": "오늘 브리핑 버튼에서 행사·날씨·작업 같이 확인",
+      "expected": {
+        "tools": [
+          "event_search",
+          "weather_observation",
+          "work_plan"
+        ],
+        "fields": {
+          "data.workPlan.collected": 7,
+          "data.weather.rainMm": 0
+        },
+        "answer_contains": [
+          "아티언스 대전 페스티벌",
+          "강수량 0mm",
+          "수거 7대"
+        ]
+      },
+      "request": {
+        "mode": "briefing"
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "행사·날씨·작업 정보 합성 문제. 행사 검색 지표에 포함하려면 별도의 행사 정답 ID가 필요함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O39",
+      "group": "briefing",
+      "question": "작업안이 없는 상태에서 오늘 행사와 날씨 브리핑",
+      "expected": {
+        "tools": [
+          "event_search",
+          "weather_observation",
+          "work_plan"
+        ],
+        "fields": {
+          "data.weather.temperature": 7.2
+        },
+        "answer_contains": [
+          "아티언스 대전 페스티벌",
+          "현재 화면에 확인할 작업안이 없습니다"
+        ]
+      },
+      "request": {
+        "mode": "briefing",
+        "plan": null
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "행사·날씨·작업 정보 합성 문제. 행사 검색 지표에 포함하려면 별도의 행사 정답 ID가 필요함.",
+        "include_in_retrieval": false
+      }
+    },
+    {
+      "id": "O40",
+      "group": "briefing",
+      "question": "오늘 재고 변동 1위 대여소랑 지금 날씨 같이 알려줘",
+      "expected": {
+        "tools": [
+          "stock_activity",
+          "weather_observation"
+        ],
+        "fields": {
+          "data.stockActivity.topStations.0.id": "ST9101",
+          "data.weather.temperature": 7.2
+        },
+        "answer_contains": [
+          "1위. 정동 대전역",
+          "기온 7.2℃"
+        ]
+      },
+      "policy_rag": {
+        "relevant_document_ids": null,
+        "reason": "행사·날씨·작업 정보 합성 문제. 행사 검색 지표에 포함하려면 별도의 행사 정답 ID가 필요함.",
+        "include_in_retrieval": false
+      }
+    }
+  ],
+  "policy_label_source_sha256": "1baf83a83e1f1db33969d801672f82229004cd3d958c70c90511dfe8b07ce929",
+  "policy_label_rule": "운영 규칙의 직접 근거가 필요한 문항만 검색을 평가한다. 34개는 기존 도구·필드·화면 검사로 사용한다."
+}

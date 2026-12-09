@@ -1,0 +1,35 @@
+{
+  "rows": 410106,
+  "horizons": [
+    30,
+    60,
+    90
+  ],
+  "panels": {
+    "30": {
+      "origins": 96,
+      "rows": 136702,
+      "first_time": "2026-03-11 11:30:00",
+      "last_time": "2026-03-23 19:30:00",
+      "baseline_available_rows": 127447
+    },
+    "60": {
+      "origins": 96,
+      "rows": 136702,
+      "first_time": "2026-03-11 11:00:00",
+      "last_time": "2026-03-23 16:30:00",
+      "baseline_available_rows": 127448
+    },
+    "90": {
+      "origins": 96,
+      "rows": 136702,
+      "first_time": "2026-03-11 11:00:00",
+      "last_time": "2026-03-23 16:00:00",
+      "baseline_available_rows": 127450
+    }
+  },
+  "model_targets_nonnegative": true,
+  "model_q90_ge_q80": true,
+  "duplicate_station_time_horizon_rows": 0,
+  "runtime_roundtrip_rows": 192
+}

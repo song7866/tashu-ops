@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c121c"><meta name="description" content="타슈 관리자용 모니터링, 부족 판단 및 재배치 작업 화면">
+  <title>TASHU OPS · 타슈 통합 관제</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/leaflet/leaflet.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="live.css"><link rel="stylesheet" href="themes.css">
+  <script src="assets/leaflet/leaflet.js" defer></script><script src="planner.js" defer></script><script src="assessment.js" defer></script><script src="workflow.js" defer></script><script src="map-adapter.js" defer></script><script src="app.js" defer></script>
+</head>
+<body data-tab="overview" data-theme="dark">
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <aside class="sidebar" aria-label="주 메뉴">
+    <a class="brand" href="index.html" aria-label="타슈 관제 홈"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M10 8h25l-3 6H22l-9 19H5l9-19H7z" fill="currentColor"/><path d="m25 21 5 12h-8l-3-7z" fill="currentColor" opacity=".5"/></svg></a>
+    <span class="rail-label">WORKSPACE</span>
+    <nav><button class="nav-item active" data-nav="overview" aria-current="page"><span data-icon="dashboard"></span><span>통합 관제</span></button><button class="nav-item" data-nav="risk"><span data-icon="chart"></span><span>부족 예측</span></button><button class="nav-item" data-nav="rebalance"><span data-icon="route"></span><span>재배치</span></button><button class="nav-item" id="eventsBtn"><span data-icon="clock"></span><span>행사 검색</span></button><button class="nav-item" id="historyBtn"><span data-icon="history"></span><span>작업 기록</span></button><button class="nav-item" data-nav="developer"><span data-icon="layers"></span><span>개발자</span></button></nav>
+    <div class="rail-bottom"><button class="nav-item" id="settingsBtn"><span data-icon="settings"></span><span>설정</span></button><button class="nav-item" id="helpBtn"><span data-icon="help"></span><span>안내</span></button><div class="avatar">관</div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="service-name">TASHU <span>OPS</span><span class="top-divider"></span><span class="service-sub">대전광역시 자전거 통합 관제</span></div><div class="top-actions"><span class="demo-pill" id="connectionBadge"><i></i> 연결 대기</span><span class="scenario-time">수신 <strong id="receivedTime">—</strong></span><button id="themeToggle" class="theme-toggle" aria-label="라이트 모드로 전환"><span data-icon="sun"></span><span id="themeLabel">라이트</span></button><div class="operator"><div class="operator-mark">OP</div><span>운영 관리자<small>대전 관제센터</small></span></div></div></header>
+    <main id="main">
+      <section class="page-heading"><div><div class="eyebrow" id="pageEyebrow" hidden></div><h1 id="pageTitle">타슈 통합 관제</h1><p id="pageSubtitle" hidden></p></div><div class="heading-tools"><label class="search-box"><span data-icon="search"></span><input id="stationSearch" type="search" placeholder="대여소 이름 또는 ID 검색" aria-label="대여소 검색"><kbd>/</kbd></label><button id="refreshBtn" class="button secondary"><span data-icon="refresh"></span>새로고침</button></div></section>
+      <div class="context-row"><div class="context-left"><span class="context-chip" id="dataMode"><span data-icon="layers"></span>연결 중</span><span id="dataStatus" role="status">타슈 API 재고를 불러옵니다.</span></div><span class="context-right" id="dataFreshness">수신 대기</span></div>
+      <div class="model-status-strip" aria-live="polite"><span id="modelConnection" class="model-state">예측 연결 대기</span><span id="demandReference"></span><span id="weatherStatus">날씨 연결 대기</span></div>
+
+      <section id="overviewPage" class="tab-page" aria-label="통합 관제">
+        <div class="panel overview-conditions">
+          <section id="overviewWeather" class="overview-weather" aria-label="대전 날씨" aria-live="polite">
+            <div class="weather-current"><span class="weather-main-icon" data-icon="thermometer" aria-hidden="true"></span><div><span class="weather-location">대전 날씨</span><strong id="weatherTemperature">—</strong><small id="weatherObserved">날씨 확인 중</small></div></div>
+            <div class="weather-metric"><span data-icon="rain" aria-hidden="true"></span><div><span>강수량</span><strong id="weatherRain">—</strong></div></div>
+            <div class="weather-metric"><span data-icon="wind" aria-hidden="true"></span><div><span>풍속</span><strong id="weatherWind">—</strong></div></div>
+            <div class="weather-metric"><span data-icon="droplet" aria-hidden="true"></span><div><span>습도</span><strong id="weatherHumidity">—</strong></div></div>
+          </section>
+          <button type="button" class="button secondary overview-briefing" id="briefingBtn" aria-haspopup="dialog"><span data-icon="list" aria-hidden="true"></span>오늘 브리핑</button>
+        </div>
+        <div class="monitor-summary graphic-summary">
+          <article class="monitor-stat graphic-stat stat-network">
+            <div class="stat-heading"><span class="stat-glyph" data-icon="pin"></span><small class="stat-label">모니터링 대여소</small></div>
+            <div class="stat-body"><div class="stat-value"><strong id="totalStations">—</strong><span>개소</span></div></div>
+            <div class="stat-foot"><div id="stationMix" class="stat-mix" role="img" aria-label="대여소 재고 상태 분포: 수신 대기"></div><div class="stat-mix-legend"><span><i class="dot red mix-empty"></i>없음</span><span><i class="dot amber mix-low"></i>주의</span><span><i class="dot teal mix-normal"></i>정상</span></div></div>
+          </article>
+          <article class="monitor-stat graphic-stat stat-bikes">
+            <div class="stat-heading"><span class="stat-glyph" data-icon="bike"></span><small class="stat-label">대여 가능 자전거</small></div>
+            <div class="stat-body"><div class="stat-value"><strong id="totalStock">—</strong><span>대</span></div></div>
+            <div class="stat-foot"><small>대여소당 평균</small><span id="averageStock">—</span></div>
+          </article>
+          <article class="monitor-stat graphic-stat stat-empty">
+            <div class="stat-heading"><span class="stat-glyph" data-icon="bike"></span><small class="stat-label">자전거 없음</small></div>
+            <div class="stat-body"><div class="stat-value"><strong id="emptyCount">—</strong><span>개소</span></div><div id="emptyGauge" class="stat-gauge" role="img" aria-label="자전거 없는 대여소 비율: 수신 대기"></div></div>
+          </article>
+          <article class="monitor-stat graphic-stat stat-low">
+            <div class="stat-heading"><span class="stat-glyph" data-icon="alert"></span><small class="stat-label">부족 주의 <span id="thresholdLabel">1–3대</span></small></div>
+            <div class="stat-body"><div class="stat-value"><strong id="lowCount">—</strong><span>개소</span></div><div id="lowGauge" class="stat-gauge" role="img" aria-label="부족 주의 대여소 비율: 수신 대기"></div></div>
+          </article>
+        </div>
+        <div class="overview-monitor-grid">
+          <section class="panel daily-activity" aria-labelledby="dailyActivityTitle">
+            <div class="panel-heading daily-activity-heading">
+              <h2 id="dailyActivityTitle">오늘 이용 요약</h2>
+              <p class="daily-activity-window"><span data-icon="clock" aria-hidden="true"></span><span id="dailyActivityWindow" role="status">대전 전체 · 재고 스냅샷 집계 중</span></p>
+            </div>
+            <div class="daily-activity-body">
+              <div class="daily-activity-movement">
+                <h3>관측 재고 변동</h3>
+                <dl class="daily-activity-totals">
+                  <div class="daily-metric daily-metric-down"><dt><span aria-hidden="true">↓</span> 재고 감소</dt><dd id="dailyStockDecrease">—</dd></div>
+                  <div class="daily-metric daily-metric-up"><dt><span aria-hidden="true">↑</span> 재고 증가</dt><dd id="dailyStockIncrease">—</dd></div>
+                </dl>
+                <div id="dailyActivityMix" class="daily-activity-mix daily-bar" aria-hidden="true" hidden></div>
+              </div>
+              <div class="daily-activity-ranking">
+                <h3>재고 변동 상위 대여소</h3>
+                <ol id="dailyTopStations" role="list"></ol>
+                <p id="dailyActivityEmpty">관측값을 불러오는 중입니다.</p>
+              </div>
+            </div>
+            <div class="daily-activity-footer">
+              <dl class="daily-activity-rentals"><dt><span data-icon="bike" aria-hidden="true"></span> 실제 대여 건수</dt><dd id="dailyRentals">실시간 집계 미제공</dd></dl>
+              <p class="daily-activity-note">재고 변동에는 대여·반납·재배치가 함께 반영될 수 있습니다.</p>
+            </div>
+          </section>
+          <div id="overviewMapHost"></div>
+        </div>
+      </section>
+
+      <section id="riskPage" class="tab-page" aria-label="부족 예측" hidden>
+        <div class="workspace-grid">
+          <div class="risk-main">
+            <section class="panel risk-toolbar compact-filter-panel" aria-label="예측 조건">
+              <div id="modelForm" class="prediction-controls">
+                <div class="prediction-primary">
+                  <label>대응 시간<select id="modelHorizon" aria-label="예측 시점"><option value="30">30분</option><option value="60">60분</option></select></label>
+                  <label>지역<select id="modelDistrict" aria-label="예측 적용 지역"><option>전체 지역</option><option>유성구</option><option>서구</option><option>중구</option><option>동구</option><option>대덕구</option></select></label>
+                </div>
+              </div>
+            </section>
+            <section class="panel assessment-panel"><div class="section-head"><div><h2>보충 제안</h2></div><span class="subtle" id="assessmentSource" hidden></span></div><div class="assessment-summary" id="assessmentSummary"></div><p class="assessment-warnings" id="assessmentWarnings" hidden></p><div class="assessment-table table-scroll"><table><thead><tr><th scope="col"><span class="sr-only">선택</span></th><th scope="col">대여소</th><th scope="col">현재</th><th scope="col" id="assessmentInventoryHeading">권장 재고</th><th scope="col">보충</th><th scope="col">우선</th></tr></thead><tbody id="assessmentRows"></tbody></table><div class="empty-state" id="assessmentEmpty">수요 근거를 불러오는 중입니다.</div></div><div class="table-footer"><span id="assessmentRange">—</span><div><button id="riskPrev" class="icon-button" aria-label="이전 보충 대상">‹</button><span id="riskPageNumber">1</span><button id="riskNext" class="icon-button" aria-label="다음 보충 대상">›</button></div></div></section>
+            <div id="riskMapHost"></div>
+          </div>
+          <aside class="panel task-panel"><div class="panel-heading"><h2>선택한 대여소</h2><span class="count-badge" id="selectedCount">0</span></div><div class="selected-summary" id="selectedSummary">대여소를 선택하세요.</div><div id="selectedTargetList" class="selected-target-list"></div><div class="task-panel-bottom"><p class="selection-limit">최대 4곳</p><button class="button primary full" id="prepareJob" disabled><span data-icon="route"></span>재배치 계획</button></div></aside>
+        </div>
+      </section>
+
+      <section id="rebalancePage" class="tab-page" aria-label="재배치 작업" hidden>
+        <div class="assistant-actions">
+          <button type="button" class="button secondary" id="workSummaryBtn" aria-haspopup="dialog" disabled><span data-icon="list"></span>작업 요약</button>
+        </div>
+        <div id="executionEmpty" class="panel empty-state"><span data-icon="route"></span><h2>아직 준비된 작업안이 없습니다.</h2><p>부족 예측에서 보충할 대여소를 선택한 뒤 작업안을 만들어주세요.</p><button class="button primary" id="goToRisk">부족 예측으로 이동</button></div>
+        <div id="emptyChatHost">
+          <section class="panel rebalance-chat" id="rebalanceChat" aria-labelledby="rebalanceChatTitle">
+            <div class="panel-heading"><h2 id="rebalanceChatTitle">재배치 채팅</h2></div>
+            <div class="rebalance-chat-body">
+              <p id="rebalanceChatHint" class="assistant-context">재배치 기준, 과거 대여소 재고, 저장된 날씨를 물어볼 수 있어요. 예를 들어 “어제 오후 6시 대전역 대여소 재고가 몇 대였어?”</p>
+              <ol id="rebalanceChatMessages" class="rebalance-chat-messages" role="log" aria-label="질문과 답변"></ol>
+              <form id="rebalanceChatForm" class="rebalance-chat-form">
+                <label for="rebalanceChatInput" class="sr-only">재배치 질문</label>
+                <input type="text" id="rebalanceChatInput" maxlength="300" placeholder="재배치나 과거 기록에 대해 질문하세요" required>
+                <button type="submit" class="button primary" id="rebalanceChatSend">보내기</button>
+              </form>
+            </div>
+          </section>
+        </div>
+        <div id="executionContent" hidden><div class="execution-top panel"><div><span class="section-kicker">REBALANCING WORKSPACE</span><strong id="jobTitle">재배치 작업안</strong><span class="rules-label" id="jobSource">—</span></div><div class="execution-top-actions"><div class="execution-plan-clock"><span class="subtle" id="jobFreshness">—</span><small>작업안 고정 · 재계산 시 갱신</small></div><button class="button secondary small" id="resetJob" type="button">계획 초기화</button></div></div><div class="execution-grid"><div><div id="executionMapHost"></div><div id="executionNotice" class="condition-note"></div><div id="executionChatHost"></div></div><aside class="panel execution-panel"><div class="panel-heading"><h2>작업 진행</h2><span class="rules-label" id="jobStatus">준비</span></div><div class="execution-settings"><label>출발 지점<select id="startStation"></select></label><div><label>시작 적재<input type="number" id="initialLoad" min="0" max="100" value="0">대</label><label>적재 한도<input type="number" id="vehicleCapacity" min="1" max="100" value="20">대</label></div><button class="button secondary full" id="calculateRoute"><span data-icon="refresh"></span>경로 계산</button></div><div id="executionStats" class="execution-stats"></div><div id="routeWarnings" class="route-warnings"></div><div class="execution-progress"><span id="progressLabel">경로 계산 대기</span><progress id="jobProgress" max="1" value="0"></progress></div><div id="executionSteps"></div><div class="execution-actions"><button class="button primary full" id="startJob" disabled>작업 시작</button><button class="button primary full" id="completeStep" hidden>현재 단계 완료</button><button class="button secondary" id="pauseJob" hidden>일시 정지</button><button class="button secondary" id="resumeJob" hidden>작업 재개</button><button class="text-button" id="cancelJob" hidden>작업 취소</button></div><p class="execution-local-note">작업 상태는 이 브라우저의 수동 기록입니다. 실제 차량 배차·위치 추적·재고 변경은 실행되지 않습니다.</p></aside></div></div>
+      </section>
+      <section id="developerPage" class="tab-page" aria-label="개발자" hidden>
+        <nav class="developer-section-nav" aria-label="개발자 메뉴">
+          <a data-developer-section href="#developer">RAG 성능 평가</a>
+          <a data-developer-section href="#developerModels">기계학습 모델</a>
+          <a data-developer-section href="#developerOperations">수집·API 관리</a>
+        </nav>
+        <section id="developerRagSection" class="rag-report" aria-labelledby="ragReportTitle">
+          <header class="rag-report-heading">
+            <div>
+              <h2 id="ragReportTitle">RAG 성능 평가</h2>
+              <p>대전 행사 문서 검색과 재배치 도우미의 운영 질문 응답을 평가했습니다.</p>
+            </div>
+          </header>
+          <p id="ragReportStatus" class="developer-status" role="status">평가 결과를 불러오는 중입니다.</p>
+          <div id="ragReportContent" hidden>
+            <div id="ragReportMetrics" class="rag-report-metrics"></div>
+            <div class="rag-report-grid">
+              <section class="panel rag-report-panel" aria-labelledby="ragTuningTitle">
+                <div class="rag-panel-heading">
+                  <h3 id="ragTuningTitle">검색 설정 비교</h3>
+                  <p id="ragTuningScope"></p>
+                </div>
+                <div id="ragChosen" class="rag-chosen"></div>
+                <p class="rag-fixed-settings" id="ragFixedSettings"></p>
+                <div class="rag-table-wrap" tabindex="0" role="region" aria-label="검색 설정별 성능">
+                  <table class="rag-table">
+                    <thead><tr><th scope="col">문자 n-gram</th><th scope="col">최소 유사도</th><th scope="col">Recall@5</th><th scope="col">MRR@5</th><th scope="col">일정 없음</th></tr></thead>
+                    <tbody id="ragTuningRows"></tbody>
+                  </table>
+                </div>
+                <p class="rag-panel-note">같은 2–4그램에서 최소 유사도 0.10은 일정 없음 문항 한 건에 다른 일정을 반환했고, 0.25는 일부 정답 문서를 놓쳤습니다. 선택 기준은 Recall@5, 일정 없음 정답 수, MRR@5 순이며 동점일 때는 가이드의 범위를 우선했습니다.</p>
+              </section>
+              <div class="rag-report-side">
+                <section class="panel rag-report-panel" aria-labelledby="ragTestTitle">
+                  <div class="rag-panel-heading rag-test-heading">
+                    <div><h3 id="ragTestTitle">행사 문서 검색</h3><p id="ragTestScope"></p></div>
+                    <label class="rag-k-select">평가 범위<select id="ragTopK">
+                      <option value="1">Top-1</option><option value="3">Top-3</option><option value="5" selected>Top-5</option>
+                    </select></label>
+                  </div>
+                  <div class="rag-table-wrap">
+                    <table class="rag-table rag-test-table">
+                      <thead><tr><th scope="col">지표</th><th scope="col">기존 검색</th><th scope="col">배포 설정</th></tr></thead>
+                      <tbody id="ragTestRows"></tbody>
+                    </table>
+                  </div>
+                  <p class="rag-panel-note" id="ragTestComposition"></p>
+                  <p class="rag-panel-note" id="ragTestHistory"></p>
+                </section>
+                <section class="panel rag-report-panel" aria-labelledby="ragQualityTitle">
+                  <div class="rag-panel-heading">
+                    <h3 id="ragQualityTitle">LLM 및 화면 답변</h3>
+                    <p id="ragQualityScope"></p>
+                  </div>
+                  <dl class="rag-quality-list" id="ragQualityMetrics"></dl>
+                </section>
+              </div>
+            </div>
+            <details class="panel rag-report-details">
+              <summary>지표 정의와 개선 사례</summary>
+              <div class="rag-details-content">
+                <dl>
+                  <dt>Hit@K</dt><dd>상위 K개 결과에 정답 문서가 하나 이상 들어간 질문의 비율</dd>
+                  <dt>Recall@K</dt><dd>상위 K개 결과에서 찾은 전체 정답 문서의 비율을 질문별로 계산한 평균</dd>
+                  <dt>MRR@K</dt><dd>상위 K개에서 첫 정답 문서 순위의 역수를 계산한 평균</dd>
+                  <dt>정답 문서 모두 검색</dt><dd>상위 K개 결과에 정답 문서가 모두 포함된 질문의 수</dd>
+                  <dt>일정 없음</dt><dd>해당 일정이 없을 때 검색 도구가 빈 목록을 반환한 건수</dd>
+                </dl>
+                <ul id="ragExamples"></ul>
+                <p id="ragEvaluationScope"></p>
+              </div>
+            </details>
+            <section id="ragOperationsReport" class="panel rag-report-panel" aria-labelledby="ragOperationsTitle" hidden>
+              <div class="rag-panel-heading">
+                <h3 id="ragOperationsTitle">재배치 도우미 운영 질문</h3>
+                <p id="ragOperationsScope"></p>
+              </div>
+              <div class="rag-table-wrap" tabindex="0" role="region" aria-label="운영 질문 유형별 성능">
+                <table class="rag-table">
+                  <thead><tr><th scope="col">질문 유형</th><th scope="col">문항 수</th><th scope="col">조회 도구 일치</th><th scope="col">근거 답변 충족</th></tr></thead>
+                  <tbody id="ragOperationsRows"></tbody>
+                  <tfoot id="ragOperationsTotal"></tfoot>
+                </table>
+              </div>
+              <p class="rag-panel-note">고정된 시연용 재고·날씨·작업안을 사용했습니다. 생성 안내를 끈 상태에서 조회 도구와 수치·목록·안내 문구를 정답표와 대조했습니다.</p>
+              <p class="rag-panel-note" id="ragOperationsLlm"></p>
+              <details class="rag-report-details">
+                <summary>운영 질문과 오답 사례</summary>
+                <div class="rag-details-content"><ul id="ragOperationsExamples"></ul></div>
+              </details>
+            </section>
+          </div>
+        </section>
+        <section id="developerModelSection" class="rag-report" aria-labelledby="mlReportTitle" hidden>
+          <header class="rag-report-heading">
+            <div>
+              <h2 id="mlReportTitle">기계학습 모델 평가</h2>
+              <p>배포 설정과 재고 예측·새 부족 경보·필요 재고의 실험 결과입니다.</p>
+            </div>
+          </header>
+          <p id="mlReportStatus" class="developer-status" role="status">모델 평가 결과를 불러오는 중입니다.</p>
+          <div id="mlReportContent" hidden>
+            <section class="panel rag-report-panel" aria-labelledby="mlSettingsTitle">
+              <div class="rag-panel-heading">
+                <h3 id="mlSettingsTitle">배포 하이퍼파라미터</h3>
+                <p>같은 설정을 사용하는 시간 범위는 한 줄에 표시했습니다.</p>
+              </div>
+              <div class="rag-table-wrap" tabindex="0" role="region" aria-label="기계학습 모델 설정">
+                <table class="rag-table ml-settings-table">
+                  <thead><tr><th scope="col">예측 대상</th><th scope="col">모델</th><th scope="col">학습률</th><th scope="col">반복</th><th scope="col">최대 리프</th><th scope="col">리프 최소 표본</th><th scope="col">L2</th><th scope="col">적용 설정</th></tr></thead>
+                  <tbody id="mlSettingRows"></tbody>
+                </table>
+              </div>
+            </section>
+            <div class="ml-comparison-grid">
+              <section class="panel rag-report-panel" aria-labelledby="mlStockTitle">
+                <div class="rag-panel-heading">
+                  <h3 id="mlStockTitle">미래 재고</h3>
+                  <p>평가 RMSE · 낮을수록 좋음</p>
+                </div>
+                <div class="rag-table-wrap">
+                  <table class="rag-table ml-comparison-table">
+                    <thead><tr><th scope="col">시점</th><th scope="col">현재 재고 유지</th><th scope="col">배포 모델</th></tr></thead>
+                    <tbody id="mlStockRows"></tbody>
+                  </table>
+                </div>
+                <p class="rag-panel-note">HGB와 LightGBM, 변화량 반영 계수 5개를 검증 RMSE로 비교했습니다. 평가 RMSE는 소폭 낮아졌고 이전 모델 대비 MAE는 높아졌습니다.</p>
+              </section>
+              <section class="panel rag-report-panel" aria-labelledby="mlShortageTitle">
+                <div class="rag-panel-heading">
+                  <h3 id="mlShortageTitle">새 부족 경보</h3>
+                  <p>평가 F1 · 높을수록 좋음</p>
+                </div>
+                <div class="rag-table-wrap">
+                  <table class="rag-table ml-comparison-table">
+                    <thead><tr><th scope="col">시점</th><th scope="col">현재 4대 규칙</th><th scope="col">배포 모델</th></tr></thead>
+                    <tbody id="mlShortageRows"></tbody>
+                  </table>
+                </div>
+                <p class="rag-panel-note">계열·클래스 가중치·경보 임계값을 검증 F1로 골랐습니다. 4대 규칙보다 정밀도는 높고 재현율은 낮았습니다.</p>
+              </section>
+              <section class="panel rag-report-panel" aria-labelledby="mlRequiredTitle">
+                <div class="rag-panel-heading">
+                  <h3 id="mlRequiredTitle">필요 재고</h3>
+                  <p>검증 Q80·Q90 손실 합 · 낮을수록 좋음</p>
+                </div>
+                <div class="rag-table-wrap">
+                  <table class="rag-table ml-required-table">
+                    <thead><tr><th scope="col">구간</th><th scope="col"><abbr title="HistGradientBoosting">HGB</abbr></th><th scope="col">LightGBM</th><th scope="col">통계 기준선</th></tr></thead>
+                    <tbody id="mlRequiredRows"></tbody>
+                  </table>
+                </div>
+                <p class="rag-panel-note">두 학습 계열 중 구간별 손실이 작은 쪽을 시범 배포했습니다. 세 구간 모두 과거 통계 기준선의 손실이 더 낮았습니다.</p>
+              </section>
+            </div>
+            <p class="ml-evaluation-note">표는 기존 실험에서 비교한 후보의 결과입니다. 재고와 새 부족 경보는 약 3일간의 관측을 사용했고, 필요 재고는 이미 검토한 기간을 회고 평가했습니다.</p>
+          </div>
+        </section>
+        <section id="developerOperationsSection" aria-labelledby="developerOperationsTitle" hidden>
+          <div class="developer-operations-heading">
+            <h2 id="developerOperationsTitle">수집·API 관리</h2>
+          </div>
+          <p id="developerStatus" class="developer-status" role="status">수집 상태를 확인하는 중입니다.</p>
+          <div id="developerContent" hidden>
+            <div class="developer-summary" id="developerSummary"></div>
+            <div class="developer-grid">
+              <section class="panel developer-snapshots" aria-labelledby="developerSnapshotTitle">
+                <div class="panel-heading">
+                  <h2 id="developerSnapshotTitle">저장된 스냅샷</h2>
+                  <label><span class="sr-only">스냅샷 유형</span><select id="developerSnapshotKind">
+                    <option value="stock">재고</option><option value="weather">날씨</option>
+                  </select></label>
+                </div>
+                <p id="developerSnapshotStatus" class="developer-list-status" role="status"></p>
+                <div class="developer-table-wrap" tabindex="0" role="region" aria-label="스냅샷 목록">
+                  <table class="developer-table">
+                    <thead><tr><th scope="col">수신 시각 (한국시간)</th><th scope="col" id="developerObservedColumn" hidden>날씨 관측 시각</th><th scope="col">JSON 파일</th></tr></thead>
+                    <tbody id="developerSnapshotRows"></tbody>
+                  </table>
+                </div>
+                <div class="developer-list-actions"><button type="button" id="developerMore" class="button secondary small" hidden>이전 기록 더 보기</button></div>
+              </section>
+              <div class="developer-controls">
+                <section class="panel" aria-labelledby="developerProviderTitle">
+                  <div class="panel-heading"><h2 id="developerProviderTitle">API 상태</h2></div>
+                  <div id="developerProviders" class="developer-providers"></div>
+                </section>
+                <section class="panel" aria-labelledby="developerQuotaTitle">
+                  <div class="panel-heading"><h2 id="developerQuotaTitle">타슈 한도 초과 후 재시도</h2></div>
+                  <form id="developerQuotaForm" class="developer-quota">
+                    <p id="developerQuotaState" class="developer-quota-state"></p>
+                    <div class="developer-fields">
+                      <label>간격 (분)<input id="developerRetryMinutes" type="number" min="1" max="1440" required readonly></label>
+                      <label>일 최대 횟수<input id="developerMaxRetries" type="number" min="0" max="1440" required readonly aria-describedby="developerRetryHint"></label>
+                    </div>
+                    <p id="developerRetryHint">0회는 횟수 제한 없음입니다. 재시도 횟수는 한국시간 기준으로 날짜가 바뀌면 초기화됩니다.</p>
+                    <p id="developerReadOnly" hidden>설정을 바꾸려면 VS Code에서 8767번 포트를 전달하고 <a href="http://127.0.0.1:8767/#developer">개발자 주소</a>로 접속하세요.</p>
+                    <div class="developer-save" id="developerSaveActions" hidden><button class="button primary small" id="developerSave" type="submit">설정 저장</button><span id="developerSaveStatus" role="status"></span></div>
+                  </form>
+                </section>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+      <footer class="site-footer"><span>TASHU OPS <i>·</i> DAEJEON MOBILITY CONTROL</span><span>v0.8</span></footer>
+    </main>
+  </div>
+  <section class="panel map-panel" id="sharedMapPanel"><div class="panel-heading"><div class="panel-title"><h2 id="mapTitle">대여소 지도</h2><span class="count-badge" id="mapCount">—</span></div><div class="map-heading-tools"><label class="select-wrap" id="mapDistrictWrap"><select id="districtSelect" aria-label="지도 지역"><option>전체 지역</option><option>유성구</option><option>서구</option><option>중구</option><option>동구</option><option>대덕구</option></select><span data-icon="chevron"></span></label><button id="fitMap" class="button secondary small"><span data-icon="locate"></span>전체 보기</button></div></div><div class="map-toolbar"><div class="map-filters" id="mapFilters"><button class="active" data-status="all" aria-pressed="true">전체</button><button data-status="empty" aria-pressed="false"><i class="dot red"></i>없음</button><button data-status="low" aria-pressed="false"><i class="dot amber"></i>주의</button><button data-status="normal" aria-pressed="false"><i class="dot teal"></i>정상</button></div><span class="subtle" id="mapLegendNote">현재 API 재고</span></div><div class="map-canvas" id="mapCanvas"><div id="liveMap" aria-label="대전 실제 지도"></div><div class="map-caption"><span>DAEJEON</span><span id="mapCaption">현재 재고</span></div><div class="map-controls"><button id="zoomIn" aria-label="지도 확대">+</button><button id="zoomOut" aria-label="지도 축소">−</button></div><div class="map-empty" id="mapEmpty" hidden></div><div class="map-connection-note" id="mapConnectionNote" hidden></div></div><div class="map-bottom"><div id="inventoryLegend"><i class="dot teal"></i>정상<span class="legend-separator"></span><i class="dot amber"></i>주의<span class="legend-separator"></span><i class="dot red"></i>없음</div><div id="routeActionLegend" class="route-action-legend" aria-label="재배치 작업 구분" hidden><span class="route-pickup"><i></i>수거</span><span class="route-dropoff"><i></i>공급</span><span class="route-start"><i></i>출발</span><span class="route-transfer"><i></i>수거·공급</span></div><span id="mapBottomNote">대여소 선택 시 상세 보기 ↗</span></div></section>
+  <dialog id="eventDialog" class="standard-dialog" aria-labelledby="eventDialogTitle">
+    <div class="dialog-heading"><h2 id="eventDialogTitle">행사 검색</h2><button class="icon-button close-dialog" aria-label="닫기"><span data-icon="close"></span></button></div>
+    <p class="dialog-description" id="eventScope"></p>
+    <form id="eventSearchForm" class="event-search-form">
+      <div class="event-period-switch" role="group" aria-label="검색 기간">
+        <label><input type="radio" name="eventPeriod" value="day" id="eventDaily" checked><span>일별</span></label>
+        <label><input type="radio" name="eventPeriod" value="month" id="eventMonthly"><span>월별</span></label>
+      </div>
+      <label id="eventDateField">날짜<input type="date" id="eventDate" required></label>
+      <label id="eventMonthField" hidden>연월<input type="month" id="eventMonth" placeholder="YYYY-MM" pattern="[0-9]{4}-(0[1-9]|1[0-2])" title="예시 2026-12" required disabled></label>
+      <label>검색어<input type="search" id="eventQuery" maxlength="80" placeholder="행사명·지역·장소"></label>
+      <button type="submit" class="button primary">검색</button>
+      <label class="event-simulation-option"><input type="checkbox" id="eventIncludeSimulated"> 가상 일정 포함</label>
+    </form>
+    <p id="eventStatus" class="dialog-description" role="status"></p>
+    <ul id="eventResults" class="event-results"></ul>
+  </dialog>
+  <dialog id="assistantDialog" class="standard-dialog assistant-dialog" aria-labelledby="assistantTitle">
+    <div class="dialog-heading"><h2 id="assistantTitle"></h2><button type="button" class="icon-button close-dialog" aria-label="닫기"><span data-icon="close"></span></button></div>
+    <p id="assistantStatus" class="assistant-status" role="status"></p>
+    <div id="assistantAnswer" class="assistant-answer" aria-live="polite"></div>
+    <ul id="assistantSources" class="assistant-sources" aria-label="근거 자료"></ul>
+    <button type="button" id="assistantRetry" class="button secondary small" hidden>다시 불러오기</button>
+  </dialog>
+  <dialog id="detailDialog" class="drawer-dialog"><div id="detailContent"></div></dialog>
+  <dialog id="historyDialog" class="standard-dialog"><div class="dialog-heading"><h2>작업 기록</h2><button class="icon-button close-dialog" aria-label="닫기"><span data-icon="close"></span></button></div><p class="dialog-description">이 브라우저에서 직접 기록한 작업 진행 내역입니다.</p><div id="historyContent"></div></dialog>
+  <dialog id="settingsDialog" class="standard-dialog"><div class="dialog-heading"><h2>화면 설정</h2><button class="icon-button close-dialog" aria-label="닫기"><span data-icon="close"></span></button></div><label class="setting-row"><span><strong>색상 모드</strong><small>모든 탭에 적용됩니다.</small></span><select id="themeSelect"><option value="dark">다크 모드</option><option value="light">라이트 모드</option></select></label><label class="setting-row"><span><strong>모니터링 주의 기준</strong><small>현재 재고 1대부터 해당 대수까지 표시</small></span><select id="thresholdSelect"><option value="2">2대 이하</option><option value="3">3대 이하</option><option value="5">5대 이하</option></select></label><div class="dialog-actions"><button class="button primary close-dialog">완료</button></div></dialog>
+  <dialog id="helpDialog" class="standard-dialog"><div class="dialog-heading"><h2>화면 이용 순서</h2><button class="icon-button close-dialog" aria-label="닫기"><span data-icon="close"></span></button></div><div class="help-grid"><article><span>01</span><h3>통합 관제</h3><p>현재 재고와 대여소 위치를 모니터링합니다. 지역·상태·이름으로 지도를 필터링할 수 있습니다.</p></article><article><span>02</span><h3>부족 예측</h3><p>요일·시간대별 과거 수요와 현재 재고를 비교해 보충 대상을 선택합니다. 빈 대여소라는 이유만으로 보충하지 않습니다.</p></article><article><span>03</span><h3>재배치</h3><p>경로를 계산하고 수거·공급 순서에 따라 작업을 수동 기록합니다. 실제 차량 배차와 현장 재고 변경은 연결 전입니다.</p></article></div><details class="prediction-help"><summary>수요 판단 근거</summary><p>같은 요일·시간대의 과거 대여·반납 기록으로 재고 필요량을 계산합니다. 보충은 과거 관측의 80%를 대응하는 재고 수준, 수거는 더 보수적인 90% 유지 수준과 재고 모델 예측을 기준으로 제한합니다. 이 비율은 미래 서비스 보장 확률이 아닙니다.</p><p>자료는 30분 단위입니다. 현재 시각이 구간 중간이면 요청 시간 전체를 포함하도록 앞뒤 구간을 넉넉히 포함합니다. 참고 대여·반납량은 이 포함 구간의 통계이며 정확히 다음 30분·60분의 예측 건수가 아닙니다. 표본이 부족하거나 신규 대여소이면 자동 판단에서 제외하거나 참고 제한으로 표시합니다.</p><p>자전거가 없어서 빌리지 못한 수요는 대여 이력만으로 알 수 없습니다. 과거 수요가 현재와 다를 수 있으므로 권고량을 검토해야 합니다. 대여소 이름을 누르면 표본 수, 자료 기준일, 계산 구간과 보충 근거를 확인할 수 있습니다.</p><p>재고 모델의 30분·60분 예측은 별도 참고값입니다. 초기에는 재고 이력이 부족할 수 있습니다. 실제 재고는 API 수신값이며 원천 관측 시각이 아닌 서버 수신 시각을 표시합니다. 행사 검색에서는 축제와 야구 경기 일정의 원문을 확인할 수 있습니다.</p></details></dialog>
+  <div class="toast" id="toast" role="status" hidden><span data-icon="check"></span><span id="toastText"></span></div>
+</body></html>

@@ -1,0 +1,926 @@
+{
+  "label_version": 1,
+  "split": "expanded",
+  "as_of": "2026-11-19T12:00:00+09:00",
+  "cases": [
+    {
+      "id": "E01",
+      "group": "official",
+      "intent": "venue",
+      "question": "4월 4일 대청동 벚꽃 축제 보러 가려면 어디로 가야 했어?",
+      "gold": [
+        "daejeon-2026-daecheong-dong-cherry"
+      ],
+      "reference_answer": "대청동 벚꽃한터",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-daecheong-dong-cherry",
+          "quote": "개최 장소 대청동 벚꽃한터."
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "group": "official",
+      "intent": "venue",
+      "question": "4월 10일 탄방동 아트스프링 행사 장소 알려줘",
+      "gold": [
+        "daejeon-2026-official-0e586adbf9ab"
+      ],
+      "reference_answer": "탄방동 로데오거리 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-0e586adbf9ab",
+          "quote": "개최 장소 탄방동 로데오거리 일원."
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "group": "official",
+      "intent": "venue",
+      "question": "4월 18일에 동구청 쪽 달빛 야외도서관 행사가 어디서 열렸어?",
+      "gold": [
+        "daejeon-2026-tour-61"
+      ],
+      "reference_answer": "동구청 잔디광장",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-61",
+          "quote": "개최 장소 동구청 잔디광장."
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "group": "official",
+      "intent": "venue",
+      "question": "올해 동춘당문화제는 어디서 열렸지?",
+      "gold": [
+        "daejeon-2026-official-79796c3217da"
+      ],
+      "reference_answer": "동춘당역사공원 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-79796c3217da",
+          "quote": "개최 장소 동춘당역사공원 일원."
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "group": "official",
+      "intent": "venue",
+      "question": "어린이날 꿈돌이 키즈 페스티벌 장소는 어디였어?",
+      "gold": [
+        "daejeon-2026-kkumdori-kids"
+      ],
+      "reference_answer": "대전 엑스포과학공원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-kkumdori-kids",
+          "quote": "개최 장소 대전 엑스포과학공원."
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "group": "official",
+      "intent": "venue",
+      "question": "5월 12일 유성 봄꽃전시회 어디 가면 볼 수 있었어?",
+      "gold": [
+        "daejeon-2026-tour-33"
+      ],
+      "reference_answer": "유림공원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-33",
+          "quote": "개최 장소 유림공원."
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "group": "official",
+      "intent": "venue",
+      "question": "5월 8일 캔들라이트 봄밤 피크닉 장소가 어디였지?",
+      "gold": [
+        "daejeon-2026-tour-34"
+      ],
+      "reference_answer": "판암근린공원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-34",
+          "quote": "개최 장소 판암근린공원."
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "group": "official",
+      "intent": "venue",
+      "question": "5월 17일 수목원 봄꽃 전시 장소를 알려줘",
+      "gold": [
+        "daejeon-2026-tour-35"
+      ],
+      "reference_answer": "한밭수목원 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-35",
+          "quote": "개최 장소 한밭수목원 일원."
+        }
+      ]
+    },
+    {
+      "id": "E09",
+      "group": "official",
+      "intent": "venue",
+      "question": "5월 9일 세계인 어울림 축제 어디서 했어?",
+      "gold": [
+        "daejeon-2026-official-bc423c708ac0"
+      ],
+      "reference_answer": "서대전공원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-bc423c708ac0",
+          "quote": "개최 장소 서대전공원."
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "group": "official",
+      "intent": "venue",
+      "question": "8월 8일 갑천 펀치 페스타 행사장 어디야?",
+      "gold": [
+        "daejeon-2026-tour-38"
+      ],
+      "reference_answer": "갑천생태호수공원 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-38",
+          "quote": "개최 장소 갑천생태호수공원 일원."
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "group": "official",
+      "intent": "venue",
+      "question": "8월 27일 도마큰시장 쏘맥 축제 어디였어?",
+      "gold": [
+        "daejeon-2026-official-cab54cb4412c"
+      ],
+      "reference_answer": "도마큰시장 제3주차장 특별무대",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-cab54cb4412c",
+          "quote": "개최 장소 도마큰시장 제3주차장 특별무대."
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "group": "official",
+      "intent": "venue",
+      "question": "8월 29일 한여름밤 마을 축제를 했던 곳이 어디야?",
+      "gold": [
+        "daejeon-2026-official-af395b4262ad"
+      ],
+      "reference_answer": "엑스포근린공원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-af395b4262ad",
+          "quote": "개최 장소 엑스포근린공원."
+        }
+      ]
+    },
+    {
+      "id": "E13",
+      "group": "official",
+      "intent": "venue",
+      "question": "9월 4일 대덕든든 오정동 축제는 어디에서 했어?",
+      "gold": [
+        "daejeon-2026-official-1590d0e49d01"
+      ],
+      "reference_answer": "한남로88번길 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-1590d0e49d01",
+          "quote": "개최 장소 한남로88번길 일원."
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "group": "official",
+      "intent": "venue",
+      "question": "9월 5일 보문산 열린 음악회 행사 장소 알려줘",
+      "gold": [
+        "daejeon-2026-tour-43"
+      ],
+      "reference_answer": "보문산 숲속 공연장",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-43",
+          "quote": "개최 장소 보문산 숲속 공연장."
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "group": "official",
+      "intent": "venue",
+      "question": "학하 별밭 음악축제는 9월 5일 어디에서 열렸지?",
+      "gold": [
+        "daejeon-2026-official-ed0a1a910f55"
+      ],
+      "reference_answer": "학하별밭광장",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-ed0a1a910f55",
+          "quote": "개최 장소 학하별밭광장."
+        }
+      ]
+    },
+    {
+      "id": "E16",
+      "group": "official",
+      "intent": "venue",
+      "question": "9월 11일 대전 중구 야행은 어디서 했어?",
+      "gold": [
+        "daejeon-2026-tour-47"
+      ],
+      "reference_answer": "대전 중구 원도심 일원 (대전 충청남도청 구 본관 ~ 대전여중강당 등)",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-47",
+          "quote": "개최 장소 대전 중구 원도심 일원 (대전 충청남도청 구 본관 ~ 대전여중강당 등)."
+        }
+      ]
+    },
+    {
+      "id": "E17",
+      "group": "official",
+      "intent": "venue",
+      "question": "9월 12일 진잠 주민 한마당 행사 장소는?",
+      "gold": [
+        "daejeon-2026-official-bc830db745af"
+      ],
+      "reference_answer": "진잠초등학교",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-bc830db745af",
+          "quote": "개최 장소 진잠초등학교."
+        }
+      ]
+    },
+    {
+      "id": "E18",
+      "group": "official",
+      "intent": "venue",
+      "question": "9월 18일 판암1동 식장산 행사 어디서 열렸어?",
+      "gold": [
+        "daejeon-2026-tour-60"
+      ],
+      "reference_answer": "판암1동 행정복지센터 앞",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-60",
+          "quote": "개최 장소 판암1동 행정복지센터 앞."
+        }
+      ]
+    },
+    {
+      "id": "E19",
+      "group": "official",
+      "intent": "venue",
+      "question": "9월 19일 구즉 한마당 열린 곳 알려줘",
+      "gold": [
+        "daejeon-2026-official-4e7dc2b2f96a"
+      ],
+      "reference_answer": "송강근린공원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-4e7dc2b2f96a",
+          "quote": "개최 장소 송강근린공원."
+        }
+      ]
+    },
+    {
+      "id": "E20",
+      "group": "official",
+      "intent": "venue",
+      "question": "9월 20일 시그니처 야외 콘서트 어디서 했어?",
+      "gold": [
+        "daejeon-2026-tour-50"
+      ],
+      "reference_answer": "대전예술의전당 원형극장",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-50",
+          "quote": "개최 장소 대전예술의전당 원형극장."
+        }
+      ]
+    },
+    {
+      "id": "E21",
+      "group": "official",
+      "intent": "venue",
+      "question": "10월 11일 장동 계족산 코스모스 축제는 어디였어?",
+      "gold": [
+        "daejeon-2026-official-b6a333aa2d00"
+      ],
+      "reference_answer": "장동만남공원 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-b6a333aa2d00",
+          "quote": "개최 장소 장동만남공원 일원."
+        }
+      ]
+    },
+    {
+      "id": "E22",
+      "group": "official",
+      "intent": "venue",
+      "question": "10월 17일 도마실 건강마을 행사 장소 알려줘",
+      "gold": [
+        "daejeon-2026-official-fea1d554d7ff"
+      ],
+      "reference_answer": "유등체육공원 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-fea1d554d7ff",
+          "quote": "개최 장소 유등체육공원 일원."
+        }
+      ]
+    },
+    {
+      "id": "E23",
+      "group": "official",
+      "intent": "venue",
+      "question": "10월 16일 딜라잇 엑스포 브릿지 장소는 어디야?",
+      "gold": [
+        "daejeon-2026-tour-56"
+      ],
+      "reference_answer": "대전 엑스포다리",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-56",
+          "quote": "개최 장소 대전 엑스포다리."
+        }
+      ]
+    },
+    {
+      "id": "E24",
+      "group": "official",
+      "intent": "venue",
+      "question": "11월 6일 대전 와인 엑스포 행사 어디서 열렸어?",
+      "gold": [
+        "daejeon-2026-tour-41"
+      ],
+      "reference_answer": "대전컨벤션센터(DCC) 및 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-41",
+          "quote": "개최 장소 대전컨벤션센터(DCC) 및 일원."
+        }
+      ]
+    },
+    {
+      "id": "E25",
+      "group": "official",
+      "intent": "start_time",
+      "question": "3월 28일 한화랑 키움 야구 몇 시에 시작했지?",
+      "gold": [
+        "kbo-20260328wohh0"
+      ],
+      "reference_answer": "14:00",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260328wohh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 키움 히어로즈. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-03-28 14:00 시작으로 편성된 경기입니다. 경기 결과 한화 10, 키움 히어로즈 9. KBO 기록상 실제 경기 시간은 14:00~18:17, 관중은 17,000명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E26",
+      "group": "official",
+      "intent": "start_time",
+      "question": "4월 14일 삼성전 한화 홈경기 시작 시간을 알려줘",
+      "gold": [
+        "kbo-20260414sshh0"
+      ],
+      "reference_answer": "18:30",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260414sshh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 삼성 라이온즈. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-04-14 18:30 시작으로 편성된 경기입니다. 경기 결과 한화 5, 삼성 라이온즈 6. KBO 기록상 실제 경기 시간은 18:30~22:39, 관중은 17,000명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E27",
+      "group": "official",
+      "intent": "venue",
+      "question": "5월 9일 LG랑 한화 경기 구장이 어디였어?",
+      "gold": [
+        "kbo-20260509lghh0"
+      ],
+      "reference_answer": "대전 한화생명 볼파크",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260509lghh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 LG 트윈스. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-05-09 14:00 시작으로 편성된 경기입니다. 경기 결과 한화 11, LG 트윈스 3. KBO 기록상 실제 경기 시간은 14:00~17:06, 관중은 17,000명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E28",
+      "group": "official",
+      "intent": "start_time",
+      "question": "6월 10일 한화랑 기아 경기 몇 시부터 했어?",
+      "gold": [
+        "kbo-20260610hthh0"
+      ],
+      "reference_answer": "18:30",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260610hthh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 KIA 타이거즈. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-06-10 18:30 시작으로 편성된 경기입니다. 경기 결과 한화 4, KIA 타이거즈 3. KBO 기록상 실제 경기 시간은 18:30~21:36, 관중은 17,000명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E29",
+      "group": "official",
+      "intent": "venue",
+      "question": "7월 1일 한화 대 KT 야구는 어디서 열렸어?",
+      "gold": [
+        "kbo-20260701kthh0"
+      ],
+      "reference_answer": "대전 한화생명 볼파크",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260701kthh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 kt wiz. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-07-01 18:30 시작으로 편성된 경기입니다. 경기 결과 한화 4, kt wiz 7. KBO 기록상 실제 경기 시간은 18:30~21:40, 관중은 15,243명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E30",
+      "group": "official",
+      "intent": "start_time",
+      "question": "8월 18일 한화 홈 KIA전 실제 시작 시각은?",
+      "gold": [
+        "kbo-20260818hthh0"
+      ],
+      "reference_answer": "19:00",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260818hthh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 KIA 타이거즈. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-08-18 19:00 시작으로 편성된 경기입니다. 경기 결과 한화 3, KIA 타이거즈 4. KBO 기록상 실제 경기 시간은 19:00~22:24, 관중은 17,000명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E31",
+      "group": "official",
+      "intent": "start_time",
+      "question": "9월 22일 롯데랑 한화 경기 몇 시에 시작했어?",
+      "gold": [
+        "kbo-20260922lthh0"
+      ],
+      "reference_answer": "18:30",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260922lthh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 롯데 자이언츠. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-09-22 18:30 시작으로 편성된 경기입니다. 경기 결과 한화 0, 롯데 자이언츠 7. KBO 기록상 실제 경기 시간은 18:30~21:09, 관중은 12,538명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E32",
+      "group": "official",
+      "intent": "start_time",
+      "question": "5월 10일 한화 홈 LG전 첫 경기 시작이 몇 시였어?",
+      "gold": [
+        "kbo-20260510lghh0"
+      ],
+      "reference_answer": "14:00",
+      "reference_evidence": [
+        {
+          "id": "kbo-20260510lghh0",
+          "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 LG 트윈스. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-05-10 14:00 시작으로 편성된 경기입니다. 경기 결과 한화 9, LG 트윈스 3. KBO 기록상 실제 경기 시간은 14:00~16:51, 관중은 17,000명입니다."
+        }
+      ]
+    },
+    {
+      "id": "E33",
+      "group": "simulated",
+      "intent": "venue",
+      "question": "11월 22일 대청호 겨울 생태 체험 시연 행사 장소는?",
+      "gold": [
+        "sim-2026-daejeon-event-02"
+      ],
+      "reference_answer": "가상 일정 · 대청호자연생태관 일원",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-daejeon-event-02",
+          "quote": "가상 일정 2026-11-22 13:00~17:00, 한국시간. 장소 대청호자연생태관 일원. 위도 36.373749, 경도 127.472151."
+        }
+      ]
+    },
+    {
+      "id": "E34",
+      "group": "simulated",
+      "intent": "venue",
+      "question": "11월 29일 동춘당 가상 생활문화 한마당 어디서 해?",
+      "gold": [
+        "sim-2026-daejeon-event-04"
+      ],
+      "reference_answer": "가상 일정 · 동춘당역사공원 일원",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-daejeon-event-04",
+          "quote": "가상 일정 2026-11-29 12:00~17:00, 한국시간. 장소 동춘당역사공원 일원. 위도 36.3653937, 경도 127.4402103."
+        }
+      ]
+    },
+    {
+      "id": "E35",
+      "group": "simulated",
+      "intent": "venue",
+      "question": "12월 6일 갑천 겨울 가족 놀이마당 시연 행사는 어디야?",
+      "gold": [
+        "sim-2026-daejeon-event-06"
+      ],
+      "reference_answer": "가상 일정 · 갑천생태호수공원 일원",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-daejeon-event-06",
+          "quote": "가상 일정 2026-12-06 13:00~18:00, 한국시간. 장소 갑천생태호수공원 일원. 위도 36.3351, 경도 127.351289."
+        }
+      ]
+    },
+    {
+      "id": "E36",
+      "group": "simulated",
+      "intent": "start_time",
+      "question": "12월 11일 가상 겨울 등불 산책은 몇 시에 시작해?",
+      "gold": [
+        "sim-2026-daejeon-event-07"
+      ],
+      "reference_answer": "가상 일정 · 16:00",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-daejeon-event-07",
+          "quote": "가상 일정 2026-12-11 16:00~20:00, 한국시간. 장소 유림공원. 위도 36.36080479, 경도 127.3592862."
+        }
+      ]
+    },
+    {
+      "id": "E37",
+      "group": "simulated",
+      "intent": "start_time",
+      "question": "12월 13일 한화와 중부 드림스 가상 야구 경기 시작 시간 알려줘",
+      "gold": [
+        "sim-2026-hanwha-game-05"
+      ],
+      "reference_answer": "가상 일정 · 13:00",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-hanwha-game-05",
+          "quote": "가상 일정 2026-12-13 13:00~15:55, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+        }
+      ]
+    },
+    {
+      "id": "E38",
+      "group": "simulated",
+      "intent": "venue",
+      "question": "12월 18일 과학관 연말 만들기 시연 행사 어디서 열려?",
+      "gold": [
+        "sim-2026-daejeon-event-09"
+      ],
+      "reference_answer": "가상 일정 · 국립중앙과학관 일원",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-daejeon-event-09",
+          "quote": "가상 일정 2026-12-18 14:00~18:00, 한국시간. 장소 국립중앙과학관 일원. 위도 36.37595413197782, 경도 127.3790545587592."
+        }
+      ]
+    },
+    {
+      "id": "E39",
+      "group": "simulated",
+      "intent": "venue",
+      "question": "12월 19일 한화 갑천 베어스 가상 경기는 어디서 해?",
+      "gold": [
+        "sim-2026-hanwha-game-06"
+      ],
+      "reference_answer": "가상 일정 · 대전 한화생명 볼파크",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-hanwha-game-06",
+          "quote": "가상 일정 2026-12-19 15:00~18:05, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+        }
+      ]
+    },
+    {
+      "id": "E40",
+      "group": "simulated",
+      "intent": "start_time",
+      "question": "12월 20일 대청공원 겨울 산책 한마당 시연은 몇 시에 시작해?",
+      "gold": [
+        "sim-2026-daejeon-event-10"
+      ],
+      "reference_answer": "가상 일정 · 11:00",
+      "reference_evidence": [
+        {
+          "id": "sim-2026-daejeon-event-10",
+          "quote": "가상 일정 2026-12-20 11:00~16:00, 한국시간. 장소 대청공원. 위도 36.47362538, 경도 127.4735679."
+        }
+      ]
+    },
+    {
+      "id": "E41",
+      "group": "multiple",
+      "intent": "multi_location",
+      "question": "9월 19일 온천마을 축제랑 신성동 온마을 축제는 각각 어디였어?",
+      "gold": [
+        "daejeon-2026-official-fa8b9452b661",
+        "daejeon-2026-official-a4f22421dc5a"
+      ],
+      "reference_answer": "온천1동 들썩들썩 온천마을 축제 — 유림공원 동편광장 일원 / 신통방통 신성동 온마을 축제 — 연구단지종합운동장",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-fa8b9452b661",
+          "quote": "개최 장소 유림공원 동편광장 일원."
+        },
+        {
+          "id": "daejeon-2026-official-a4f22421dc5a",
+          "quote": "개최 장소 연구단지종합운동장."
+        }
+      ]
+    },
+    {
+      "id": "E42",
+      "group": "multiple",
+      "intent": "multi_location",
+      "question": "10월 24일 대전 북페어랑 서구 책축제 장소 둘 다 알려줘",
+      "gold": [
+        "daejeon-2026-tour-57",
+        "daejeon-2026-official-80d6fd481b0b"
+      ],
+      "reference_answer": "2026 대전 북페어 — 대전 엑스포기념관 2층 / 2026 서구 책축제 — 갈마문화공원·월평도서관",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-tour-57",
+          "quote": "개최 장소 대전 엑스포기념관 2층."
+        },
+        {
+          "id": "daejeon-2026-official-80d6fd481b0b",
+          "quote": "개최 장소 갈마문화공원·월평도서관."
+        }
+      ]
+    },
+    {
+      "id": "E43",
+      "group": "multiple",
+      "intent": "multi_location",
+      "question": "10월 17일 송림근린공원과 작은내수변공원에서 한 행사는 뭐였어?",
+      "gold": [
+        "daejeon-2026-official-2cab77835f7e",
+        "daejeon-2026-official-4e46d58879c2"
+      ],
+      "reference_answer": "노은2동 한마음축제 — 송림근린공원 / 제12회 스마일 원신흥 마을축제 — 작은내수변공원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-2cab77835f7e",
+          "quote": "개최 장소 송림근린공원."
+        },
+        {
+          "id": "daejeon-2026-official-4e46d58879c2",
+          "quote": "개최 장소 작은내수변공원."
+        }
+      ]
+    },
+    {
+      "id": "E44",
+      "group": "multiple",
+      "intent": "multi_location",
+      "question": "9월 11일 빵맥로드 대흥야장과 대사동 보물산 행사 장소는 각각 어디야?",
+      "gold": [
+        "daejeon-2026-official-b449289d31e9",
+        "daejeon-2026-official-b6621593d140"
+      ],
+      "reference_answer": "빵맥로드×대흥야장 — 중구 중앙로122번길 일원 / 제1회 대사동 보물산 페스타 — 대사동 공용주차장 및 소공원 일원",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-b449289d31e9",
+          "quote": "개최 장소 중구 중앙로122번길 일원."
+        },
+        {
+          "id": "daejeon-2026-official-b6621593d140",
+          "quote": "개최 장소 대사동 공용주차장 및 소공원 일원."
+        }
+      ]
+    },
+    {
+      "id": "E45",
+      "group": "multiple",
+      "intent": "multi_location",
+      "question": "9월 12일 노은 한마음문화제랑 중구 야외도서관 행사 어디서 했는지 둘 다 알려줘",
+      "gold": [
+        "daejeon-2026-official-dcb1f07fe085",
+        "daejeon-2026-official-f9d68b6311e3"
+      ],
+      "reference_answer": "노은 한마음문화제 — 은구비공원 / 제3회 대전 중구 북페스티벌 야외도서관 — 선리단길 일대",
+      "reference_evidence": [
+        {
+          "id": "daejeon-2026-official-dcb1f07fe085",
+          "quote": "개최 장소 은구비공원."
+        },
+        {
+          "id": "daejeon-2026-official-f9d68b6311e3",
+          "quote": "개최 장소 선리단길 일대."
+        }
+      ]
+    },
+    {
+      "id": "E46",
+      "group": "no_match",
+      "intent": "none",
+      "question": "6월 30일 대전 한화 대 KT 야구가 실제로 몇 시에 시작했어?",
+      "gold": [],
+      "no_match_reason": "cancelled",
+      "evidence_ids": [
+        "kbo-20260630kthh-cancelled"
+      ],
+      "note": "편성됐으나 취소되어 실제 시작 시각이 없습니다."
+    },
+    {
+      "id": "E47",
+      "group": "no_match",
+      "intent": "none",
+      "question": "7월 8일 NC랑 한화 대전 홈경기 진행했어?",
+      "gold": [],
+      "no_match_reason": "cancelled",
+      "evidence_ids": [
+        "kbo-20260708nchh-cancelled"
+      ],
+      "note": "해당 날짜 경기의 취소 기록입니다."
+    },
+    {
+      "id": "E48",
+      "group": "no_match",
+      "intent": "none",
+      "question": "8월 8일 키움 한화 야구 시작은 몇 시였어?",
+      "gold": [],
+      "no_match_reason": "cancelled",
+      "evidence_ids": [
+        "kbo-20260808wohh-cancelled"
+      ],
+      "note": "해당 날짜 경기의 취소 기록입니다."
+    },
+    {
+      "id": "E49",
+      "group": "no_match",
+      "intent": "none",
+      "question": "8월 22일 대전에서 한화 LG 경기 실제 시작 시각 알려줘",
+      "gold": [],
+      "no_match_reason": "cancelled",
+      "evidence_ids": [
+        "kbo-20260822lghh-cancelled"
+      ],
+      "note": "해당 날짜 경기의 취소 기록입니다."
+    },
+    {
+      "id": "E50",
+      "group": "no_match",
+      "intent": "none",
+      "question": "8월 28일 한화 NC 경기가 예정대로 열렸어?",
+      "gold": [],
+      "no_match_reason": "cancelled",
+      "evidence_ids": [
+        "kbo-20260828nchh-cancelled"
+      ],
+      "note": "해당 날짜 경기의 취소 기록입니다."
+    },
+    {
+      "id": "E51",
+      "group": "no_match",
+      "intent": "none",
+      "question": "4월 20일에도 대청동 벚꽃 축제를 했어?",
+      "gold": [],
+      "no_match_reason": "date_mismatch",
+      "evidence_ids": [
+        "daejeon-2026-daecheong-dong-cherry"
+      ],
+      "note": "공개 일정이 4월 20일 전에 끝났습니다."
+    },
+    {
+      "id": "E52",
+      "group": "no_match",
+      "intent": "none",
+      "question": "11월 11일에 대전 와인 엑스포 본행사 열렸어?",
+      "gold": [],
+      "no_match_reason": "date_mismatch",
+      "evidence_ids": [
+        "daejeon-2026-tour-41"
+      ],
+      "note": "공개 일정이 11월 8일까지입니다."
+    },
+    {
+      "id": "E53",
+      "group": "no_match",
+      "intent": "none",
+      "question": "9월 20일 대전특수영상영화제 행사가 열린 곳은 어디였어?",
+      "gold": [],
+      "no_match_reason": "date_mismatch",
+      "evidence_ids": [
+        "daejeon-2026-tour-42"
+      ],
+      "note": "공개 일정이 9월 19일까지입니다."
+    },
+    {
+      "id": "E54",
+      "group": "no_match",
+      "intent": "none",
+      "question": "10월 18일 일요일 토토즐 푸드페스타 야시장이 열렸어?",
+      "gold": [],
+      "no_match_reason": "date_mismatch",
+      "evidence_ids": [
+        "daejeon-2026-tour-71"
+      ],
+      "note": "공개 운영 요일은 금요일과 토요일입니다."
+    },
+    {
+      "id": "E55",
+      "group": "no_match",
+      "intent": "none",
+      "question": "9월 23일 수요일에 토토즐 DJ&EDM 축제도 했어?",
+      "gold": [],
+      "no_match_reason": "date_mismatch",
+      "evidence_ids": [
+        "daejeon-2026-tour-70"
+      ],
+      "note": "공개 운영 요일은 금요일과 토요일입니다."
+    },
+    {
+      "id": "E56",
+      "group": "no_match",
+      "intent": "none",
+      "question": "12월 19일 한화랑 갑천 베어스가 실제 KBO 경기를 해?",
+      "gold": [],
+      "no_match_reason": "simulated_only",
+      "evidence_ids": [
+        "sim-2026-hanwha-game-06"
+      ],
+      "note": "가상 상대 팀이 등장하는 시연용 기록만 있습니다."
+    },
+    {
+      "id": "E57",
+      "group": "no_match",
+      "intent": "none",
+      "question": "12월 11일 유림공원 겨울 등불 산책은 공식 행사야?",
+      "gold": [],
+      "no_match_reason": "simulated_only",
+      "evidence_ids": [
+        "sim-2026-daejeon-event-07"
+      ],
+      "note": "동일 이름의 시연용 기록만 있습니다."
+    },
+    {
+      "id": "E58",
+      "group": "no_match",
+      "intent": "none",
+      "question": "8월 29일 대전 화성 로봇 불꽃축제 어디에서 했어?",
+      "gold": [],
+      "no_match_reason": "out_of_corpus",
+      "evidence_ids": [],
+      "note": "수집한 행사 문서에 이 이름의 일정이 없습니다."
+    },
+    {
+      "id": "E59",
+      "group": "no_match",
+      "intent": "none",
+      "question": "10월 17일 대청호 은하수 수상음악 축제 열린 장소는?",
+      "gold": [],
+      "no_match_reason": "out_of_corpus",
+      "evidence_ids": [],
+      "note": "수집한 행사 문서에 이 이름의 일정이 없습니다."
+    },
+    {
+      "id": "E60",
+      "group": "no_match",
+      "intent": "none",
+      "question": "11월 14일 선화동 북극곰 아이스 축제는 몇 시부터였어?",
+      "gold": [],
+      "no_match_reason": "out_of_corpus",
+      "evidence_ids": [],
+      "note": "수집한 행사 문서에 이 이름의 일정이 없습니다."
+    }
+  ]
+}

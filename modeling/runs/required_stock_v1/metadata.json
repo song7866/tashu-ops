@@ -1,0 +1,174 @@
+{
+  "version": "required-stock-context-v1",
+  "seed": 20261118,
+  "threads": 3,
+  "train_end_exclusive": "2025-11-01",
+  "validation_start": "2025-11-01",
+  "validation_end_exclusive": "2025-12-01",
+  "test_start": "2026-03-01",
+  "test_end_exclusive": "2026-04-01",
+  "test_status": "retrospective; November/March periods were inspected in prior project experiments",
+  "split_adjustment": "Requested Dec/Jan/Feb partitions have zero jointly covered rental and return origins. Train through Oct2025, validate Nov2025, test only covered March2026 origins.",
+  "coverage_by_month": [
+    {
+      "month": "2024-08",
+      "total": 1488,
+      "joint_covered": 716
+    },
+    {
+      "month": "2024-09",
+      "total": 1440,
+      "joint_covered": 1440
+    },
+    {
+      "month": "2024-10",
+      "total": 1488,
+      "joint_covered": 1488
+    },
+    {
+      "month": "2024-11",
+      "total": 1440,
+      "joint_covered": 1440
+    },
+    {
+      "month": "2024-12",
+      "total": 1488,
+      "joint_covered": 96
+    },
+    {
+      "month": "2025-01",
+      "total": 1488,
+      "joint_covered": 0
+    },
+    {
+      "month": "2025-02",
+      "total": 1344,
+      "joint_covered": 0
+    },
+    {
+      "month": "2025-03",
+      "total": 1488,
+      "joint_covered": 716
+    },
+    {
+      "month": "2025-04",
+      "total": 1440,
+      "joint_covered": 1440
+    },
+    {
+      "month": "2025-05",
+      "total": 1488,
+      "joint_covered": 1488
+    },
+    {
+      "month": "2025-06",
+      "total": 1440,
+      "joint_covered": 1440
+    },
+    {
+      "month": "2025-07",
+      "total": 1488,
+      "joint_covered": 964
+    },
+    {
+      "month": "2025-08",
+      "total": 1488,
+      "joint_covered": 1488
+    },
+    {
+      "month": "2025-09",
+      "total": 1440,
+      "joint_covered": 1440
+    },
+    {
+      "month": "2025-10",
+      "total": 1488,
+      "joint_covered": 1488
+    },
+    {
+      "month": "2025-11",
+      "total": 1440,
+      "joint_covered": 1440
+    },
+    {
+      "month": "2025-12",
+      "total": 1488,
+      "joint_covered": 0
+    },
+    {
+      "month": "2026-01",
+      "total": 1488,
+      "joint_covered": 0
+    },
+    {
+      "month": "2026-02",
+      "total": 1344,
+      "joint_covered": 0
+    },
+    {
+      "month": "2026-03",
+      "total": 1488,
+      "joint_covered": 618
+    }
+  ],
+  "feature_columns": [
+    "profile_q80",
+    "profile_q90",
+    "profile_mean",
+    "profile_active_fraction",
+    "profile_count",
+    "profile_pooled",
+    "station_mean",
+    "station_active_fraction",
+    "ctx_temperature",
+    "ctx_temperature_missing",
+    "ctx_rain_mm",
+    "ctx_rain_mm_missing",
+    "ctx_wind_ms",
+    "ctx_wind_ms_missing",
+    "ctx_humidity",
+    "ctx_humidity_missing",
+    "ctx_weather_age_hours",
+    "ctx_is_weekend",
+    "ctx_is_public_holiday",
+    "ctx_is_substitute_holiday",
+    "ctx_is_temporary_holiday",
+    "ctx_is_election_day",
+    "ctx_is_labor_day",
+    "ctx_is_day_off",
+    "ctx_is_day_before_day_off",
+    "ctx_is_day_after_day_off",
+    "ctx_day_off_block_length",
+    "ctx_day_off_block_day",
+    "ctx_hour_sin",
+    "ctx_hour_cos",
+    "ctx_weekday_sin",
+    "ctx_weekday_cos",
+    "ctx_month",
+    "ctx_weekday",
+    "ctx_slot"
+  ],
+  "horizons_minutes": [
+    30,
+    60,
+    90
+  ],
+  "target": "Conservative peak initial stock for completed observed trips; all rentals precede returns within each 30-minute bin.",
+  "priors": "Training-row priors use only completed earlier windows. Validation/test/runtime priors frozen before training cutoff; 365-day weekday/time profiles, same-day-type fallback below12 samples.",
+  "limitations": [
+    "No latent unmet demand in completed-trip labels.",
+    "Unknown station status/closure and capacity.",
+    "Historical ASOS station133 weather differs from live grid observations.",
+    "No recent rental/return lag features; no unavailable real-time inputs.",
+    "Non-boundary runtime requires containing60/90-minute windows; not exact rolling30/60.",
+    "No automatic deployment or production performance guarantee."
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "joblib": "1.6.0"
+  },
+  "source_sha256": "2d5b5b71dfcd99039edbff0bbef0a3915ef3786f6458084b0bb4b5aae68c6fef"
+}

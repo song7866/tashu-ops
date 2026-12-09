@@ -1,0 +1,42 @@
+{
+  "profile_version": "weekday-observed-draw-v1",
+  "timezone": "Asia/Seoul",
+  "source": "dataset/trip_ground_truth/trip_ground_truth.sqlite",
+  "source_sha256": "2d5b5b71dfcd99039edbff0bbef0a3915ef3786f6458084b0bb4b5aae68c6fef",
+  "source_end_exclusive": "2026-04-01T00:00:00+09:00",
+  "profile_start_inclusive": "2025-04-01T00:00:00+09:00",
+  "profile_horizons_minutes": [
+    30,
+    60,
+    90
+  ],
+  "minimum_samples": 12,
+  "default_service_quantile": 0.8,
+  "station_count": 1424,
+  "profile_axes": [
+    "horizon",
+    "station",
+    "weekday*48+half_hour",
+    "sorted_requirement_sample"
+  ],
+  "array_samples": 47492739,
+  "exact_profiles_ready": 1337928,
+  "exact_profile_ready_fraction": 0.9320993846976993,
+  "covered_origin_fraction_by_horizon": {
+    "30": 0.6587752525252525,
+    "60": 0.6586174242424242,
+    "90": 0.6584595959595959
+  },
+  "requirements": "max cumulative rentals minus earlier returns; all rentals precede returns inside each 30-minute bin",
+  "alignment": "Non-boundary queries use a containing 60/90-minute window for requested 30/60 minutes. Elapsed current-bin events are conservatively included.",
+  "fallback": "Same station and time, pooled Mon-Fri or Sat-Sun only if exact weekday has fewer than 12 covered dates; no spatial or fixed-stock fallback.",
+  "coverage": "Both rental and return intervals must be covered; station first_seen strictly before origin; windows must end by build cutoff.",
+  "limitations": [
+    "Completed observed trips only: unfulfilled demand at empty stations is absent.",
+    "Station operating/closure status is unknown after first appearance.",
+    "No within-bin event order: requirement is deliberately conservative.",
+    "Profile may be stale and seasonal/event/weather shifts are not modeled.",
+    "Weekday bins include public holidays; no holiday-specific profile is claimed.",
+    "80th percentile is an operating choice, not a calibrated service guarantee."
+  ]
+}

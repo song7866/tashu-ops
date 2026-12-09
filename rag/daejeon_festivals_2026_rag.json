@@ -1,0 +1,2831 @@
+{
+  "schema_version": "1.0",
+  "title": "2026 대전광역시 축제·행사 RAG 자료",
+  "region": "대전광역시",
+  "year": 2026,
+  "collected_as_of": "2026-11-18",
+  "timezone": "Asia/Seoul",
+  "document_count": 90,
+  "source_coverage": {
+    "tourism_calendar": "https://daejeontour.co.kr/festival_djt?menuSeq=511",
+    "tourism_records_checked": 41,
+    "national_standard": "https://www.data.go.kr/data/15013104/standard.do",
+    "national_rows_scanned": 1372,
+    "national_daejeon_matches": 6,
+    "supplemental_rows_reviewed": {
+      "city": 32,
+      "district": 17
+    },
+    "legacy_daejeon_api": {
+      "url": "https://www.data.go.kr/data/15006969/openapi.do",
+      "used": false,
+      "note": "인증키가 필요한 API 응답은 수집 범위에 포함되지 않았습니다."
+    }
+  },
+  "counts_by_event_type": {
+    "축제": 67,
+    "행사": 23
+  },
+  "counts_by_status": {
+    "past": 82,
+    "cancelled": 2,
+    "within_published_period": 3,
+    "upcoming": 3
+  },
+  "coverage_notes": [
+    "대전관광 2026년 공개 달력의 축제·행사, 전국문화축제표준데이터에서 주소가 대전인 기록, 지자체·공공기관의 개별 행사 안내를 수록했습니다. 수집한 공개 출처의 범위이며 모든 소규모 행사까지 확인된 전수 목록은 아닙니다.",
+    "시작일·종료일은 한국시간 기준이며 양 끝 날짜를 포함합니다. 반복 운영 행사는 공개 기간과 실제 운영 요일을 함께 봅니다.",
+    "공개 기간 경과는 일정상의 상태이며 행사 개최 결과를 뜻하지 않습니다. 취소, 당초 일정, 연장 일정은 근거와 함께 표시합니다.",
+    "대표 좌표는 출처가 제공한 지점입니다. 여러 장소에서 진행하는 행사의 전체 영역을 뜻하지 않습니다. 확인 가능한 좌표가 없는 경우 null입니다.",
+    "타슈 재배치 검토 시 행사 날짜와 위치를 조회하는 데 활용할 수 있습니다. 실제 보충량 계산에는 타슈 재고와 대여·반납 자료를 사용합니다."
+  ],
+  "rag_import": {
+    "record_path": "documents[*]",
+    "id_field": "id",
+    "embedding_text_field": "text",
+    "metadata_fields": [
+      "title",
+      "event_type",
+      "districts",
+      "start_date",
+      "end_date",
+      "venue",
+      "address",
+      "coordinates",
+      "recurrence",
+      "closed_dates",
+      "status_as_of_date",
+      "source_url",
+      "sources"
+    ]
+  },
+  "documents": [
+    {
+      "id": "daejeon-2026-tour-23",
+      "title": "2026 테미, 봄축제 「봄마중」",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-03-28",
+      "end_date": "2026-03-28",
+      "venue": "테미오래",
+      "address": "대전 중구 보문로205번길 13",
+      "host": "테미오래, 대전문화재단, 대전광역시",
+      "organizer": "테미오래, 대전문화재단, 대전광역시",
+      "phone": "042-335-5701",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/23",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/23",
+      "aliases": [],
+      "text": "행사명 2026 테미, 봄축제 「봄마중」. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-03-28. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 테미오래.\n대표 주소 대전 중구 보문로205번길 13.\n주최 테미오래, 대전문화재단, 대전광역시.\n주관 테미오래, 대전문화재단, 대전광역시.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-daecheong-dong-cherry",
+      "title": "2026 대청동 벚꽃축제",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-04-03",
+      "end_date": "2026-04-12",
+      "venue": "대청동 벚꽃한터",
+      "address": "대전광역시 동구 신상동 282",
+      "sources": [
+        {
+          "url": "https://blog.naver.com/djdonggu/224238292054",
+          "publisher": "대전광역시 동구 공식 블로그",
+          "kind": "official_schedule"
+        },
+        {
+          "url": "https://www.welfarehello.com/community/hometownNews/2026-%EB%85%84-%EB%8C%80%EC%B2%AD%EB%8F%99-%EB%B2%9A%EA%BD%83-%EC%B6%95%EC%A0%9C-%ED%96%89%EC%82%AC-%EC%95%88%EB%82%B4-%EB%8C%80%EC%A0%84%EB%8F%99%EA%B5%AC--0bdf34b0-9f9d-408a-8794-3f7a02785c90",
+          "publisher": "웰로(대전 동구청 공식 게시물 재게시)",
+          "kind": "official_schedule_mirror"
+        }
+      ],
+      "start_time": "10:00",
+      "end_time": "21:00",
+      "organizer": "대청동 축제추진위원회",
+      "phone": "042-259-7621",
+      "status_as_of_date": "past",
+      "source_url": "https://blog.naver.com/djdonggu/224238292054",
+      "aliases": [],
+      "text": "행사명 2026 대청동 벚꽃축제. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-04-03부터 2026-04-12까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대청동 벚꽃한터.\n대표 주소 대전광역시 동구 신상동 282.\n공개 운영 시간 10:00~21:00.\n주관 대청동 축제추진위원회.",
+      "host": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-daedeok-mulbit-spring",
+      "title": "2026 대덕물빛축제(대청호대덕뮤직페스티벌)",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": null,
+      "end_date": null,
+      "venue": "대청공원 일원(당초 계획)",
+      "address": null,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/daedeokgu/224226740471",
+          "publisher": "대전광역시 대덕구 공식 블로그",
+          "kind": "official_cancellation"
+        },
+        {
+          "url": "https://www.welfarehello.com/community/hometownNews/2026-%EB%8C%80%EB%8D%95%EB%AC%BC%EB%B9%9B%EC%B6%95%EC%A0%9C%EB%8C%80%EC%B2%AD%ED%98%B8%EB%8C%80%EB%8D%95%EB%AE%A4%EC%A7%81%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-%EC%B7%A8%EC%86%8C-%EC%95%88%EB%82%B4--4a5f0b0f-8f14-4db3-ade3-60e67e8ccedd",
+          "publisher": "웰로(대전 대덕구청 공식 게시물 재게시)",
+          "kind": "official_cancellation_mirror"
+        }
+      ],
+      "status": "cancelled",
+      "planned_start_date": "2026-04-04",
+      "planned_end_date": "2026-04-18",
+      "notes": [
+        "대덕구가 봄 일정의 취소를 공지했습니다. 10월 23~25일 대덕대청호물결축제는 별도 행사입니다."
+      ],
+      "status_as_of_date": "cancelled",
+      "source_url": "https://blog.naver.com/daedeokgu/224226740471",
+      "aliases": [],
+      "text": "행사명 2026 대덕물빛축제(대청호대덕뮤직페스티벌). 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 확인된 개최 기간 없음. 2026-11-18 기준 상태는 취소입니다.\n개최 장소 대청공원 일원(당초 계획).\n당초 계획은 2026-04-04~2026-04-18.\n대덕구가 봄 일정의 취소를 공지했습니다. 10월 23~25일 대덕대청호물결축제는 별도 행사입니다.",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-0e586adbf9ab",
+      "title": "2026 대전 서구 아트페어 아트스프링",
+      "event_type": "행사",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-04-10",
+      "end_date": "2026-04-11",
+      "venue": "탄방동 로데오거리 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.seogu.go.kr/prog/bbsArticle/BBSMSTR_000000000277/view.do?nttId=B000000217423Eh0dD1",
+          "publisher": "대전광역시 서구",
+          "kind": "official_schedule"
+        }
+      ],
+      "recurrence": "행사 기간 13:00~21:00",
+      "notes": [
+        "4월 13일 서구청 사후 보도자료에서 개최 장소 및 일정을 확인했습니다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.seogu.go.kr/prog/bbsArticle/BBSMSTR_000000000277/view.do?nttId=B000000217423Eh0dD1",
+      "aliases": [],
+      "text": "행사명 2026 대전 서구 아트페어 아트스프링. 지역 대전광역시 서구. 유형 행사.\n공개 일정 2026-04-10부터 2026-04-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 탄방동 로데오거리 일원.\n공개 운영 시간 행사 기간 13:00~21:00.\n4월 13일 서구청 사후 보도자료에서 개최 장소 및 일정을 확인했습니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-25",
+      "title": "2026 대전사이언스페스티벌",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-04-17",
+      "end_date": "2026-04-19",
+      "venue": "DCC 2전시장, 엑스포과학공원(물빛광장,다리,시민광장), 국립중앙과학관 등",
+      "address": "대전광역시 유성구 엑스포로 87 (도룡동)",
+      "host": "과학기술정보통신부, 대전광역시",
+      "organizer": "대전관광공사 , 한국과학창의재단, 국립중앙과학관",
+      "phone": "042-250-1278",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/25",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15013104/standard.do",
+          "publisher": "한국관광공사",
+          "kind": "national_standard_record",
+          "data_reference_date": "2026-09-16",
+          "source_event_name": "대전사이언스페스티벌",
+          "source_venue": "DCC대전컨벤션센터 제2전시장",
+          "source_address": "대전광역시 유성구 엑스포로 87 (도룡동)"
+        }
+      ],
+      "aliases": [
+        "대전사이언스페스티벌"
+      ],
+      "coordinates": {
+        "latitude": 36.37535744,
+        "longitude": 127.3893853,
+        "source_url": "https://www.data.go.kr/data/15013104/standard.do",
+        "reference_date": "2026-09-16",
+        "source_venue": "DCC대전컨벤션센터 제2전시장",
+        "source_address": "대전광역시 유성구 엑스포로 87 (도룡동)",
+        "role": "representative_point"
+      },
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/25",
+      "text": "행사명 2026 대전사이언스페스티벌. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-04-17부터 2026-04-19까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 DCC 2전시장, 엑스포과학공원(물빛광장,다리,시민광장), 국립중앙과학관 등.\n대표 주소 대전광역시 유성구 엑스포로 87 (도룡동).\n주최 과학기술정보통신부, 대전광역시.\n주관 대전관광공사 , 한국과학창의재단, 국립중앙과학관.\n다른 출처의 표기 대전사이언스페스티벌.\n표준데이터 대표 좌표 위도 36.37535744, 경도 127.3893853."
+    },
+    {
+      "id": "daejeon-2026-tour-61",
+      "title": "2026년 동구 달빛야외도서관",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-04-17",
+      "end_date": "2026-04-18",
+      "venue": "동구청 잔디광장",
+      "address": "대전광역시 동구 동구청로 147(가오동)",
+      "host": "대전광역시 동구",
+      "organizer": "대전광역시 동구",
+      "phone": "042-259-7056",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/61",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/61",
+      "aliases": [],
+      "text": "행사명 2026년 동구 달빛야외도서관. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-04-17부터 2026-04-18까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 동구청 잔디광장.\n대표 주소 대전광역시 동구 동구청로 147(가오동).\n주최 대전광역시 동구.\n주관 대전광역시 동구.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-79796c3217da",
+      "title": "제29회 동춘당문화제",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-04-25",
+      "end_date": "2026-04-25",
+      "venue": "동춘당역사공원 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040102_cmmBoardView.do?boardId=DPT_000030&ntatcSeq=1104845983&pageIndex=1",
+          "publisher": "대덕구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "start_time": "10:00",
+      "end_time": "21:00",
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040102_cmmBoardView.do?boardId=DPT_000030&ntatcSeq=1104845983&pageIndex=1",
+      "aliases": [],
+      "text": "행사명 제29회 동춘당문화제. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-04-25. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 동춘당역사공원 일원.\n공개 운영 시간 10:00~21:00.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-kkumdori-kids",
+      "title": "2026 꿈돌이 키즈 페스티벌",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-05-05",
+      "end_date": "2026-05-05",
+      "venue": "대전 엑스포과학공원",
+      "address": null,
+      "sources": [
+        {
+          "url": "https://event-us.kr/expo4/event/125069",
+          "publisher": "엑스포사계절테마축제 주최 측",
+          "kind": "organizer_registration"
+        },
+        {
+          "url": "https://www.djto.kr/kor/board.do?bbsIdx=13215&menuIdx=606",
+          "publisher": "대전관광공사",
+          "kind": "official_program_notice"
+        }
+      ],
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "status_as_of_date": "past",
+      "source_url": "https://event-us.kr/expo4/event/125069",
+      "aliases": [],
+      "text": "행사명 2026 꿈돌이 키즈 페스티벌. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-05-05. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전 엑스포과학공원.\n공개 운영 시간 13:00~18:00.",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-32",
+      "title": "2026 유성온천문화축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-05-08",
+      "end_date": "2026-05-10",
+      "venue": "유림공원 일원",
+      "address": "유성구 어은로 27",
+      "host": "유성구",
+      "organizer": "유성구, 유성문화원",
+      "phone": "042-611-2114",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/32",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/32",
+      "aliases": [],
+      "text": "행사명 2026 유성온천문화축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-05-08부터 2026-05-10까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원 일원.\n대표 주소 유성구 어은로 27.\n주최 유성구.\n주관 유성구, 유성문화원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-34",
+      "title": "2026 캔들라이트 콘서트 '봄밤 피크닉'",
+      "event_type": "행사",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-05-08",
+      "end_date": "2026-05-08",
+      "venue": "판암근린공원",
+      "address": "동구 판암동 496-25",
+      "host": "대전관광공사",
+      "organizer": "대전관광공사",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/34",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/34",
+      "aliases": [],
+      "text": "행사명 2026 캔들라이트 콘서트 '봄밤 피크닉'. 지역 대전광역시 동구. 유형 행사.\n공개 일정 2026-05-08. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 판암근린공원.\n대표 주소 동구 판암동 496-25.\n주최 대전관광공사.\n주관 대전관광공사.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-35",
+      "title": "2026 한밭수목원 봄꽃 전시회",
+      "event_type": "행사",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-05-08",
+      "end_date": "2026-05-25",
+      "venue": "한밭수목원 일원",
+      "address": "서구 둔산대로 169",
+      "host": null,
+      "organizer": null,
+      "phone": "042-270-8452",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/35",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/35",
+      "aliases": [],
+      "text": "행사명 2026 한밭수목원 봄꽃 전시회. 지역 대전광역시 서구. 유형 행사.\n공개 일정 2026-05-08부터 2026-05-25까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 한밭수목원 일원.\n대표 주소 서구 둔산대로 169.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-33",
+      "title": "제5회 유성봄꽃전시회",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-05-08",
+      "end_date": "2026-05-31",
+      "venue": "유림공원",
+      "address": "대전 유성구 어은로 27",
+      "host": "유성구",
+      "organizer": "유성구",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/33",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/33",
+      "aliases": [],
+      "text": "행사명 제5회 유성봄꽃전시회. 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-05-08부터 2026-05-31까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원.\n대표 주소 대전 유성구 어은로 27.\n주최 유성구.\n주관 유성구.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-bc423c708ac0",
+      "title": "2026 대전 세계인 어울림 축제",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-05-09",
+      "end_date": "2026-05-09",
+      "venue": "서대전공원",
+      "address": null,
+      "host": null,
+      "organizer": "대전광역시 외국인주민 통합지원센터",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeon.pass.or.kr/board.es?act=view&bid=0006&list_no=11128&mid=a10206000000",
+          "publisher": "대전광역시사회서비스원",
+          "kind": "official_schedule"
+        }
+      ],
+      "start_time": "11:00",
+      "end_time": "15:30",
+      "status_as_of_date": "past",
+      "source_url": "https://daejeon.pass.or.kr/board.es?act=view&bid=0006&list_no=11128&mid=a10206000000",
+      "aliases": [],
+      "text": "행사명 2026 대전 세계인 어울림 축제. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-05-09. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 서대전공원.\n공개 운영 시간 11:00~15:30.\n주관 대전광역시 외국인주민 통합지원센터.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-36",
+      "title": "제3회 대청호 장미전시회",
+      "event_type": "행사",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-05-23",
+      "end_date": "2026-05-31",
+      "venue": "대청호자연생태관&대청호자연수변공원",
+      "address": "동구 천개동로 41",
+      "host": null,
+      "organizer": "동구청",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/36",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.donggu.go.kr/yeyak/www/viewTnExprnU.do?exprnKey=6025&key=218",
+          "publisher": "대전광역시 동구",
+          "kind": "official_schedule"
+        }
+      ],
+      "aliases": [
+        "2026년 대청호 장미전시회"
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/36",
+      "text": "행사명 제3회 대청호 장미전시회. 지역 대전광역시 동구. 유형 행사.\n공개 일정 2026-05-23부터 2026-05-31까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대청호자연생태관&대청호자연수변공원.\n대표 주소 동구 천개동로 41.\n주관 동구청.\n다른 출처의 표기 2026년 대청호 장미전시회.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-64",
+      "title": "판암골단오한마당",
+      "event_type": "행사",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-06-19",
+      "end_date": "2026-06-19",
+      "venue": "판암근린공원",
+      "address": "판암동 496-25번지",
+      "host": "판암골단오한마당추진위원회",
+      "organizer": "판암골단오한마당추진위원회",
+      "phone": "판암골단오한마당추진위원회",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/64",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/64",
+      "aliases": [],
+      "text": "행사명 판암골단오한마당. 지역 대전광역시 동구. 유형 행사.\n공개 일정 2026-06-19. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 판암근린공원.\n대표 주소 판암동 496-25번지.\n주최 판암골단오한마당추진위원회.\n주관 판암골단오한마당추진위원회.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-37",
+      "title": "2026 미드 시즌 인비테이셔널(MSI)",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-06-28",
+      "end_date": "2026-07-12",
+      "venue": "대전컨벤션센터DCC) 제2전시장",
+      "address": "엑스포로 87",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/37",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/37",
+      "aliases": [],
+      "text": "행사명 2026 미드 시즌 인비테이셔널(MSI). 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-06-28부터 2026-07-12까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전컨벤션센터DCC) 제2전시장.\n대표 주소 엑스포로 87.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-zero-oclock",
+      "title": "2026 대전 0시 축제",
+      "event_type": "축제",
+      "districts": [
+        "동구",
+        "중구"
+      ],
+      "status": "cancelled",
+      "start_date": null,
+      "end_date": null,
+      "planned_start_date": "2026-08-07",
+      "planned_end_date": "2026-08-17",
+      "venue": "원도심 상권 및 중앙로 일원(당초 계획)",
+      "address": null,
+      "notes": [
+        "2026년 회차는 취소됐습니다. 4월 대전시 발표의 8월 7~17일은 당초 계획이므로 행사일이나 타슈 운영 알림 날짜로 적용하지 않습니다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260824121900063",
+          "publisher": "연합뉴스",
+          "kind": "cancellation_follow_up",
+          "published_date": "2026-08-25"
+        },
+        {
+          "url": "https://www.daejeon.go.kr/FileUpload/CommonBoard/normal_0096/20260714052853604.pdf#page=50",
+          "publisher": "대전광역시 시장직 인수위원회",
+          "kind": "official_abolition_recommendation",
+          "published_date": "2026-07-14"
+        },
+        {
+          "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=1632&ntatcSeq=1511530786&pageIndex=80",
+          "publisher": "대전광역시",
+          "kind": "superseded_schedule",
+          "published_date": "2026-04-11"
+        }
+      ],
+      "status_as_of_date": "cancelled",
+      "source_url": "https://www.yna.co.kr/view/AKR20260824121900063",
+      "aliases": [],
+      "text": "행사명 2026 대전 0시 축제. 지역 대전광역시 동구, 중구. 유형 축제.\n공개 일정 확인된 개최 기간 없음. 2026-11-18 기준 상태는 취소입니다.\n개최 장소 원도심 상권 및 중앙로 일원(당초 계획).\n당초 계획은 2026-08-07~2026-08-17.\n2026년 회차는 취소됐습니다. 4월 대전시 발표의 8월 7~17일은 당초 계획이므로 행사일이나 타슈 운영 알림 날짜로 적용하지 않습니다.",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-38",
+      "title": "갑천펀치페스타",
+      "event_type": "축제",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-08-07",
+      "end_date": "2026-08-09",
+      "venue": "갑천생태호수공원 일원",
+      "address": "서구 도안동 380",
+      "host": "서구",
+      "organizer": "서구",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/38",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "aliases": [
+        "2026 갑천펀치페스타"
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/38",
+      "text": "행사명 갑천펀치페스타. 지역 대전광역시 서구. 유형 축제.\n공개 일정 2026-08-07부터 2026-08-09까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 갑천생태호수공원 일원.\n대표 주소 서구 도안동 380.\n주최 서구.\n주관 서구.\n다른 출처의 표기 2026 갑천펀치페스타.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-39",
+      "title": "한 여름밤의 유성 뮤직페스타",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-08-07",
+      "end_date": "2026-08-09",
+      "venue": "송강근린공원 및 송강전통시장",
+      "address": "대전 유성구 송강로42번길 34",
+      "host": "유성구",
+      "organizer": "유성구",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/39",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/39",
+      "aliases": [],
+      "text": "행사명 한 여름밤의 유성 뮤직페스타. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-08-07부터 2026-08-09까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 송강근린공원 및 송강전통시장.\n대표 주소 대전 유성구 송강로42번길 34.\n주최 유성구.\n주관 유성구.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-yuseong-onnal",
+      "title": "유성온날",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-08-14",
+      "end_date": "2026-12-11",
+      "venue": "유성온천지구, 계룡스파텔 잔디광장 등 프로그램별 장소",
+      "address": "대전광역시 유성구 온천로 89(대표 주소)",
+      "host": "유성구청",
+      "notes": [
+        "프로그램마다 운영일·시간과 장소가 다릅니다. 전체 공개 기간은 개별 프로그램의 운영일을 뜻하지 않습니다."
+      ],
+      "sources": [
+        {
+          "url": "https://mdl.nanet.go.kr/event/detail.do?eventId=4098134",
+          "publisher": "국회도서관 지방의정포털",
+          "kind": "public_event_listing"
+        }
+      ],
+      "status_as_of_date": "within_published_period",
+      "source_url": "https://mdl.nanet.go.kr/event/detail.do?eventId=4098134",
+      "aliases": [],
+      "text": "행사명 유성온날. 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-08-14부터 2026-12-11까지. 2026-11-18 기준 상태는 기준일이 공개 기간 안에 있음입니다.\n개최 장소 유성온천지구, 계룡스파텔 잔디광장 등 프로그램별 장소.\n대표 주소 대전광역시 유성구 온천로 89(대표 주소).\n주최 유성구청.\n프로그램마다 운영일·시간과 장소가 다릅니다. 전체 공개 기간은 개별 프로그램의 운영일을 뜻하지 않습니다.",
+      "organizer": null,
+      "phone": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-71",
+      "title": "토토즐 푸드페스타 야시장",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-08-14",
+      "end_date": "2026-12-31",
+      "venue": "중앙시장 내 화월통 일원",
+      "address": null,
+      "host": "대전세종지방중소벤처기업청, 소상공인시장진흥공단 대전광역시, 대전 동구청",
+      "organizer": "대전일자리경제진흥원, 중앙시장활성화구역 상인회",
+      "phone": "042-380-3063",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/71",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.donggu.go.kr/dg/kor/article/noticeDataDept14/143002?pageIndex=1",
+          "publisher": "대전광역시 동구",
+          "kind": "original_schedule",
+          "published_date": "2026-08-03"
+        },
+        {
+          "url": "https://dcaf.or.kr/web/board.do?bbsIdx=19075&menuIdx=374",
+          "publisher": "대전문화재단",
+          "kind": "original_schedule"
+        },
+        {
+          "url": "https://pf.kakao.com/_isxmRn",
+          "publisher": "대전중앙시장 공식 채널",
+          "kind": "schedule_change_and_closures"
+        }
+      ],
+      "recurrence": {
+        "weekdays": [
+          "금",
+          "토"
+        ],
+        "start_time": "18:00",
+        "end_time": "22:00",
+        "timezone": "Asia/Seoul"
+      },
+      "aliases": [
+        "2026 중앙시장 토토즐 푸드페스타"
+      ],
+      "scheduled_periods": [
+        {
+          "start_date": "2026-08-14",
+          "end_date": "2026-11-28",
+          "source_url": "https://www.donggu.go.kr/dg/kor/article/noticeDataDept14/143002?pageIndex=1"
+        },
+        {
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-31",
+          "source_url": "https://daejeontour.co.kr/festival_djt/71"
+        }
+      ],
+      "closed_dates": [
+        "2026-09-25",
+        "2026-09-26"
+      ],
+      "notes": [
+        "8월 개장 공지와 11~12월 추가 운영 안내는 기간이 일부 겹칩니다. 9월 25~26일은 주최 측이 휴장을 공지했습니다."
+      ],
+      "status_as_of_date": "within_published_period",
+      "source_url": "https://daejeontour.co.kr/festival_djt/71",
+      "location_hint": "중앙시장 내 화월통 일원",
+      "text": "행사명 토토즐 푸드페스타 야시장. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-08-14부터 2026-12-31까지. 2026-11-18 기준 상태는 기준일이 공개 기간 안에 있음입니다.\n개최 장소 중앙시장 내 화월통 일원.\n반복 운영 요일 금·토, 18:00~22:00.\n주최 대전세종지방중소벤처기업청, 소상공인시장진흥공단 대전광역시, 대전 동구청.\n주관 대전일자리경제진흥원, 중앙시장활성화구역 상인회.\n다른 출처의 표기 2026 중앙시장 토토즐 푸드페스타.\n8월 개장 공지와 11~12월 추가 운영 안내는 기간이 일부 겹칩니다. 9월 25~26일은 주최 측이 휴장을 공지했습니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-cab54cb4412c",
+      "title": "제8회 도마큰시장 쏘맥축제",
+      "event_type": "축제",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-08-27",
+      "end_date": "2026-08-28",
+      "venue": "도마큰시장 제3주차장 특별무대",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://pf.kakao.com/_VRgcG/posts",
+          "publisher": "도마큰시장 공식 채널",
+          "kind": "official_schedule"
+        }
+      ],
+      "recurrence": "행사 기간 14:00~22:00",
+      "status_as_of_date": "past",
+      "source_url": "https://pf.kakao.com/_VRgcG/posts",
+      "aliases": [],
+      "text": "행사명 제8회 도마큰시장 쏘맥축제. 지역 대전광역시 서구. 유형 축제.\n공개 일정 2026-08-27부터 2026-08-28까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 도마큰시장 제3주차장 특별무대.\n공개 운영 시간 행사 기간 14:00~22:00.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-40",
+      "title": "2026 유성 재즈 & 맥주 페스타",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-08-28",
+      "end_date": "2026-08-30",
+      "venue": "유림공원 일원",
+      "address": "대전광역시 유성구 어은로 27",
+      "host": "유성구, 유성문화원",
+      "organizer": "유성구, 유성문화원",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/40",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15013104/standard.do",
+          "publisher": "대전광역시 유성구",
+          "kind": "national_standard_record",
+          "data_reference_date": "2026-10-16",
+          "source_event_name": "2026 유성재즈&맥주페스타",
+          "source_venue": "유림공원",
+          "source_address": "대전광역시 유성구 어은로 27"
+        }
+      ],
+      "aliases": [
+        "2026 유성재즈&맥주페스타"
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/40",
+      "text": "행사명 2026 유성 재즈 & 맥주 페스타. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-08-28부터 2026-08-30까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원 일원.\n대표 주소 대전광역시 유성구 어은로 27.\n주최 유성구, 유성문화원.\n주관 유성구, 유성문화원.\n다른 출처의 표기 2026 유성재즈&맥주페스타.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-af395b4262ad",
+      "title": "제23회 한여름밤 마을축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-08-29",
+      "end_date": "2026-08-29",
+      "venue": "엑스포근린공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 제23회 한여름밤 마을축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-08-29. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 엑스포근린공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-1590d0e49d01",
+      "title": "2026 대덕든든 페스티벌 오정동 회차",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-09-04",
+      "end_date": "2026-09-05",
+      "venue": "한남로88번길 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/tour/goContents.do?link=%2Ftour%2Ftour04%2FTOUR0408&menuId=TOUR0408",
+          "publisher": "대덕구청 관광",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/tour/goContents.do?link=%2Ftour%2Ftour04%2FTOUR0408&menuId=TOUR0408",
+      "aliases": [],
+      "text": "행사명 2026 대덕든든 페스티벌 오정동 회차. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-09-04부터 2026-09-05까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 한남로88번길 일원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-43",
+      "title": "제13회 보문산 숲속의 열린음악회",
+      "event_type": "행사",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-09-04",
+      "end_date": "2026-09-05",
+      "venue": "보문산 숲속 공연장",
+      "address": "보문산공원로 426",
+      "host": "대전광역시",
+      "organizer": "대전시립예술단",
+      "phone": "042-270-8331",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/43",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/43",
+      "aliases": [],
+      "text": "행사명 제13회 보문산 숲속의 열린음악회. 지역 대전광역시 중구. 유형 행사.\n공개 일정 2026-09-04부터 2026-09-05까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 보문산 숲속 공연장.\n대표 주소 보문산공원로 426.\n주최 대전광역시.\n주관 대전시립예술단.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-fb895dc14395",
+      "title": "제15회 김호연재 문화축제",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-09-05",
+      "end_date": "2026-09-05",
+      "venue": "동춘당역사공원 일원 및 소대헌호연재 고택",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040102_cmmBoardView.do?boardId=DPT_000030&ntatcSeq=1107654411&pageIndex=1",
+          "publisher": "대덕구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "start_time": "17:00",
+      "end_time": "21:00",
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040102_cmmBoardView.do?boardId=DPT_000030&ntatcSeq=1107654411&pageIndex=1",
+      "aliases": [],
+      "text": "행사명 제15회 김호연재 문화축제. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-09-05. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 동춘당역사공원 일원 및 소대헌호연재 고택.\n공개 운영 시간 17:00~21:00.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-ed0a1a910f55",
+      "title": "학하별밭음악축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-05",
+      "end_date": "2026-09-05",
+      "venue": "학하별밭광장",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 학하별밭음악축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-05. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 학하별밭광장.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-47",
+      "title": "2026 국가유산 야행 『근대도시 대전 중구 야행』",
+      "event_type": "행사",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-09-11",
+      "end_date": "2026-09-13",
+      "venue": "대전 중구 원도심 일원 (대전 충청남도청 구 본관 ~ 대전여중강당 등)",
+      "address": "대전광역시 중구 중앙로 85",
+      "host": "국가유산청, 대전광역시, 대전광역시 중구",
+      "organizer": "국가유산청, 대전광역시, 대전광역시 중구",
+      "phone": "042-606-6114",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/47",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/47",
+      "aliases": [],
+      "text": "행사명 2026 국가유산 야행 『근대도시 대전 중구 야행』. 지역 대전광역시 중구. 유형 행사.\n공개 일정 2026-09-11부터 2026-09-13까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전 중구 원도심 일원 (대전 충청남도청 구 본관 ~ 대전여중강당 등).\n대표 주소 대전광역시 중구 중앙로 85.\n주최 국가유산청, 대전광역시, 대전광역시 중구.\n주관 국가유산청, 대전광역시, 대전광역시 중구.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-388903442ee8",
+      "title": "2026 대덕든든 페스티벌 신탄진동 회차",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-09-11",
+      "end_date": "2026-09-12",
+      "venue": "신탄진동로23번길 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/tour/goContents.do?link=%2Ftour%2Ftour04%2FTOUR0408&menuId=TOUR0408",
+          "publisher": "대덕구청 관광",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/tour/goContents.do?link=%2Ftour%2Ftour04%2FTOUR0408&menuId=TOUR0408",
+      "aliases": [],
+      "text": "행사명 2026 대덕든든 페스티벌 신탄진동 회차. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-09-11부터 2026-09-12까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 신탄진동로23번길 일원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-b449289d31e9",
+      "title": "빵맥로드×대흥야장",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-09-11",
+      "end_date": "2026-09-13",
+      "venue": "중구 중앙로122번길 일원",
+      "address": null,
+      "host": null,
+      "organizer": "대전 중구 원도심 상권활성화 사업단",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228735Rv8hA2",
+          "publisher": "대전광역시 중구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228735Rv8hA2",
+      "aliases": [],
+      "text": "행사명 빵맥로드×대흥야장. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-09-11부터 2026-09-13까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 중구 중앙로122번길 일원.\n주관 대전 중구 원도심 상권활성화 사업단.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-b6621593d140",
+      "title": "제1회 대사동 보물산 페스타",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-09-11",
+      "end_date": "2026-09-12",
+      "venue": "대사동 공용주차장 및 소공원 일원",
+      "address": "대전광역시 중구 대사동 142-14",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228791Jf8uF8",
+          "publisher": "대전광역시 중구",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228791Jf8uF8",
+      "aliases": [],
+      "text": "행사명 제1회 대사동 보물산 페스타. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-09-11부터 2026-09-12까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대사동 공용주차장 및 소공원 일원.\n대표 주소 대전광역시 중구 대사동 142-14.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-dcb1f07fe085",
+      "title": "노은 한마음문화제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-12",
+      "end_date": "2026-09-12",
+      "venue": "은구비공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 노은 한마음문화제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-12. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 은구비공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-d9d90db67aac",
+      "title": "온이사랑 마을축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-12",
+      "end_date": "2026-09-12",
+      "venue": "유림공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 온이사랑 마을축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-12. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-f9d68b6311e3",
+      "title": "제3회 대전 중구 북페스티벌 야외도서관",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-09-12",
+      "end_date": "2026-09-13",
+      "venue": "선리단길 일대",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228827Lb6uT1",
+          "publisher": "대전광역시 중구",
+          "kind": "official_schedule"
+        }
+      ],
+      "notes": [
+        "10월 우리들공원 본축제와 다른 장소·일정의 프로그램입니다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228827Lb6uT1",
+      "aliases": [],
+      "text": "행사명 제3회 대전 중구 북페스티벌 야외도서관. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-09-12부터 2026-09-13까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 선리단길 일대.\n10월 우리들공원 본축제와 다른 장소·일정의 프로그램입니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-bc830db745af",
+      "title": "진잠주민화합의한마당",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-12",
+      "end_date": "2026-09-12",
+      "venue": "진잠초등학교",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 진잠주민화합의한마당. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-12. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 진잠초등학교.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-42",
+      "title": "제8회 대전특수영상영화제",
+      "event_type": "행사",
+      "districts": [
+        "서구",
+        "유성구",
+        "중구"
+      ],
+      "start_date": "2026-09-17",
+      "end_date": "2026-09-19",
+      "venue": "대전예술의전당, 메가박스아트앤사이언스, 대전아트시네마, 씨네인디유, 소소아트시네마",
+      "address": "대전 서구 둔산대로 135",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/42",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "notes": [
+        "여러 상영관에서 진행된 행사입니다. 주소는 대전관광 페이지의 대표 지도 지점입니다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/42",
+      "aliases": [],
+      "text": "행사명 제8회 대전특수영상영화제. 지역 대전광역시 서구, 유성구, 중구. 유형 행사.\n공개 일정 2026-09-17부터 2026-09-19까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전예술의전당, 메가박스아트앤사이언스, 대전아트시네마, 씨네인디유, 소소아트시네마.\n대표 주소 대전 서구 둔산대로 135.\n여러 상영관에서 진행된 행사입니다. 주소는 대전관광 페이지의 대표 지도 지점입니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-51",
+      "title": "2026 박물관 ·미술관 박람회",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-18",
+      "end_date": "2026-09-19",
+      "venue": "DCC대전컨벤션센터",
+      "address": "대전 유성구 도룡동 4-19",
+      "host": "문화체육관광부",
+      "organizer": "한국박물관협회",
+      "phone": "070-7722-4504",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/51",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/51",
+      "aliases": [],
+      "text": "행사명 2026 박물관 ·미술관 박람회. 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-09-18부터 2026-09-19까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 DCC대전컨벤션센터.\n대표 주소 대전 유성구 도룡동 4-19.\n주최 문화체육관광부.\n주관 한국박물관협회.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-60",
+      "title": "제3회 판암1동 식장산어울림 축제",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-09-18",
+      "end_date": "2026-09-18",
+      "venue": "판암1동 행정복지센터 앞",
+      "address": "대전 동구 동부로10번길 일원",
+      "host": "판암1동 축제추진위원회",
+      "organizer": "판암1동 축제추진위원회",
+      "phone": "판암1동행정복지센터",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/60",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/60",
+      "aliases": [],
+      "text": "행사명 제3회 판암1동 식장산어울림 축제. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-09-18. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 판암1동 행정복지센터 앞.\n대표 주소 대전 동구 동부로10번길 일원.\n주최 판암1동 축제추진위원회.\n주관 판암1동 축제추진위원회.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-1871a69b4643",
+      "title": "천년의 상대 온(on)마을축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-18",
+      "end_date": "2026-09-18",
+      "venue": "천년근린공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 천년의 상대 온(on)마을축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-18. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 천년근린공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-70",
+      "title": "토토즐 DJ&EDM 페스티벌",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-09-18",
+      "end_date": "2026-10-31",
+      "venue": "중앙시장 내 화월통 일원",
+      "address": null,
+      "host": "대전세종지방중소벤처기업청, 소상공인시장진흥공단 대전광역시, 대전 동구청",
+      "organizer": "대전일자리경제진흥원, 중앙시장활성화구역 상인회",
+      "phone": "042-380-3063",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/70",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "notes": [
+        "해당 기간의 세부 프로그램은 출처의 운영 요일 및 시간 안내를 확인합니다.",
+        "세부 회차 수와 실제 운영일은 주최 측 공지를 기준으로 확인합니다."
+      ],
+      "recurrence": {
+        "weekdays": [
+          "금",
+          "토"
+        ],
+        "start_time": "18:00",
+        "end_time": "22:00",
+        "timezone": "Asia/Seoul"
+      },
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/70",
+      "location_hint": "중앙시장내 화월통 일원",
+      "aliases": [],
+      "text": "행사명 토토즐 DJ&EDM 페스티벌. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-09-18부터 2026-10-31까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 중앙시장 내 화월통 일원.\n반복 운영 요일 금·토, 18:00~22:00.\n주최 대전세종지방중소벤처기업청, 소상공인시장진흥공단 대전광역시, 대전 동구청.\n주관 대전일자리경제진흥원, 중앙시장활성화구역 상인회.\n장소 검색어 중앙시장내 화월통 일원.\n해당 기간의 세부 프로그램은 출처의 운영 요일 및 시간 안내를 확인합니다.\n세부 회차 수와 실제 운영일은 주최 측 공지를 기준으로 확인합니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-52",
+      "title": "2026 대한민국 밤밤 페스타",
+      "event_type": "행사",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-19",
+      "venue": "대전시립미술관 앞 야외공간",
+      "address": "대전 서구 만년동 396",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/52",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/52",
+      "aliases": [],
+      "text": "행사명 2026 대한민국 밤밤 페스타. 지역 대전광역시 서구. 유형 행사.\n공개 일정 2026-09-19. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전시립미술관 앞 야외공간.\n대표 주소 대전 서구 만년동 396.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-4e7dc2b2f96a",
+      "title": "구즉한마당축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-19",
+      "venue": "송강근린공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 구즉한마당축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-19. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 송강근린공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-a4f22421dc5a",
+      "title": "신통방통 신성동 온마을 축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-19",
+      "venue": "연구단지종합운동장",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 신통방통 신성동 온마을 축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-19. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 연구단지종합운동장.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-fa8b9452b661",
+      "title": "온천1동 들썩들썩 온천마을 축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-19",
+      "venue": "유림공원 동편광장 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "start_time": "14:00",
+      "end_time": "20:30",
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 온천1동 들썩들썩 온천마을 축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-09-19. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원 동편광장 일원.\n공개 운영 시간 14:00~20:30.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-50",
+      "title": "2026 시그니처 대전 야외콘서트",
+      "event_type": "행사",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-09-20",
+      "end_date": "2026-09-20",
+      "venue": "대전예술의전당 원형극장",
+      "address": "대전 서구 둔산대로 135",
+      "host": "대전예술의전당",
+      "organizer": "대전예술의전당",
+      "phone": "042-270-8333",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/50",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/50",
+      "aliases": [],
+      "text": "행사명 2026 시그니처 대전 야외콘서트. 지역 대전광역시 서구. 유형 행사.\n공개 일정 2026-09-20. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전예술의전당 원형극장.\n대표 주소 대전 서구 둔산대로 135.\n주최 대전예술의전당.\n주관 대전예술의전당.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-1ede7f3f3556",
+      "title": "제2회 대전 중구 미술축제",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-09-30",
+      "end_date": "2026-10-11",
+      "venue": "문화예술의 거리와 원도심 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000229219Vf9aW9",
+          "publisher": "대전광역시 중구",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000229219Vf9aW9",
+      "aliases": [],
+      "text": "행사명 제2회 대전 중구 미술축제. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-09-30부터 2026-10-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 문화예술의 거리와 원도심 일원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-54",
+      "title": "2026 제17회 대전 효문화뿌리축제",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-10-02",
+      "end_date": "2026-10-04",
+      "venue": "뿌리공원 일원",
+      "address": "대전광역시 중구 뿌리공원로 47",
+      "host": "중구",
+      "organizer": "대전효문화뿌리축제 추진위원회",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/54",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15013104/standard.do",
+          "publisher": "대전광역시 중구",
+          "kind": "national_standard_record",
+          "data_reference_date": "2026-09-22",
+          "source_event_name": "대전효문화뿌리축제",
+          "source_venue": "뿌리공원 및 원도심 일원",
+          "source_address": "대전광역시 중구 뿌리공원로 47"
+        },
+        {
+          "url": "https://www.djjunggu.go.kr/tour/sub02_01.do",
+          "publisher": "대전광역시 중구",
+          "kind": "official_schedule"
+        }
+      ],
+      "aliases": [
+        "대전효문화뿌리축제",
+        "제17회 대전효문화뿌리축제"
+      ],
+      "coordinates": {
+        "latitude": 36.28533721,
+        "longitude": 127.3844931,
+        "source_url": "https://www.data.go.kr/data/15013104/standard.do",
+        "reference_date": "2026-09-22",
+        "source_venue": "뿌리공원 및 원도심 일원",
+        "source_address": "대전광역시 중구 뿌리공원로 47",
+        "role": "representative_point"
+      },
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/54",
+      "text": "행사명 2026 제17회 대전 효문화뿌리축제. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-10-02부터 2026-10-04까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 뿌리공원 일원.\n대표 주소 대전광역시 중구 뿌리공원로 47.\n주최 중구.\n주관 대전효문화뿌리축제 추진위원회.\n다른 출처의 표기 대전효문화뿌리축제 / 제17회 대전효문화뿌리축제.\n표준데이터 대표 좌표 위도 36.28533721, 경도 127.3844931."
+    },
+    {
+      "id": "daejeon-2026-tour-48",
+      "title": "2026 대전 서구 아트 페스티벌",
+      "event_type": "축제",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-10-09",
+      "end_date": "2026-10-11",
+      "venue": "샘머리, 보라매공원(서구청앞) 일원",
+      "address": "대전광역시 서구 둔산서로 100",
+      "host": "서구",
+      "organizer": "서구",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/48",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15013104/standard.do",
+          "publisher": "대전광역시 서구",
+          "kind": "national_standard_record",
+          "data_reference_date": "2026-10-23",
+          "source_event_name": "2026 대전 서구 아트페스티벌",
+          "source_venue": "샘머리+보라매공원(서구청앞) 일원",
+          "source_address": "대전광역시 서구 둔산서로 100"
+        },
+        {
+          "url": "https://www.seogu.go.kr/prog/fstvl/tour/sub04_02/14/view.do",
+          "publisher": "대전광역시 서구",
+          "kind": "official_schedule"
+        }
+      ],
+      "aliases": [
+        "2026 대전 서구 아트페스티벌"
+      ],
+      "coordinates": {
+        "latitude": 36.35505601,
+        "longitude": 127.3833576,
+        "source_url": "https://www.data.go.kr/data/15013104/standard.do",
+        "reference_date": "2026-10-23",
+        "source_venue": "샘머리+보라매공원(서구청앞) 일원",
+        "source_address": "대전광역시 서구 둔산서로 100",
+        "role": "representative_point"
+      },
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/48",
+      "text": "행사명 2026 대전 서구 아트 페스티벌. 지역 대전광역시 서구. 유형 축제.\n공개 일정 2026-10-09부터 2026-10-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 샘머리, 보라매공원(서구청앞) 일원.\n대표 주소 대전광역시 서구 둔산서로 100.\n주최 서구.\n주관 서구.\n다른 출처의 표기 2026 대전 서구 아트페스티벌.\n표준데이터 대표 좌표 위도 36.35505601, 경도 127.3833576."
+    },
+    {
+      "id": "daejeon-2026-tour-45",
+      "title": "2026 제4회 대전 동구동락 축제",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-10-09",
+      "end_date": "2026-10-11",
+      "venue": "소제동 동광장로 및 대동천 일원",
+      "address": "대전 동구 철갑2길 2",
+      "host": "동구",
+      "organizer": "동구",
+      "phone": "042-251-6671",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/45",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.donggu.go.kr/yeyak/www/viewTnExprnU.do?exprnKey=6027&key=218",
+          "publisher": "대전광역시 동구",
+          "kind": "official_schedule"
+        }
+      ],
+      "aliases": [
+        "2026 대전 동구동락 축제"
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/45",
+      "text": "행사명 2026 제4회 대전 동구동락 축제. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-10-09부터 2026-10-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 소제동 동광장로 및 대동천 일원.\n대표 주소 대전 동구 철갑2길 2.\n주최 동구.\n주관 동구.\n다른 출처의 표기 2026 대전 동구동락 축제.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-67",
+      "title": "2026 테미문학축제 ‘시월 구일’",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-10-09",
+      "end_date": "2026-10-09",
+      "venue": "대전테미문학관",
+      "address": "대전광역시 중구 보문로 199번길 37-1",
+      "host": "대전광역시",
+      "organizer": "대전문화재단",
+      "phone": "042-223-6251",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/67",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/67",
+      "aliases": [],
+      "text": "행사명 2026 테미문학축제 ‘시월 구일’. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-10-09. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전테미문학관.\n대표 주소 대전광역시 중구 보문로 199번길 37-1.\n주최 대전광역시.\n주관 대전문화재단.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-68",
+      "title": "2026 문화유산 달빛축제",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-11",
+      "venue": "우암사적공원",
+      "address": "대전광역시 동구 충정로 53",
+      "host": "대전광역시, 재단법인 대전문화재단",
+      "organizer": "대전광역시, 재단법인 대전문화재단",
+      "phone": "재단법인 대전문화재단(042-632-8385)",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/68",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/68",
+      "aliases": [],
+      "text": "행사명 2026 문화유산 달빛축제. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-10-10부터 2026-10-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 우암사적공원.\n대표 주소 대전광역시 동구 충정로 53.\n주최 대전광역시, 재단법인 대전문화재단.\n주관 대전광역시, 재단법인 대전문화재단.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-yuseong-book",
+      "title": "2026 유성독서대전",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-11",
+      "venue": "유림공원 동편 잔디광장",
+      "address": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000103/view.do?nttId=B000000144671Dl6kO2",
+          "publisher": "대전광역시 유성구",
+          "kind": "official_schedule"
+        },
+        {
+          "url": "https://lib.yuseong.go.kr/web/bbs/20001/bbsPostDetail.do?postIdx=11777",
+          "publisher": "유성구통합도서관",
+          "kind": "official_schedule"
+        }
+      ],
+      "organizer": "대전광역시 유성구",
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000103/view.do?nttId=B000000144671Dl6kO2",
+      "aliases": [],
+      "text": "행사명 2026 유성독서대전. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-10부터 2026-10-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원 동편 잔디광장.\n주관 대전광역시 유성구.",
+      "host": null,
+      "phone": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-b6a333aa2d00",
+      "title": "제10회 장동계족산 코스모스축제",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-11",
+      "venue": "장동만남공원 일원",
+      "address": "대전광역시 대덕구 장동 353",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108461053&pageIndex=1",
+          "publisher": "대덕구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108461053&pageIndex=1",
+      "aliases": [],
+      "text": "행사명 제10회 장동계족산 코스모스축제. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-10-10부터 2026-10-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 장동만남공원 일원.\n대표 주소 대전광역시 대덕구 장동 353.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-436a172f3eb1",
+      "title": "제3회 대전 중구 북페스티벌 본축제",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-11",
+      "venue": "우리들공원 일대",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228827Lb6uT1",
+          "publisher": "대전광역시 중구",
+          "kind": "official_schedule"
+        }
+      ],
+      "notes": [
+        "9월 선리단길 야외도서관과 다른 장소·일정의 본축제입니다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000228827Lb6uT1",
+      "aliases": [],
+      "text": "행사명 제3회 대전 중구 북페스티벌 본축제. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-10-10부터 2026-10-11까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 우리들공원 일대.\n9월 선리단길 야외도서관과 다른 장소·일정의 본축제입니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-dec2a5fdd0d1",
+      "title": "제12회 청소년 나Be 한마당",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-15",
+      "end_date": "2026-10-17",
+      "venue": "국립중앙과학관 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/naraedu/html/sub06/0602.html",
+          "publisher": "유성구청 나래이음",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/naraedu/html/sub06/0602.html",
+      "aliases": [],
+      "text": "행사명 제12회 청소년 나Be 한마당. 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-10-15부터 2026-10-17까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 국립중앙과학관 일원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-44",
+      "title": "2026 대전 콘텐츠페어",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-16",
+      "end_date": "2026-10-18",
+      "venue": "대전컨벤션센터 제2전시장",
+      "address": "대전 유성구 엑스포로 87",
+      "host": "대전광역시",
+      "organizer": "대전관광공사, 대전정보문화산업진흥원",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/44",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/44",
+      "aliases": [],
+      "text": "행사명 2026 대전 콘텐츠페어. 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-10-16부터 2026-10-18까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전컨벤션센터 제2전시장.\n대표 주소 대전 유성구 엑스포로 87.\n주최 대전광역시.\n주관 대전관광공사, 대전정보문화산업진흥원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-56",
+      "title": "2026 딜라잇 엑스포 브릿지",
+      "event_type": "행사",
+      "districts": [
+        "유성구",
+        "서구"
+      ],
+      "start_date": "2026-10-16",
+      "end_date": "2026-10-18",
+      "venue": "대전 엑스포다리",
+      "address": null,
+      "host": "대전광역시, 대전관광공사",
+      "organizer": "대전광역시, 대전관광공사",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/56",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/56",
+      "location_hint": "엑스포다리",
+      "aliases": [],
+      "text": "행사명 2026 딜라잇 엑스포 브릿지. 지역 대전광역시 유성구, 서구. 유형 행사.\n공개 일정 2026-10-16부터 2026-10-18까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전 엑스포다리.\n주최 대전광역시, 대전관광공사.\n주관 대전광역시, 대전관광공사.\n장소 검색어 엑스포다리.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-5251f41f2275",
+      "title": "노은3동 세대공감 마을축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-16",
+      "end_date": "2026-10-16",
+      "venue": "육군군수사령부",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 노은3동 세대공감 마을축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-16. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 육군군수사령부.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-66",
+      "title": "제10회 safe대전 안전체험한마당",
+      "event_type": "행사",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-10-16",
+      "end_date": "2026-10-17",
+      "venue": "엑스포시민광장 일원",
+      "address": "대전광역시 서구 둔산대로 169",
+      "host": "대전광역시",
+      "organizer": "주식회사 유레카 커뮤니케이션",
+      "phone": "042-270-4943",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/66",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/66",
+      "aliases": [],
+      "text": "행사명 제10회 safe대전 안전체험한마당. 지역 대전광역시 서구. 유형 행사.\n공개 일정 2026-10-16부터 2026-10-17까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 엑스포시민광장 일원.\n대표 주소 대전광역시 서구 둔산대로 169.\n주최 대전광역시.\n주관 주식회사 유레카 커뮤니케이션.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-9929772b0741",
+      "title": "중리동 마을축제 시월애(愛)",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-16",
+      "end_date": "2026-10-16",
+      "venue": "중리행복길 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108770066&pageIndex=3",
+          "publisher": "대덕구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108770066&pageIndex=3",
+      "aliases": [],
+      "text": "행사명 중리동 마을축제 시월애(愛). 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-10-16. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 중리행복길 일원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-gyejoksan-ulrim",
+      "title": "2026 계족산울림축제",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "start_time": "11:00",
+      "end_time": "18:00",
+      "venue": "계족산 장동문화공원 일원",
+      "address": null,
+      "organizer": "대덕문화관광재단",
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108670549&pageIndex=2",
+          "publisher": "대덕구청·대덕문화관광재단",
+          "kind": "official_schedule",
+          "published_date": "2026-10-13"
+        },
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108780928&pageIndex=3",
+          "publisher": "대덕구청·대덕문화관광재단",
+          "kind": "official_event_report"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108670549&pageIndex=2",
+      "aliases": [],
+      "text": "행사명 2026 계족산울림축제. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 계족산 장동문화공원 일원.\n공개 운영 시간 11:00~18:00.\n주관 대덕문화관광재단.",
+      "host": null,
+      "phone": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-6e9fa90a29a7",
+      "title": "2026 대덕구 독서문화축제",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "용전근린공원 및 송촌전천후게이트볼장 일원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108662605&pageIndex=1",
+          "publisher": "대덕구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "notes": [
+        "주제는 Reading Connect: 책으로 이어진 우리의 시간. 용전근린공원과 대덕구 송촌전천후게이트볼장 두 곳으로 안내됐다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108662605&pageIndex=1",
+      "aliases": [],
+      "text": "행사명 2026 대덕구 독서문화축제. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 용전근린공원 및 송촌전천후게이트볼장 일원.\n공개 운영 시간 11:00~17:00.\n주제는 Reading Connect: 책으로 이어진 우리의 시간. 용전근린공원과 대덕구 송촌전천후게이트볼장 두 곳으로 안내됐다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-46",
+      "title": "2026 대전 빵축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-18",
+      "venue": "엑스포과학공원 일원",
+      "address": "유성구 대덕대로 480",
+      "host": "대전관광공사",
+      "organizer": "대전광역시, 대전관광공사",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/46",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/46",
+      "aliases": [],
+      "text": "행사명 2026 대전 빵축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-17부터 2026-10-18까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 엑스포과학공원 일원.\n대표 주소 유성구 대덕대로 480.\n주최 대전관광공사.\n주관 대전광역시, 대전관광공사.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-standard-7c1f3568d5ff",
+      "title": "2026 유성 국화음악회",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "유림공원",
+      "address": "대전광역시 유성구 어은로 27",
+      "host": "대전광역시 유성구청+유성문화원",
+      "organizer": "대전광역시 유성구청",
+      "phone": "042-611-2080",
+      "sources": [
+        {
+          "url": "https://www.data.go.kr/data/15013104/standard.do",
+          "publisher": "대전광역시 유성구",
+          "kind": "national_standard_record",
+          "data_reference_date": "2026-10-16",
+          "source_event_name": "2026 유성 국화음악회",
+          "source_venue": "유림공원",
+          "source_address": "대전광역시 유성구 어은로 27"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.data.go.kr/data/15013104/standard.do",
+      "aliases": [],
+      "text": "행사명 2026 유성 국화음악회. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원.\n대표 주소 대전광역시 유성구 어은로 27.\n주최 대전광역시 유성구청+유성문화원.\n주관 대전광역시 유성구청.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-53",
+      "title": "2026 제17회 유성국화축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-11-08",
+      "venue": "유림공원 전역·유성천 일원",
+      "address": "유성구 어은로 27",
+      "host": "유성구",
+      "organizer": "유성구",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/53",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000144252Vg4bU5",
+          "publisher": "유성구청",
+          "kind": "original_schedule",
+          "published_date": "2026-09-09"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261106113700063",
+          "publisher": "연합뉴스(유성구 발표 인용)",
+          "kind": "extension_update",
+          "published_date": "2026-11-06"
+        }
+      ],
+      "original_end_date": "2026-11-01",
+      "notes": [
+        "당초 11월 1일 종료 일정에서 11월 8일까지 연장됐습니다. 연장 기간의 프로그램별 운영일은 별도로 확인합니다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yna.co.kr/view/AKR20261106113700063",
+      "aliases": [],
+      "text": "행사명 2026 제17회 유성국화축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-17부터 2026-11-08까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유림공원 전역·유성천 일원.\n대표 주소 유성구 어은로 27.\n주최 유성구.\n주관 유성구.\n당초 11월 1일 종료 일정에서 11월 8일까지 연장됐습니다. 연장 기간의 프로그램별 운영일은 별도로 확인합니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-2cab77835f7e",
+      "title": "노은2동 한마음축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "송림근린공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 노은2동 한마음축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 송림근린공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-80f7ad76da80",
+      "title": "법1동 너와 나 우리 다 함께 축제",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "법1동 주공2단지와 3단지 사이 도로",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108770066&pageIndex=3",
+          "publisher": "대덕구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108770066&pageIndex=3",
+      "aliases": [],
+      "text": "행사명 법1동 너와 나 우리 다 함께 축제. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 법1동 주공2단지와 3단지 사이 도로.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-4e46d58879c2",
+      "title": "제12회 스마일 원신흥 마을축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "작은내수변공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 제12회 스마일 원신흥 마을축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 작은내수변공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-fea1d554d7ff",
+      "title": "제6회 도마실 참살이 건강마을 축제",
+      "event_type": "축제",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "유등체육공원 일원",
+      "address": null,
+      "host": null,
+      "organizer": "도마1동 축제추진위원회",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.seogu.go.kr/prog/bbsArticle/BBSMSTR_000000000320/view.do?nttId=B000000219369Ix6iN6",
+          "publisher": "대전광역시 서구",
+          "kind": "official_schedule"
+        }
+      ],
+      "recurrence": "10:00~17:00",
+      "status_as_of_date": "past",
+      "source_url": "https://www.seogu.go.kr/prog/bbsArticle/BBSMSTR_000000000320/view.do?nttId=B000000219369Ix6iN6",
+      "aliases": [],
+      "text": "행사명 제6회 도마실 참살이 건강마을 축제. 지역 대전광역시 서구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 유등체육공원 일원.\n공개 운영 시간 10:00~17:00.\n주관 도마1동 축제추진위원회.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-e52bae9d53e8",
+      "title": "제9회 석봉동 행복마을축제 핑크뮬리",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "핑크뮬리 하천생태공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108770066&pageIndex=3",
+          "publisher": "대덕구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108770066&pageIndex=3",
+      "aliases": [],
+      "text": "행사명 제9회 석봉동 행복마을축제 핑크뮬리. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 핑크뮬리 하천생태공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-63",
+      "title": "중앙동 내일이 축제",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-10-17",
+      "end_date": "2026-10-17",
+      "venue": "소제중앙공원",
+      "address": "진수2길13",
+      "host": "중앙동주민자치위원회, 대전광역시 동구 중앙동",
+      "organizer": "중앙동주민자치위원회, 대전광역시 동구 중앙동",
+      "phone": "중앙동행정복지센터",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/63",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/63",
+      "aliases": [],
+      "text": "행사명 중앙동 내일이 축제. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-10-17. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 소제중앙공원.\n대표 주소 진수2길13.\n주최 중앙동주민자치위원회, 대전광역시 동구 중앙동.\n주관 중앙동주민자치위원회, 대전광역시 동구 중앙동.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-55",
+      "title": "2026 대덕 대청호 물결축제",
+      "event_type": "축제",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-23",
+      "end_date": "2026-10-25",
+      "venue": "대청공원",
+      "address": "대전광역시 대덕구 대청로 607",
+      "host": "대덕구, 대덕문화관광재단",
+      "organizer": "대덕구, 대덕문화관광재단",
+      "phone": "042-608-6733",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/55",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.data.go.kr/data/15013104/standard.do",
+          "publisher": "대전광역시 대덕구",
+          "kind": "national_standard_record",
+          "data_reference_date": "2026-10-15",
+          "source_event_name": "2026 대덕대청호물결축제",
+          "source_venue": "대청공원 일원",
+          "source_address": "대전광역시 대덕구 대청로 607"
+        },
+        {
+          "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=44&pSeq=13551",
+          "publisher": "문화체육관광부",
+          "kind": "official_schedule"
+        },
+        {
+          "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040301_cmmBoardView.do?boardId=DPT_000001&ntatcSeq=1108848900&pageIndex=1",
+          "publisher": "대전광역시 대덕구",
+          "kind": "official_event_report"
+        }
+      ],
+      "aliases": [
+        "2026 대덕대청호물결축제"
+      ],
+      "coordinates": {
+        "latitude": 36.47362538,
+        "longitude": 127.4735679,
+        "source_url": "https://www.data.go.kr/data/15013104/standard.do",
+        "reference_date": "2026-10-15",
+        "source_venue": "대청공원 일원",
+        "source_address": "대전광역시 대덕구 대청로 607",
+        "role": "representative_point"
+      },
+      "notes": [
+        "운영 시간은 10월 23~24일 11:00~21:00, 10월 25일 11:00~16:00으로 안내됐습니다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/55",
+      "text": "행사명 2026 대덕 대청호 물결축제. 지역 대전광역시 대덕구. 유형 축제.\n공개 일정 2026-10-23부터 2026-10-25까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대청공원.\n대표 주소 대전광역시 대덕구 대청로 607.\n주최 대덕구, 대덕문화관광재단.\n주관 대덕구, 대덕문화관광재단.\n다른 출처의 표기 2026 대덕대청호물결축제.\n표준데이터 대표 좌표 위도 36.47362538, 경도 127.4735679.\n운영 시간은 10월 23~24일 11:00~21:00, 10월 25일 11:00~16:00으로 안내됐습니다."
+    },
+    {
+      "id": "daejeon-2026-tour-57",
+      "title": "2026 대전 북페어",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-24",
+      "end_date": "2026-10-25",
+      "venue": "대전 엑스포기념관 2층",
+      "address": "대전 유성구 대덕대로 480",
+      "host": "대전시",
+      "organizer": "대전시",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/57",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/57",
+      "aliases": [],
+      "text": "행사명 2026 대전 북페어. 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-10-24부터 2026-10-25까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전 엑스포기념관 2층.\n대표 주소 대전 유성구 대덕대로 480.\n주최 대전시.\n주관 대전시.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-80d6fd481b0b",
+      "title": "2026 서구 책축제",
+      "event_type": "축제",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-10-24",
+      "end_date": "2026-10-24",
+      "venue": "갈마문화공원·월평도서관",
+      "address": "대전광역시 서구 한밭대로 664",
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.seogu.go.kr/library/galmalib/contents/learning/board/09/board.09.001.motion?authFlag=N&bbsId=BBSMSTR_000000000408&bbsTypeCode=LBST02&bmode=detail&mnucd=MENU0200041&nttId=27498",
+          "publisher": "대전광역시 서구청",
+          "kind": "official_schedule"
+        },
+        {
+          "url": "https://seogu.go.kr/prog/fstvl/tour/sub04_03/16/view.do",
+          "publisher": "대전광역시 서구",
+          "kind": "official_schedule"
+        }
+      ],
+      "start_time": "13:00",
+      "end_time": "17:00",
+      "aliases": [
+        "2026 서구 책 축제"
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.seogu.go.kr/library/galmalib/contents/learning/board/09/board.09.001.motion?authFlag=N&bbsId=BBSMSTR_000000000408&bbsTypeCode=LBST02&bmode=detail&mnucd=MENU0200041&nttId=27498",
+      "text": "행사명 2026 서구 책축제. 지역 대전광역시 서구. 유형 축제.\n공개 일정 2026-10-24. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 갈마문화공원·월평도서관.\n대표 주소 대전광역시 서구 한밭대로 664.\n공개 운영 시간 13:00~17:00.\n다른 출처의 표기 2026 서구 책 축제.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-57e8301311d6",
+      "title": "관평뜰 축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-24",
+      "end_date": "2026-10-24",
+      "venue": "동화울수변공원",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+          "publisher": "유성구청",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/view.do?nttId=B000000143796Vz7iW6",
+      "aliases": [],
+      "text": "행사명 관평뜰 축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-24. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 동화울수변공원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-6614939bddd3",
+      "title": "제12회 대전음악제 UNISON(하나의 울림)",
+      "event_type": "축제",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-10-25",
+      "end_date": "2026-11-15",
+      "venue": "대전예술의전당 앙상블홀·아트홀 및 대전시립미술관 로비",
+      "address": null,
+      "host": null,
+      "organizer": "대전음악제 조직위원회",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://daejeon.go.kr/djac/performanceView.do?code=5484&menuSeq=6709",
+          "publisher": "대전예술의전당",
+          "kind": "official_schedule"
+        }
+      ],
+      "notes": [
+        "10월 25일 개막 공연부터 11월 15일 폐막 공연까지 네 개 시리즈로 진행. 날짜가 지정된 공연이며 전체 기간 매일 운영하는 행사가 아니다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeon.go.kr/djac/performanceView.do?code=5484&menuSeq=6709",
+      "aliases": [],
+      "text": "행사명 제12회 대전음악제 UNISON(하나의 울림). 지역 대전광역시 서구. 유형 축제.\n공개 일정 2026-10-25부터 2026-11-15까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전예술의전당 앙상블홀·아트홀 및 대전시립미술관 로비.\n주관 대전음악제 조직위원회.\n10월 25일 개막 공연부터 11월 15일 폐막 공연까지 네 개 시리즈로 진행. 날짜가 지정된 공연이며 전체 기간 매일 운영하는 행사가 아니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-49",
+      "title": "2026 대청호 오백리길 걷기대회",
+      "event_type": "행사",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-10-31",
+      "end_date": "2026-10-31",
+      "venue": "대청공원 동광장",
+      "address": "대전 대덕구 미호동 57-1",
+      "host": "대전광역시",
+      "organizer": "대전관광공사",
+      "phone": "042-485-8002",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/49",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/49",
+      "aliases": [],
+      "text": "행사명 2026 대청호 오백리길 걷기대회. 지역 대전광역시 대덕구. 유형 행사.\n공개 일정 2026-10-31. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대청공원 동광장.\n대표 주소 대전 대덕구 미호동 57-1.\n주최 대전광역시.\n주관 대전관광공사.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-maker-play",
+      "title": "2026 메이커 플레이",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-10-31",
+      "end_date": "2026-10-31",
+      "venue": "국립중앙과학관 꿈이광장",
+      "address": "대전광역시 유성구 대덕대로 481",
+      "sources": [
+        {
+          "url": "https://m.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=4435ce84-f0b7-4ffa-9f94-48d0634a5f5b",
+          "publisher": "한국관광공사(운영기관 제출)",
+          "kind": "national_tourism_listing"
+        }
+      ],
+      "organizer": "국립중앙과학관",
+      "phone": "042-601-7910",
+      "status_as_of_date": "past",
+      "source_url": "https://m.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=4435ce84-f0b7-4ffa-9f94-48d0634a5f5b",
+      "aliases": [],
+      "text": "행사명 2026 메이커 플레이. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-10-31. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 국립중앙과학관 꿈이광장.\n대표 주소 대전광역시 유성구 대덕대로 481.\n주관 국립중앙과학관.",
+      "host": null,
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-65",
+      "title": "제3회 연분홍축제",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-10-31",
+      "end_date": "2026-10-31",
+      "venue": "홍도동 상점가 주차장",
+      "address": "홍도동 72-22",
+      "host": "홍도동축제추진위원회, 대전광역시 동구 홍도동",
+      "organizer": "홍도동축제추진위원회, 대전광역시 동구 홍도동",
+      "phone": "홍도동행정복지센터",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/65",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/65",
+      "aliases": [],
+      "text": "행사명 제3회 연분홍축제. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-10-31. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 홍도동 상점가 주차장.\n대표 주소 홍도동 72-22.\n주최 홍도동축제추진위원회, 대전광역시 동구 홍도동.\n주관 홍도동축제추진위원회, 대전광역시 동구 홍도동.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-41",
+      "title": "2026 대전국제 와인 EXPO",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-11-06",
+      "end_date": "2026-11-08",
+      "venue": "대전컨벤션센터(DCC) 및 일원",
+      "address": "대전 유성구 도룡동 4-19",
+      "host": "대전관광공사",
+      "organizer": "대전관광공사",
+      "phone": "042-250-6235",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/41",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        },
+        {
+          "url": "https://www.djwinefair.com/0102",
+          "publisher": "대전국제와인EXPO 공식 홈페이지",
+          "kind": "schedule_detail"
+        }
+      ],
+      "notes": [
+        "11월 6~8일은 본행사 기간입니다. 주최 측은 부대행사 기간을 11월 1~8일로 구분해 안내했습니다."
+      ],
+      "associated_schedule": {
+        "name": "부대행사",
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-08"
+      },
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/41",
+      "aliases": [],
+      "text": "행사명 2026 대전국제 와인 EXPO. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-11-06부터 2026-11-08까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전컨벤션센터(DCC) 및 일원.\n대표 주소 대전 유성구 도룡동 4-19.\n주최 대전관광공사.\n주관 대전관광공사.\n11월 6~8일은 본행사 기간입니다. 주최 측은 부대행사 기간을 11월 1~8일로 구분해 안내했습니다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-69",
+      "title": "2026 테미올래축제 ‘TEMI, 가을 마중’",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-11-07",
+      "end_date": "2026-11-07",
+      "venue": "테미오래",
+      "address": "대전광역시 중구 보문로 205번길 13",
+      "host": "대전광역시",
+      "organizer": "대전문화재단",
+      "phone": "042-335-5704",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/69",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://daejeontour.co.kr/festival_djt/69",
+      "aliases": [],
+      "text": "행사명 2026 테미올래축제 ‘TEMI, 가을 마중’. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-11-07. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 테미오래.\n대표 주소 대전광역시 중구 보문로 205번길 13.\n주최 대전광역시.\n주관 대전문화재단.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-3bd67bedff45",
+      "title": "제10회 대전어린이연극축제",
+      "event_type": "축제",
+      "districts": [
+        "동구"
+      ],
+      "start_date": "2026-11-08",
+      "end_date": "2026-11-14",
+      "venue": "작은극장 다함·드림아트홀·갑천생태공원·가오31호 어린이공원",
+      "address": null,
+      "host": null,
+      "organizer": "대전어린이청소년연극축제 사회적협동조합",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://dctf.kr/notice/?bmode=view&idx=175092937",
+          "publisher": "대전어린이청소년연극축제 공식 누리집",
+          "kind": "official_schedule"
+        }
+      ],
+      "notes": [
+        "여러 자치구에서 진행. 11월 8일 14:00 개막식은 갑천생태공원, 11월 14일 18:00~19:00 폐막식은 가오31호 어린이공원. 중구 드림아트홀 공연은 11월 9·11·13일, 동구 작은극장 다함 공연은 11월 10·12·14일."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://dctf.kr/notice/?bmode=view&idx=175092937",
+      "aliases": [],
+      "text": "행사명 제10회 대전어린이연극축제. 지역 대전광역시 동구. 유형 축제.\n공개 일정 2026-11-08부터 2026-11-14까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 작은극장 다함·드림아트홀·갑천생태공원·가오31호 어린이공원.\n주관 대전어린이청소년연극축제 사회적협동조합.\n여러 자치구에서 진행. 11월 8일 14:00 개막식은 갑천생태공원, 11월 14일 18:00~19:00 폐막식은 가오31호 어린이공원. 중구 드림아트홀 공연은 11월 9·11·13일, 동구 작은극장 다함 공연은 11월 10·12·14일.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-91d72924e219",
+      "title": "2026 누들대전축제",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-11-13",
+      "end_date": "2026-11-15",
+      "venue": "서대전시민광장",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.dcaf.or.kr/web/board.do?bbsIdx=19186&extends8=&menuIdx=374",
+          "publisher": "대전문화재단",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://www.dcaf.or.kr/web/board.do?bbsIdx=19186&extends8=&menuIdx=374",
+      "aliases": [],
+      "text": "행사명 2026 누들대전축제. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-11-13부터 2026-11-15까지. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 서대전시민광장.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-614ae527cc6e",
+      "title": "제3회 문창동 엿장수놀이 축제",
+      "event_type": "축제",
+      "districts": [
+        "중구"
+      ],
+      "start_date": "2026-11-14",
+      "end_date": "2026-11-14",
+      "venue": "문창교 아래 대전천변 하상주차장",
+      "address": null,
+      "host": null,
+      "organizer": null,
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000230232Ap9gE0",
+          "publisher": "대전광역시 중구",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://djjunggu.go.kr/prog/bbsArticle/BBSMSTR_000000000137/view.do?mno=sub03_07&nttId=B000000230232Ap9gE0",
+      "aliases": [],
+      "text": "행사명 제3회 문창동 엿장수놀이 축제. 지역 대전광역시 중구. 유형 축제.\n공개 일정 2026-11-14. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 문창교 아래 대전천변 하상주차장.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-785aee14dae1",
+      "title": "2026 대전 세계태양광총회 개최 기념 온시민에너지걷기한마당",
+      "event_type": "행사",
+      "districts": [
+        "서구"
+      ],
+      "start_date": "2026-11-15",
+      "end_date": "2026-11-15",
+      "venue": "대전엑스포시민광장·한밭수목원·대전컨벤션센터 제1전시장",
+      "address": "대전광역시 서구 둔산대로 169 (집결지)",
+      "host": null,
+      "organizer": "대전관광공사",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://xn--269as6am3d4uc81numd8pq3wftwa42zek7a.com/pages/schedule.php",
+          "publisher": "온시민에너지걷기한마당 공식 누리집",
+          "kind": "official_schedule"
+        }
+      ],
+      "start_time": "13:30",
+      "end_time": "17:00",
+      "notes": [
+        "엑스포시민광장과 한밭수목원은 서구, 대전컨벤션센터 제1전시장은 유성구다."
+      ],
+      "status_as_of_date": "past",
+      "source_url": "https://xn--269as6am3d4uc81numd8pq3wftwa42zek7a.com/pages/schedule.php",
+      "aliases": [],
+      "text": "행사명 2026 대전 세계태양광총회 개최 기념 온시민에너지걷기한마당. 지역 대전광역시 서구. 유형 행사.\n공개 일정 2026-11-15. 2026-11-18 기준 상태는 공개 기간 경과입니다.\n개최 장소 대전엑스포시민광장·한밭수목원·대전컨벤션센터 제1전시장.\n대표 주소 대전광역시 서구 둔산대로 169 (집결지).\n공개 운영 시간 13:30~17:00.\n주관 대전관광공사.\n엑스포시민광장과 한밭수목원은 서구, 대전컨벤션센터 제1전시장은 유성구다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-827127e96e21",
+      "title": "2026 아티언스 대전 페스티벌",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-11-17",
+      "end_date": "2026-11-28",
+      "venue": "국립중앙과학관 미래기술관 3층 특별전시실·원두막쉼터",
+      "address": null,
+      "host": null,
+      "organizer": "대전광역시·대전문화재단",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://science.go.kr/mps/0/bbs/321/moveBbsNttList.do",
+          "publisher": "국립중앙과학관",
+          "kind": "official_schedule"
+        }
+      ],
+      "notes": [
+        "주제는 지능과 지능사이. 전시 기간 중 별도 공연은 11월 21·22·28일에 예정되며 11월 22일 포럼, 11월 28일 워크숍이 열린다."
+      ],
+      "status_as_of_date": "within_published_period",
+      "source_url": "https://science.go.kr/mps/0/bbs/321/moveBbsNttList.do",
+      "aliases": [],
+      "text": "행사명 2026 아티언스 대전 페스티벌. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-11-17부터 2026-11-28까지. 2026-11-18 기준 상태는 기준일이 공개 기간 안에 있음입니다.\n개최 장소 국립중앙과학관 미래기술관 3층 특별전시실·원두막쉼터.\n주관 대전광역시·대전문화재단.\n주제는 지능과 지능사이. 전시 기간 중 별도 공연은 11월 21·22·28일에 예정되며 11월 22일 포럼, 11월 28일 워크숍이 열린다.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-official-e0ddae28baac",
+      "title": "2026 대한민국 과일산업대전",
+      "event_type": "행사",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-29",
+      "venue": "대전컨벤션센터 제2전시장 3·4홀",
+      "address": null,
+      "host": null,
+      "organizer": "한국과수농협연합회",
+      "phone": null,
+      "sources": [
+        {
+          "url": "https://www.kfruit.or.kr/board/board_basic_news_type01/board_list.asp?pageNum=1&scrID=0000000188&ssubNum=1&subNum=1",
+          "publisher": "대한민국 과일산업대전 공식 누리집",
+          "kind": "official_schedule"
+        }
+      ],
+      "status_as_of_date": "upcoming",
+      "source_url": "https://www.kfruit.or.kr/board/board_basic_news_type01/board_list.asp?pageNum=1&scrID=0000000188&ssubNum=1&subNum=1",
+      "aliases": [],
+      "text": "행사명 2026 대한민국 과일산업대전. 지역 대전광역시 유성구. 유형 행사.\n공개 일정 2026-11-27부터 2026-11-29까지. 2026-11-18 기준 상태는 기준일 이후 공개 일정입니다.\n개최 장소 대전컨벤션센터 제2전시장 3·4홀.\n주관 한국과수농협연합회.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-58",
+      "title": "2026 대전디자인페스타(DDF)",
+      "event_type": "행사",
+      "districts": [
+        "대덕구"
+      ],
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-05",
+      "venue": "한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실",
+      "address": "대전광역시 대덕구 한남로 70",
+      "host": "대전광역시",
+      "organizer": "(재)대전디자인진흥원",
+      "phone": "042-930-7842",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/58",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "upcoming",
+      "source_url": "https://daejeontour.co.kr/festival_djt/58",
+      "aliases": [],
+      "text": "행사명 2026 대전디자인페스타(DDF). 지역 대전광역시 대덕구. 유형 행사.\n공개 일정 2026-12-03부터 2026-12-05까지. 2026-11-18 기준 상태는 기준일 이후 공개 일정입니다.\n개최 장소 한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실.\n대표 주소 대전광역시 대덕구 한남로 70.\n주최 대전광역시.\n주관 (재)대전디자인진흥원.",
+      "coordinates": null
+    },
+    {
+      "id": "daejeon-2026-tour-59",
+      "title": "2026 유성온천 크리스마스축제",
+      "event_type": "축제",
+      "districts": [
+        "유성구"
+      ],
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "venue": "유림공원",
+      "address": "대전광역시 유성구 어은로 22(봉명동)",
+      "host": "대전광역시 유성구",
+      "organizer": "대전광역시 유성구·유성문화원",
+      "phone": "042-611-2080",
+      "sources": [
+        {
+          "url": "https://daejeontour.co.kr/festival_djt/59",
+          "publisher": "대전광역시 대전관광",
+          "kind": "tourism_event_detail"
+        }
+      ],
+      "status_as_of_date": "upcoming",
+      "source_url": "https://daejeontour.co.kr/festival_djt/59",
+      "aliases": [],
+      "text": "행사명 2026 유성온천 크리스마스축제. 지역 대전광역시 유성구. 유형 축제.\n공개 일정 2026-12-04부터 2026-12-06까지. 2026-11-18 기준 상태는 기준일 이후 공개 일정입니다.\n개최 장소 유림공원.\n대표 주소 대전광역시 유성구 어은로 22(봉명동).\n주최 대전광역시 유성구.\n주관 대전광역시 유성구·유성문화원.",
+      "coordinates": null
+    }
+  ]
+}

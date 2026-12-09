@@ -1,0 +1,20 @@
+[
+  {
+    "horizon": 30,
+    "rows": 64,
+    "integer_predictions_equal": true,
+    "max_difference": 0
+  },
+  {
+    "horizon": 60,
+    "rows": 64,
+    "integer_predictions_equal": true,
+    "max_difference": 0
+  },
+  {
+    "horizon": 90,
+    "rows": 64,
+    "integer_predictions_equal": true,
+    "max_difference": 0
+  }
+]

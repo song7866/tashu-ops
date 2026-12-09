@@ -1,0 +1,1760 @@
+{
+  "scope": "Offline experiment on the attached production repository and its official splits.",
+  "change": "Window variants index title + fixed-length source body. Keep the same relative and absolute score, alias, date and type rules. Rank parent event by max chunk score.",
+  "metric": "Document-level. Positive-only precision is relevant in top k divided by k. Empty cases reported separately. Latency includes route / formatting / label validation, warm five repeats, no LLM.",
+  "selection": "Recall > correct empty > MRR > Precision > smaller k > record on tie > shorter width > smaller overlap",
+  "dev": [
+    {
+      "name": "record",
+      "width": 0,
+      "overlap": 0,
+      "k": 3,
+      "precision": 0.3974358974358974,
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4180833129794337,
+      "first_batch_ms": 31.597332999808714
+    },
+    {
+      "name": "record",
+      "width": 0,
+      "overlap": 0,
+      "k": 5,
+      "precision": 0.23846153846153847,
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4180833129794337,
+      "first_batch_ms": 31.597332999808714
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 0,
+      "k": 3,
+      "precision": 0.37179487179487175,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.5461874998218263,
+      "first_batch_ms": 82.57862500613555
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 24,
+      "k": 3,
+      "precision": 0.37179487179487175,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.5457409060909413,
+      "first_batch_ms": 91.58187499269843
+    },
+    {
+      "name": "window",
+      "width": 192,
+      "overlap": 0,
+      "k": 3,
+      "precision": 0.37179487179487175,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.49184634372068103,
+      "first_batch_ms": 76.87937500304542
+    },
+    {
+      "name": "window",
+      "width": 192,
+      "overlap": 48,
+      "k": 3,
+      "precision": 0.37179487179487175,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4921497502436978,
+      "first_batch_ms": 81.77525000064634
+    },
+    {
+      "name": "window",
+      "width": 384,
+      "overlap": 0,
+      "k": 3,
+      "precision": 0.37179487179487175,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.44716146931023104,
+      "first_batch_ms": 68.20366598549299
+    },
+    {
+      "name": "window",
+      "width": 384,
+      "overlap": 96,
+      "k": 3,
+      "precision": 0.37179487179487175,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4734322810691083,
+      "first_batch_ms": 68.62545799231157
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 0,
+      "k": 5,
+      "precision": 0.2230769230769231,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.5461874998218263,
+      "first_batch_ms": 82.57862500613555
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 24,
+      "k": 5,
+      "precision": 0.2230769230769231,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.5457409060909413,
+      "first_batch_ms": 91.58187499269843
+    },
+    {
+      "name": "window",
+      "width": 192,
+      "overlap": 0,
+      "k": 5,
+      "precision": 0.2230769230769231,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.49184634372068103,
+      "first_batch_ms": 76.87937500304542
+    },
+    {
+      "name": "window",
+      "width": 192,
+      "overlap": 48,
+      "k": 5,
+      "precision": 0.2230769230769231,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4921497502436978,
+      "first_batch_ms": 81.77525000064634
+    },
+    {
+      "name": "window",
+      "width": 384,
+      "overlap": 0,
+      "k": 5,
+      "precision": 0.2230769230769231,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.44716146931023104,
+      "first_batch_ms": 68.20366598549299
+    },
+    {
+      "name": "window",
+      "width": 384,
+      "overlap": 96,
+      "k": 5,
+      "precision": 0.2230769230769231,
+      "recall": 0.9615384615384616,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4734322810691083,
+      "first_batch_ms": 68.62545799231157
+    },
+    {
+      "name": "record",
+      "width": 0,
+      "overlap": 0,
+      "k": 1,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4180833129794337,
+      "first_batch_ms": 31.597332999808714
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 0,
+      "k": 1,
+      "precision": 0.9615384615384616,
+      "recall": 0.8974358974358975,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.5461874998218263,
+      "first_batch_ms": 82.57862500613555
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 24,
+      "k": 1,
+      "precision": 0.9615384615384616,
+      "recall": 0.8974358974358975,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.5457409060909413,
+      "first_batch_ms": 91.58187499269843
+    },
+    {
+      "name": "window",
+      "width": 192,
+      "overlap": 0,
+      "k": 1,
+      "precision": 0.9615384615384616,
+      "recall": 0.8974358974358975,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.49184634372068103,
+      "first_batch_ms": 76.87937500304542
+    },
+    {
+      "name": "window",
+      "width": 192,
+      "overlap": 48,
+      "k": 1,
+      "precision": 0.9615384615384616,
+      "recall": 0.8974358974358975,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4921497502436978,
+      "first_batch_ms": 81.77525000064634
+    },
+    {
+      "name": "window",
+      "width": 384,
+      "overlap": 0,
+      "k": 1,
+      "precision": 0.9615384615384616,
+      "recall": 0.8974358974358975,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.44716146931023104,
+      "first_batch_ms": 68.20366598549299
+    },
+    {
+      "name": "window",
+      "width": 384,
+      "overlap": 96,
+      "k": 1,
+      "precision": 0.9615384615384616,
+      "recall": 0.8974358974358975,
+      "hit": 0.9615384615384616,
+      "mrr": 0.9615384615384616,
+      "empty": 6,
+      "empty_total": 6,
+      "latency_ms": 0.4734322810691083,
+      "first_batch_ms": 68.62545799231157
+    }
+  ],
+  "selected": {
+    "name": "record",
+    "width": 0,
+    "overlap": 0,
+    "k": 3,
+    "precision": 0.3974358974358974,
+    "recall": 1.0,
+    "hit": 1.0,
+    "mrr": 1.0,
+    "empty": 6,
+    "empty_total": 6,
+    "latency_ms": 0.4180833129794337,
+    "first_batch_ms": 31.597332999808714
+  },
+  "best_window": {
+    "name": "window",
+    "width": 96,
+    "overlap": 0,
+    "k": 3,
+    "precision": 0.37179487179487175,
+    "recall": 0.9615384615384616,
+    "hit": 0.9615384615384616,
+    "mrr": 0.9615384615384616,
+    "empty": 6,
+    "empty_total": 6,
+    "latency_ms": 0.5461874998218263,
+    "first_batch_ms": 82.57862500613555
+  },
+  "test": [
+    {
+      "name": "record",
+      "width": 0,
+      "overlap": 0,
+      "k": 1,
+      "precision": 1.0,
+      "recall": 0.95,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 4,
+      "empty_total": 4,
+      "latency_ms": 0.47272621512612595,
+      "first_batch_ms": 6.891458004247397
+    },
+    {
+      "name": "record",
+      "width": 0,
+      "overlap": 0,
+      "k": 3,
+      "precision": 0.36666666666666664,
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 4,
+      "empty_total": 4,
+      "latency_ms": 0.47272621512612595,
+      "first_batch_ms": 6.891458004247397
+    },
+    {
+      "name": "record",
+      "width": 0,
+      "overlap": 0,
+      "k": 5,
+      "precision": 0.22,
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 4,
+      "empty_total": 4,
+      "latency_ms": 0.47272621512612595,
+      "first_batch_ms": 6.891458004247397
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 0,
+      "k": 1,
+      "precision": 1.0,
+      "recall": 0.95,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 4,
+      "empty_total": 4,
+      "latency_ms": 0.5761844991606527,
+      "first_batch_ms": 8.000417001312599
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 0,
+      "k": 3,
+      "precision": 0.36666666666666664,
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 4,
+      "empty_total": 4,
+      "latency_ms": 0.5761844991606527,
+      "first_batch_ms": 8.000417001312599
+    },
+    {
+      "name": "window",
+      "width": 96,
+      "overlap": 0,
+      "k": 5,
+      "precision": 0.22,
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "empty": 4,
+      "empty_total": 4,
+      "latency_ms": 0.5761844991606527,
+      "first_batch_ms": 8.000417001312599
+    }
+  ],
+  "test_search_details": {
+    "record-0-0": {
+      "split": "test",
+      "label_version": 2,
+      "as_of": "2026-11-19T12:00:00+09:00",
+      "case_hash": "62be2fdab79d7e4a369ef27d41e8a13bf6a518591aaa5b39e23dbd971644f963",
+      "corpus_hashes": {
+        "daejeon_events_hanwha_2026_2027_rag.json": "b3e232236d719c0c0df5ac4875c7305fdbc89daa3ac63905a94172aa00dea4fd",
+        "daejeon_events_hanwha_2026_yearend_simulated_rag.json": "79d0699e43270385a0aae060297208580c9567f4208ff0d079cf6b83248ad4f7"
+      },
+      "questions": 14,
+      "positive_questions": 10,
+      "metrics": {
+        "1": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 0.95,
+          "mrr": 1.0,
+          "full_hits": 9
+        },
+        "3": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "full_hits": 10
+        },
+        "5": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "full_hits": 10
+        }
+      },
+      "groups": {
+        "official": {
+          "1": {
+            "hits": 7,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 7
+          },
+          "3": {
+            "hits": 7,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 7
+          },
+          "5": {
+            "hits": 7,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 7
+          }
+        },
+        "simulated": {
+          "1": {
+            "hits": 2,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 2
+          },
+          "3": {
+            "hits": 2,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 2
+          },
+          "5": {
+            "hits": 2,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 2
+          }
+        },
+        "multiple": {
+          "1": {
+            "hits": 1,
+            "hit_rate": 1.0,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "full_hits": 0
+          },
+          "3": {
+            "hits": 1,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 1
+          },
+          "5": {
+            "hits": 1,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 1
+          }
+        }
+      },
+      "no_match": {
+        "correct_empty": 4,
+        "questions": 4
+      },
+      "rows": [
+        {
+          "id": "T01",
+          "group": "official",
+          "question": "올해 유성온천 문화축제 행사는 어디에서 열렸어?",
+          "gold": [
+            "daejeon-2026-tour-32"
+          ],
+          "reference_answer": "유림공원 일원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-32",
+              "quote": "개최 장소 유림공원 일원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-32",
+            "daejeon-2026-tour-59"
+          ],
+          "retrieved_titles": [
+            "2026 유성온천문화축제",
+            "2026 유성온천 크리스마스축제"
+          ],
+          "gold_titles": [
+            "2026 유성온천문화축제"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-32",
+              "title": "2026 유성온천문화축제",
+              "event_type": "축제",
+              "venue": "유림공원 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/32",
+              "start_date": "2026-05-08",
+              "end_date": "2026-05-10",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-32": 1
+          }
+        },
+        {
+          "id": "T02",
+          "group": "official",
+          "question": "5월 30일 대청호 장미 전시회 행사 장소가 어디야?",
+          "gold": [
+            "daejeon-2026-tour-36"
+          ],
+          "reference_answer": "대청호자연생태관과 대청호자연수변공원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-36",
+              "quote": "개최 장소 대청호자연생태관&대청호자연수변공원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-36"
+          ],
+          "retrieved_titles": [
+            "제3회 대청호 장미전시회"
+          ],
+          "gold_titles": [
+            "제3회 대청호 장미전시회"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-36",
+              "title": "제3회 대청호 장미전시회",
+              "event_type": "행사",
+              "venue": "대청호자연생태관&대청호자연수변공원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/36",
+              "start_date": "2026-05-23",
+              "end_date": "2026-05-31",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-36": 1
+          }
+        },
+        {
+          "id": "T03",
+          "group": "official",
+          "question": "10월 10일 대전 동구동락축제 장소는?",
+          "gold": [
+            "daejeon-2026-tour-45"
+          ],
+          "reference_answer": "소제동 동광장로 및 대동천 일원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-45",
+              "quote": "개최 장소 소제동 동광장로 및 대동천 일원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-45"
+          ],
+          "retrieved_titles": [
+            "2026 제4회 대전 동구동락 축제"
+          ],
+          "gold_titles": [
+            "2026 제4회 대전 동구동락 축제"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-45",
+              "title": "2026 제4회 대전 동구동락 축제",
+              "event_type": "축제",
+              "venue": "소제동 동광장로 및 대동천 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/45",
+              "start_date": "2026-10-09",
+              "end_date": "2026-10-11",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-45": 1
+          }
+        },
+        {
+          "id": "T04",
+          "group": "official",
+          "question": "9월 18일 박물관 미술관 박람회 행사가 열린 곳은?",
+          "gold": [
+            "daejeon-2026-tour-51"
+          ],
+          "reference_answer": "DCC 대전컨벤션센터.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-51",
+              "quote": "개최 장소 DCC대전컨벤션센터."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-51"
+          ],
+          "retrieved_titles": [
+            "2026 박물관 ·미술관 박람회"
+          ],
+          "gold_titles": [
+            "2026 박물관 ·미술관 박람회"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-51",
+              "title": "2026 박물관 ·미술관 박람회",
+              "event_type": "행사",
+              "venue": "DCC대전컨벤션센터",
+              "source_url": "https://daejeontour.co.kr/festival_djt/51",
+              "start_date": "2026-09-18",
+              "end_date": "2026-09-19",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-51": 1
+          }
+        },
+        {
+          "id": "T05",
+          "group": "official",
+          "question": "DDF는 어디서 열려?",
+          "gold": [
+            "daejeon-2026-tour-58"
+          ],
+          "reference_answer": "한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-58",
+              "quote": "개최 장소 한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-58"
+          ],
+          "retrieved_titles": [
+            "2026 대전디자인페스타(DDF)"
+          ],
+          "gold_titles": [
+            "2026 대전디자인페스타(DDF)"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-58",
+              "title": "2026 대전디자인페스타(DDF)",
+              "event_type": "행사",
+              "venue": "한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실",
+              "source_url": "https://daejeontour.co.kr/festival_djt/58",
+              "start_date": "2026-12-03",
+              "end_date": "2026-12-05",
+              "status_as_of_date": "upcoming"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-58": 1
+          }
+        },
+        {
+          "id": "T06",
+          "group": "official",
+          "question": "6월 23일 한화랑 두산 야구 경기 몇 시 시작이야?",
+          "gold": [
+            "kbo-20260623obhh0"
+          ],
+          "reference_answer": "18시 30분.",
+          "reference_evidence": [
+            {
+              "id": "kbo-20260623obhh0",
+              "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 두산 베어스. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-06-23 18:30 시작으로 편성된 경기입니다. 경기 결과 한화 3, 두산 베어스 2. KBO 기록상 실제 경기 시간은 18:30~21:35, 관중은 17,000명입니다."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "kbo-20260623obhh0"
+          ],
+          "retrieved_titles": [
+            "2026-06-23 한화 이글스 vs 두산 베어스 대전 홈경기"
+          ],
+          "gold_titles": [
+            "2026-06-23 한화 이글스 vs 두산 베어스 대전 홈경기"
+          ],
+          "label_evidence": [
+            {
+              "id": "kbo-20260623obhh0",
+              "title": "2026-06-23 한화 이글스 vs 두산 베어스 대전 홈경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260623&gameId=20260623OBHH0&section=REVIEW",
+              "start_date": "2026-06-23",
+              "end_date": "2026-06-23",
+              "planned_start_date": null,
+              "status": "completed",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "kbo-20260623obhh0": 1
+          }
+        },
+        {
+          "id": "T07",
+          "group": "official",
+          "question": "8월 29일 유성 재즈 맥주 축제 어디서 했어?",
+          "gold": [
+            "daejeon-2026-tour-40"
+          ],
+          "reference_answer": "유림공원 일원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-40",
+              "quote": "개최 장소 유림공원 일원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-40"
+          ],
+          "retrieved_titles": [
+            "2026 유성 재즈 & 맥주 페스타"
+          ],
+          "gold_titles": [
+            "2026 유성 재즈 & 맥주 페스타"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-40",
+              "title": "2026 유성 재즈 & 맥주 페스타",
+              "event_type": "축제",
+              "venue": "유림공원 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/40",
+              "start_date": "2026-08-28",
+              "end_date": "2026-08-30",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-40": 1
+          }
+        },
+        {
+          "id": "T08",
+          "group": "simulated",
+          "question": "12월 4일 가상 겨울 창작 마켓 행사 장소는?",
+          "gold": [
+            "sim-2026-daejeon-event-05"
+          ],
+          "reference_answer": "가상 일정으로 대전컨벤션센터 제2전시장.",
+          "reference_evidence": [
+            {
+              "id": "sim-2026-daejeon-event-05",
+              "quote": "가상 일정 2026-12-04 14:00~19:00, 한국시간. 장소 대전컨벤션센터 제2전시장. 위도 36.3753593084152, 경도 127.389385333035."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "sim-2026-daejeon-event-05"
+          ],
+          "retrieved_titles": [
+            "[가상·시연용] 대전 겨울 창작 마켓"
+          ],
+          "gold_titles": [
+            "[가상·시연용] 대전 겨울 창작 마켓"
+          ],
+          "label_evidence": [
+            {
+              "id": "sim-2026-daejeon-event-05",
+              "title": "[가상·시연용] 대전 겨울 창작 마켓",
+              "event_type": "행사",
+              "venue": "대전컨벤션센터 제2전시장",
+              "source_url": null,
+              "start_date": "2026-12-04",
+              "end_date": "2026-12-04",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {
+            "sim-2026-daejeon-event-05": 1
+          }
+        },
+        {
+          "id": "T09",
+          "group": "simulated",
+          "question": "11월 28일 시연 한화 갑천 베어스 야구 시작은 몇 시야?",
+          "gold": [
+            "sim-2026-hanwha-game-02"
+          ],
+          "reference_answer": "가상 경기로 15시 시작.",
+          "reference_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-02",
+              "quote": "가상 일정 2026-11-28 15:00~18:15, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "sim-2026-hanwha-game-02"
+          ],
+          "retrieved_titles": [
+            "[가상·시연용] 한화 이글스 vs 갑천 베어스 연말 시범경기"
+          ],
+          "gold_titles": [
+            "[가상·시연용] 한화 이글스 vs 갑천 베어스 연말 시범경기"
+          ],
+          "label_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-02",
+              "title": "[가상·시연용] 한화 이글스 vs 갑천 베어스 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-11-28",
+              "end_date": "2026-11-28",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {
+            "sim-2026-hanwha-game-02": 1
+          }
+        },
+        {
+          "id": "T10",
+          "group": "multiple",
+          "question": "다가오는 한화 대청 스타즈 가상 경기 목록 알려줘.",
+          "gold": [
+            "sim-2026-hanwha-game-03",
+            "sim-2026-hanwha-game-07"
+          ],
+          "reference_answer": "가상 대전 홈경기는 12월 5일과 26일, 두 경기 모두 14시 시작.",
+          "reference_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-03",
+              "quote": "가상 일정 2026-12-05 14:00~16:50, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+            },
+            {
+              "id": "sim-2026-hanwha-game-07",
+              "quote": "가상 일정 2026-12-26 14:00~17:15, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "sim-2026-hanwha-game-03",
+            "sim-2026-hanwha-game-07"
+          ],
+          "retrieved_titles": [
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기"
+          ],
+          "gold_titles": [
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기"
+          ],
+          "label_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-03",
+              "title": "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-12-05",
+              "end_date": "2026-12-05",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            },
+            {
+              "id": "sim-2026-hanwha-game-07",
+              "title": "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-12-26",
+              "end_date": "2026-12-26",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {
+            "sim-2026-hanwha-game-03": 1,
+            "sim-2026-hanwha-game-07": 2
+          }
+        },
+        {
+          "id": "T11",
+          "group": "no_match",
+          "question": "4월 4일 대덕 물빛 축제 어디서 해?",
+          "gold": [],
+          "no_match_reason": "cancelled",
+          "evidence_ids": [
+            "daejeon-2026-daedeok-mulbit-spring"
+          ],
+          "note": "4월 4~18일로 계획했던 행사가 취소됨.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-daedeok-mulbit-spring",
+              "title": "2026 대덕물빛축제(대청호대덕뮤직페스티벌)",
+              "event_type": "축제",
+              "venue": "대청공원 일원(당초 계획)",
+              "source_url": "https://blog.naver.com/daedeokgu/224226740471",
+              "start_date": null,
+              "end_date": null,
+              "planned_start_date": "2026-04-04",
+              "status": "cancelled",
+              "status_as_of_date": "cancelled"
+            }
+          ],
+          "ranks": {}
+        },
+        {
+          "id": "T12",
+          "group": "no_match",
+          "question": "9월 26일 토토즐 푸드페스타 야시장 몇 시에 열어?",
+          "gold": [],
+          "no_match_reason": "closed_date",
+          "evidence_ids": [
+            "daejeon-2026-tour-71"
+          ],
+          "note": "9월 26일은 야시장 문서에 기록된 휴장일.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-71",
+              "title": "토토즐 푸드페스타 야시장",
+              "event_type": "축제",
+              "venue": "중앙시장 내 화월통 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/71",
+              "start_date": "2026-08-14",
+              "end_date": "2026-12-31",
+              "status_as_of_date": "within_published_period",
+              "recurrence": {
+                "weekdays": [
+                  "금",
+                  "토"
+                ],
+                "start_time": "18:00",
+                "end_time": "22:00",
+                "timezone": "Asia/Seoul"
+              },
+              "scheduled_periods": [
+                {
+                  "start_date": "2026-08-14",
+                  "end_date": "2026-11-28",
+                  "source_url": "https://www.donggu.go.kr/dg/kor/article/noticeDataDept14/143002?pageIndex=1"
+                },
+                {
+                  "start_date": "2026-11-06",
+                  "end_date": "2026-12-31",
+                  "source_url": "https://daejeontour.co.kr/festival_djt/71"
+                }
+              ],
+              "closed_dates": [
+                "2026-09-25",
+                "2026-09-26"
+              ]
+            }
+          ],
+          "ranks": {}
+        },
+        {
+          "id": "T13",
+          "group": "no_match",
+          "question": "12월 26일 한화와 대청 스타즈 공식 야구 경기 몇 시에 시작해?",
+          "gold": [],
+          "no_match_reason": "simulated_only",
+          "evidence_ids": [
+            "sim-2026-hanwha-game-07"
+          ],
+          "note": "12월 26일 대청 스타즈 경기는 가상 일정에만 존재함.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-07",
+              "title": "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-12-26",
+              "end_date": "2026-12-26",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {}
+        },
+        {
+          "id": "T14",
+          "group": "no_match",
+          "question": "12월 5일 도룡동 은하수 딸기 축제 일정 알려줘.",
+          "gold": [],
+          "no_match_reason": "out_of_corpus",
+          "evidence_ids": [],
+          "note": "해당 명칭과 조건의 행사 문서 없음.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [],
+          "ranks": {}
+        }
+      ]
+    },
+    "window-96-0": {
+      "split": "test",
+      "label_version": 2,
+      "as_of": "2026-11-19T12:00:00+09:00",
+      "case_hash": "62be2fdab79d7e4a369ef27d41e8a13bf6a518591aaa5b39e23dbd971644f963",
+      "corpus_hashes": {
+        "daejeon_events_hanwha_2026_2027_rag.json": "b3e232236d719c0c0df5ac4875c7305fdbc89daa3ac63905a94172aa00dea4fd",
+        "daejeon_events_hanwha_2026_yearend_simulated_rag.json": "79d0699e43270385a0aae060297208580c9567f4208ff0d079cf6b83248ad4f7"
+      },
+      "questions": 14,
+      "positive_questions": 10,
+      "metrics": {
+        "1": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 0.95,
+          "mrr": 1.0,
+          "full_hits": 9
+        },
+        "3": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "full_hits": 10
+        },
+        "5": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "full_hits": 10
+        }
+      },
+      "groups": {
+        "official": {
+          "1": {
+            "hits": 7,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 7
+          },
+          "3": {
+            "hits": 7,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 7
+          },
+          "5": {
+            "hits": 7,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 7
+          }
+        },
+        "simulated": {
+          "1": {
+            "hits": 2,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 2
+          },
+          "3": {
+            "hits": 2,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 2
+          },
+          "5": {
+            "hits": 2,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 2
+          }
+        },
+        "multiple": {
+          "1": {
+            "hits": 1,
+            "hit_rate": 1.0,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "full_hits": 0
+          },
+          "3": {
+            "hits": 1,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 1
+          },
+          "5": {
+            "hits": 1,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 1
+          }
+        }
+      },
+      "no_match": {
+        "correct_empty": 4,
+        "questions": 4
+      },
+      "rows": [
+        {
+          "id": "T01",
+          "group": "official",
+          "question": "올해 유성온천 문화축제 행사는 어디에서 열렸어?",
+          "gold": [
+            "daejeon-2026-tour-32"
+          ],
+          "reference_answer": "유림공원 일원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-32",
+              "quote": "개최 장소 유림공원 일원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-32",
+            "daejeon-2026-tour-59",
+            "daejeon-2026-official-fb895dc14395"
+          ],
+          "retrieved_titles": [
+            "2026 유성온천문화축제",
+            "2026 유성온천 크리스마스축제",
+            "제15회 김호연재 문화축제"
+          ],
+          "gold_titles": [
+            "2026 유성온천문화축제"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-32",
+              "title": "2026 유성온천문화축제",
+              "event_type": "축제",
+              "venue": "유림공원 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/32",
+              "start_date": "2026-05-08",
+              "end_date": "2026-05-10",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-32": 1
+          }
+        },
+        {
+          "id": "T02",
+          "group": "official",
+          "question": "5월 30일 대청호 장미 전시회 행사 장소가 어디야?",
+          "gold": [
+            "daejeon-2026-tour-36"
+          ],
+          "reference_answer": "대청호자연생태관과 대청호자연수변공원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-36",
+              "quote": "개최 장소 대청호자연생태관&대청호자연수변공원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-36"
+          ],
+          "retrieved_titles": [
+            "제3회 대청호 장미전시회"
+          ],
+          "gold_titles": [
+            "제3회 대청호 장미전시회"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-36",
+              "title": "제3회 대청호 장미전시회",
+              "event_type": "행사",
+              "venue": "대청호자연생태관&대청호자연수변공원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/36",
+              "start_date": "2026-05-23",
+              "end_date": "2026-05-31",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-36": 1
+          }
+        },
+        {
+          "id": "T03",
+          "group": "official",
+          "question": "10월 10일 대전 동구동락축제 장소는?",
+          "gold": [
+            "daejeon-2026-tour-45"
+          ],
+          "reference_answer": "소제동 동광장로 및 대동천 일원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-45",
+              "quote": "개최 장소 소제동 동광장로 및 대동천 일원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-45"
+          ],
+          "retrieved_titles": [
+            "2026 제4회 대전 동구동락 축제"
+          ],
+          "gold_titles": [
+            "2026 제4회 대전 동구동락 축제"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-45",
+              "title": "2026 제4회 대전 동구동락 축제",
+              "event_type": "축제",
+              "venue": "소제동 동광장로 및 대동천 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/45",
+              "start_date": "2026-10-09",
+              "end_date": "2026-10-11",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-45": 1
+          }
+        },
+        {
+          "id": "T04",
+          "group": "official",
+          "question": "9월 18일 박물관 미술관 박람회 행사가 열린 곳은?",
+          "gold": [
+            "daejeon-2026-tour-51"
+          ],
+          "reference_answer": "DCC 대전컨벤션센터.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-51",
+              "quote": "개최 장소 DCC대전컨벤션센터."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-51"
+          ],
+          "retrieved_titles": [
+            "2026 박물관 ·미술관 박람회"
+          ],
+          "gold_titles": [
+            "2026 박물관 ·미술관 박람회"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-51",
+              "title": "2026 박물관 ·미술관 박람회",
+              "event_type": "행사",
+              "venue": "DCC대전컨벤션센터",
+              "source_url": "https://daejeontour.co.kr/festival_djt/51",
+              "start_date": "2026-09-18",
+              "end_date": "2026-09-19",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-51": 1
+          }
+        },
+        {
+          "id": "T05",
+          "group": "official",
+          "question": "DDF는 어디서 열려?",
+          "gold": [
+            "daejeon-2026-tour-58"
+          ],
+          "reference_answer": "한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-58",
+              "quote": "개최 장소 한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-58"
+          ],
+          "retrieved_titles": [
+            "2026 대전디자인페스타(DDF)"
+          ],
+          "gold_titles": [
+            "2026 대전디자인페스타(DDF)"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-58",
+              "title": "2026 대전디자인페스타(DDF)",
+              "event_type": "행사",
+              "venue": "한남대학교 캠퍼스혁신파크 A·B동 1층 홀 및 미디어실",
+              "source_url": "https://daejeontour.co.kr/festival_djt/58",
+              "start_date": "2026-12-03",
+              "end_date": "2026-12-05",
+              "status_as_of_date": "upcoming"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-58": 1
+          }
+        },
+        {
+          "id": "T06",
+          "group": "official",
+          "question": "6월 23일 한화랑 두산 야구 경기 몇 시 시작이야?",
+          "gold": [
+            "kbo-20260623obhh0"
+          ],
+          "reference_answer": "18시 30분.",
+          "reference_evidence": [
+            {
+              "id": "kbo-20260623obhh0",
+              "quote": "2026 KBO 정규시즌 한화 이글스 대전 홈경기. 상대 팀 두산 베어스. 장소 대전 한화생명 볼파크, 대전광역시 중구 대종로 373 (부사동). 한국시간 2026-06-23 18:30 시작으로 편성된 경기입니다. 경기 결과 한화 3, 두산 베어스 2. KBO 기록상 실제 경기 시간은 18:30~21:35, 관중은 17,000명입니다."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "kbo-20260623obhh0"
+          ],
+          "retrieved_titles": [
+            "2026-06-23 한화 이글스 vs 두산 베어스 대전 홈경기"
+          ],
+          "gold_titles": [
+            "2026-06-23 한화 이글스 vs 두산 베어스 대전 홈경기"
+          ],
+          "label_evidence": [
+            {
+              "id": "kbo-20260623obhh0",
+              "title": "2026-06-23 한화 이글스 vs 두산 베어스 대전 홈경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": "https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260623&gameId=20260623OBHH0&section=REVIEW",
+              "start_date": "2026-06-23",
+              "end_date": "2026-06-23",
+              "planned_start_date": null,
+              "status": "completed",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "kbo-20260623obhh0": 1
+          }
+        },
+        {
+          "id": "T07",
+          "group": "official",
+          "question": "8월 29일 유성 재즈 맥주 축제 어디서 했어?",
+          "gold": [
+            "daejeon-2026-tour-40"
+          ],
+          "reference_answer": "유림공원 일원.",
+          "reference_evidence": [
+            {
+              "id": "daejeon-2026-tour-40",
+              "quote": "개최 장소 유림공원 일원."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "daejeon-2026-tour-40"
+          ],
+          "retrieved_titles": [
+            "2026 유성 재즈 & 맥주 페스타"
+          ],
+          "gold_titles": [
+            "2026 유성 재즈 & 맥주 페스타"
+          ],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-40",
+              "title": "2026 유성 재즈 & 맥주 페스타",
+              "event_type": "축제",
+              "venue": "유림공원 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/40",
+              "start_date": "2026-08-28",
+              "end_date": "2026-08-30",
+              "status_as_of_date": "past"
+            }
+          ],
+          "ranks": {
+            "daejeon-2026-tour-40": 1
+          }
+        },
+        {
+          "id": "T08",
+          "group": "simulated",
+          "question": "12월 4일 가상 겨울 창작 마켓 행사 장소는?",
+          "gold": [
+            "sim-2026-daejeon-event-05"
+          ],
+          "reference_answer": "가상 일정으로 대전컨벤션센터 제2전시장.",
+          "reference_evidence": [
+            {
+              "id": "sim-2026-daejeon-event-05",
+              "quote": "가상 일정 2026-12-04 14:00~19:00, 한국시간. 장소 대전컨벤션센터 제2전시장. 위도 36.3753593084152, 경도 127.389385333035."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "sim-2026-daejeon-event-05"
+          ],
+          "retrieved_titles": [
+            "[가상·시연용] 대전 겨울 창작 마켓"
+          ],
+          "gold_titles": [
+            "[가상·시연용] 대전 겨울 창작 마켓"
+          ],
+          "label_evidence": [
+            {
+              "id": "sim-2026-daejeon-event-05",
+              "title": "[가상·시연용] 대전 겨울 창작 마켓",
+              "event_type": "행사",
+              "venue": "대전컨벤션센터 제2전시장",
+              "source_url": null,
+              "start_date": "2026-12-04",
+              "end_date": "2026-12-04",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {
+            "sim-2026-daejeon-event-05": 1
+          }
+        },
+        {
+          "id": "T09",
+          "group": "simulated",
+          "question": "11월 28일 시연 한화 갑천 베어스 야구 시작은 몇 시야?",
+          "gold": [
+            "sim-2026-hanwha-game-02"
+          ],
+          "reference_answer": "가상 경기로 15시 시작.",
+          "reference_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-02",
+              "quote": "가상 일정 2026-11-28 15:00~18:15, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "sim-2026-hanwha-game-02"
+          ],
+          "retrieved_titles": [
+            "[가상·시연용] 한화 이글스 vs 갑천 베어스 연말 시범경기"
+          ],
+          "gold_titles": [
+            "[가상·시연용] 한화 이글스 vs 갑천 베어스 연말 시범경기"
+          ],
+          "label_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-02",
+              "title": "[가상·시연용] 한화 이글스 vs 갑천 베어스 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-11-28",
+              "end_date": "2026-11-28",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {
+            "sim-2026-hanwha-game-02": 1
+          }
+        },
+        {
+          "id": "T10",
+          "group": "multiple",
+          "question": "다가오는 한화 대청 스타즈 가상 경기 목록 알려줘.",
+          "gold": [
+            "sim-2026-hanwha-game-03",
+            "sim-2026-hanwha-game-07"
+          ],
+          "reference_answer": "가상 대전 홈경기는 12월 5일과 26일, 두 경기 모두 14시 시작.",
+          "reference_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-03",
+              "quote": "가상 일정 2026-12-05 14:00~16:50, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+            },
+            {
+              "id": "sim-2026-hanwha-game-07",
+              "quote": "가상 일정 2026-12-26 14:00~17:15, 한국시간. 장소 대전 한화생명 볼파크. 위도 36.316298, 경도 127.431138."
+            }
+          ],
+          "searched": true,
+          "retrieved": [
+            "sim-2026-hanwha-game-03",
+            "sim-2026-hanwha-game-07"
+          ],
+          "retrieved_titles": [
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기"
+          ],
+          "gold_titles": [
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+            "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기"
+          ],
+          "label_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-03",
+              "title": "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-12-05",
+              "end_date": "2026-12-05",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            },
+            {
+              "id": "sim-2026-hanwha-game-07",
+              "title": "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-12-26",
+              "end_date": "2026-12-26",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {
+            "sim-2026-hanwha-game-03": 1,
+            "sim-2026-hanwha-game-07": 2
+          }
+        },
+        {
+          "id": "T11",
+          "group": "no_match",
+          "question": "4월 4일 대덕 물빛 축제 어디서 해?",
+          "gold": [],
+          "no_match_reason": "cancelled",
+          "evidence_ids": [
+            "daejeon-2026-daedeok-mulbit-spring"
+          ],
+          "note": "4월 4~18일로 계획했던 행사가 취소됨.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-daedeok-mulbit-spring",
+              "title": "2026 대덕물빛축제(대청호대덕뮤직페스티벌)",
+              "event_type": "축제",
+              "venue": "대청공원 일원(당초 계획)",
+              "source_url": "https://blog.naver.com/daedeokgu/224226740471",
+              "start_date": null,
+              "end_date": null,
+              "planned_start_date": "2026-04-04",
+              "status": "cancelled",
+              "status_as_of_date": "cancelled"
+            }
+          ],
+          "ranks": {}
+        },
+        {
+          "id": "T12",
+          "group": "no_match",
+          "question": "9월 26일 토토즐 푸드페스타 야시장 몇 시에 열어?",
+          "gold": [],
+          "no_match_reason": "closed_date",
+          "evidence_ids": [
+            "daejeon-2026-tour-71"
+          ],
+          "note": "9월 26일은 야시장 문서에 기록된 휴장일.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [
+            {
+              "id": "daejeon-2026-tour-71",
+              "title": "토토즐 푸드페스타 야시장",
+              "event_type": "축제",
+              "venue": "중앙시장 내 화월통 일원",
+              "source_url": "https://daejeontour.co.kr/festival_djt/71",
+              "start_date": "2026-08-14",
+              "end_date": "2026-12-31",
+              "status_as_of_date": "within_published_period",
+              "recurrence": {
+                "weekdays": [
+                  "금",
+                  "토"
+                ],
+                "start_time": "18:00",
+                "end_time": "22:00",
+                "timezone": "Asia/Seoul"
+              },
+              "scheduled_periods": [
+                {
+                  "start_date": "2026-08-14",
+                  "end_date": "2026-11-28",
+                  "source_url": "https://www.donggu.go.kr/dg/kor/article/noticeDataDept14/143002?pageIndex=1"
+                },
+                {
+                  "start_date": "2026-11-06",
+                  "end_date": "2026-12-31",
+                  "source_url": "https://daejeontour.co.kr/festival_djt/71"
+                }
+              ],
+              "closed_dates": [
+                "2026-09-25",
+                "2026-09-26"
+              ]
+            }
+          ],
+          "ranks": {}
+        },
+        {
+          "id": "T13",
+          "group": "no_match",
+          "question": "12월 26일 한화와 대청 스타즈 공식 야구 경기 몇 시에 시작해?",
+          "gold": [],
+          "no_match_reason": "simulated_only",
+          "evidence_ids": [
+            "sim-2026-hanwha-game-07"
+          ],
+          "note": "12월 26일 대청 스타즈 경기는 가상 일정에만 존재함.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [
+            {
+              "id": "sim-2026-hanwha-game-07",
+              "title": "[가상·시연용] 한화 이글스 vs 대청 스타즈 연말 시범경기",
+              "event_type": "프로야구",
+              "venue": "대전 한화생명 볼파크",
+              "source_url": null,
+              "start_date": "2026-12-26",
+              "end_date": "2026-12-26",
+              "status_as_of_date": "simulated",
+              "is_synthetic": true
+            }
+          ],
+          "ranks": {}
+        },
+        {
+          "id": "T14",
+          "group": "no_match",
+          "question": "12월 5일 도룡동 은하수 딸기 축제 일정 알려줘.",
+          "gold": [],
+          "no_match_reason": "out_of_corpus",
+          "evidence_ids": [],
+          "note": "해당 명칭과 조건의 행사 문서 없음.",
+          "reference_answer": "수집된 문서에서 조건에 맞는 실제 일정을 확인할 수 없습니다.",
+          "searched": true,
+          "retrieved": [],
+          "retrieved_titles": [],
+          "gold_titles": [],
+          "label_evidence": [],
+          "ranks": {}
+        }
+      ]
+    }
+  }
+}

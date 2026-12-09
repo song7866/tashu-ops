@@ -1,0 +1,527 @@
+{
+  "as_of": "2026-11-19T12:00:00+09:00",
+  "development": {
+    "questions": 32,
+    "chosen": [
+      [
+        2,
+        4
+      ],
+      0.18
+    ],
+    "tuning": [
+      {
+        "config": [
+          [
+            2,
+            4
+          ],
+          0.18
+        ],
+        "recall": 1.0,
+        "mrr": 1.0,
+        "no_match": {
+          "correct_empty": 6,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            2,
+            4
+          ],
+          0.1
+        ],
+        "recall": 1.0,
+        "mrr": 1.0,
+        "no_match": {
+          "correct_empty": 5,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            2,
+            4
+          ],
+          0.25
+        ],
+        "recall": 0.9807692307692307,
+        "mrr": 1.0,
+        "no_match": {
+          "correct_empty": 6,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            2,
+            3
+          ],
+          0.18
+        ],
+        "recall": 1.0,
+        "mrr": 1.0,
+        "no_match": {
+          "correct_empty": 5,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            2,
+            3
+          ],
+          0.1
+        ],
+        "recall": 1.0,
+        "mrr": 1.0,
+        "no_match": {
+          "correct_empty": 5,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            2,
+            3
+          ],
+          0.25
+        ],
+        "recall": 0.9807692307692307,
+        "mrr": 1.0,
+        "no_match": {
+          "correct_empty": 6,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            3,
+            5
+          ],
+          0.18
+        ],
+        "recall": 0.9423076923076923,
+        "mrr": 0.9615384615384616,
+        "no_match": {
+          "correct_empty": 6,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            3,
+            5
+          ],
+          0.1
+        ],
+        "recall": 1.0,
+        "mrr": 1.0,
+        "no_match": {
+          "correct_empty": 6,
+          "questions": 6
+        }
+      },
+      {
+        "config": [
+          [
+            3,
+            5
+          ],
+          0.25
+        ],
+        "recall": 0.8846153846153846,
+        "mrr": 0.8846153846153846,
+        "no_match": {
+          "correct_empty": 6,
+          "questions": 6
+        }
+      }
+    ],
+    "fixed": {
+      "relative_score": 0.6,
+      "result_limit": 12
+    }
+  },
+  "test": {
+    "questions": 60,
+    "positive_questions": 45,
+    "case_hash": "8eb0a10f99e3311fdcd52142bad01e38400488a9f3829bfac0a91c32d03d41cb",
+    "corpus_hashes": {
+      "daejeon_events_hanwha_2026_2027_rag.json": "b3e232236d719c0c0df5ac4875c7305fdbc89daa3ac63905a94172aa00dea4fd",
+      "daejeon_events_hanwha_2026_yearend_simulated_rag.json": "79d0699e43270385a0aae060297208580c9567f4208ff0d079cf6b83248ad4f7"
+    },
+    "composition": [
+      {
+        "label": "공식 행사",
+        "questions": 24
+      },
+      {
+        "label": "공식 야구",
+        "questions": 8
+      },
+      {
+        "label": "가상 일정",
+        "questions": 8
+      },
+      {
+        "label": "복수 일정",
+        "questions": 5
+      },
+      {
+        "label": "일정 없음",
+        "questions": 15
+      }
+    ],
+    "baseline": {
+      "metrics": {
+        "1": {
+          "hits": 25,
+          "hit_rate": 0.5555555555555556,
+          "recall": 0.5333333333333333,
+          "mrr": 0.5555555555555556,
+          "full_hits": 23
+        },
+        "3": {
+          "hits": 30,
+          "hit_rate": 0.6666666666666666,
+          "recall": 0.6555555555555556,
+          "mrr": 0.6037037037037037,
+          "full_hits": 29
+        },
+        "5": {
+          "hits": 33,
+          "hit_rate": 0.7333333333333333,
+          "recall": 0.7222222222222222,
+          "mrr": 0.6181481481481481,
+          "full_hits": 32
+        }
+      },
+      "no_match": {
+        "correct_empty": 9,
+        "questions": 15
+      }
+    },
+    "final": {
+      "metrics": {
+        "1": {
+          "hits": 38,
+          "hit_rate": 0.8444444444444444,
+          "recall": 0.7888888888888889,
+          "mrr": 0.8444444444444444,
+          "full_hits": 33
+        },
+        "3": {
+          "hits": 38,
+          "hit_rate": 0.8444444444444444,
+          "recall": 0.8222222222222222,
+          "mrr": 0.8444444444444444,
+          "full_hits": 36
+        },
+        "5": {
+          "hits": 38,
+          "hit_rate": 0.8444444444444444,
+          "recall": 0.8222222222222222,
+          "mrr": 0.8444444444444444,
+          "full_hits": 36
+        }
+      },
+      "no_match": {
+        "correct_empty": 15,
+        "questions": 15
+      },
+      "groups": {
+        "official": {
+          "1": {
+            "hits": 25,
+            "hit_rate": 0.78125,
+            "recall": 0.78125,
+            "mrr": 0.78125,
+            "full_hits": 25
+          },
+          "3": {
+            "hits": 25,
+            "hit_rate": 0.78125,
+            "recall": 0.78125,
+            "mrr": 0.78125,
+            "full_hits": 25
+          },
+          "5": {
+            "hits": 25,
+            "hit_rate": 0.78125,
+            "recall": 0.78125,
+            "mrr": 0.78125,
+            "full_hits": 25
+          }
+        },
+        "simulated": {
+          "1": {
+            "hits": 8,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 8
+          },
+          "3": {
+            "hits": 8,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 8
+          },
+          "5": {
+            "hits": 8,
+            "hit_rate": 1.0,
+            "recall": 1.0,
+            "mrr": 1.0,
+            "full_hits": 8
+          }
+        },
+        "multiple": {
+          "1": {
+            "hits": 5,
+            "hit_rate": 1.0,
+            "recall": 0.5,
+            "mrr": 1.0,
+            "full_hits": 0
+          },
+          "3": {
+            "hits": 5,
+            "hit_rate": 1.0,
+            "recall": 0.8,
+            "mrr": 1.0,
+            "full_hits": 3
+          },
+          "5": {
+            "hits": 5,
+            "hit_rate": 1.0,
+            "recall": 0.8,
+            "mrr": 1.0,
+            "full_hits": 3
+          }
+        }
+      }
+    }
+  },
+  "quality": {
+    "model": "qwen3:4b-instruct",
+    "screen": {
+      "correct": 51,
+      "total": 60
+    },
+    "screen_failures": [
+      "E07",
+      "E08",
+      "E16",
+      "E19",
+      "E23",
+      "E24",
+      "E28",
+      "E41",
+      "E42"
+    ],
+    "faithfulness": {
+      "correct": 38,
+      "total": 38
+    },
+    "simulation": {
+      "correct": 8,
+      "total": 8
+    },
+    "simulation_in_summary": 6
+  },
+  "examples": [
+    {
+      "title": "E16 · “9월 11일 대전 중구 야행은 어디서 했어?”",
+      "note": "공식 행사 문서에 장소가 있었지만, 이 문장을 행사 검색으로 분류하지 못해 검색이 실행되지 않았습니다."
+    },
+    {
+      "title": "E28 · “6월 10일 한화랑 기아 경기 몇 시부터 했어?”",
+      "note": "행사 검색은 실행됐지만 KIA 타이거즈 경기 문서를 찾지 못했습니다. 문서에 기록된 실제 시작 시각은 18:30입니다."
+    },
+    {
+      "title": "E42 · “10월 24일 대전 북페어랑 서구 책축제 장소 둘 다 알려줘”",
+      "note": "서구 책축제만 나왔습니다. 정답 하나를 찾아 Hit@5는 성공했지만 이 문항의 Recall@5는 50%였습니다."
+    },
+    {
+      "title": "E36 · “12월 11일 가상 겨울 등불 산책은 몇 시에 시작해?”",
+      "note": "화면 일정 목록에 시작 시각 16:00과 가상 표시가 나왔습니다. LLM은 조회 출처와 가상 일정 여부를 안내했습니다.",
+      "quote": "행사 목록은 수집 문서에서 일정이 확인된 상태로, 가상 시연 일정이 포함되어 있습니다."
+    }
+  ],
+  "pilot": {
+    "questions": 14,
+    "positive_questions": 10,
+    "baseline": {
+      "metrics": {
+        "1": {
+          "hits": 3,
+          "hit_rate": 0.3,
+          "recall": 0.3,
+          "mrr": 0.3,
+          "full_hits": 3
+        },
+        "3": {
+          "hits": 6,
+          "hit_rate": 0.6,
+          "recall": 0.55,
+          "mrr": 0.4,
+          "full_hits": 5
+        },
+        "5": {
+          "hits": 7,
+          "hit_rate": 0.7,
+          "recall": 0.65,
+          "mrr": 0.425,
+          "full_hits": 6
+        }
+      },
+      "no_match": {
+        "correct_empty": 1,
+        "questions": 4
+      }
+    },
+    "final": {
+      "metrics": {
+        "1": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 0.95,
+          "mrr": 1.0,
+          "full_hits": 9
+        },
+        "3": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "full_hits": 10
+        },
+        "5": {
+          "hits": 10,
+          "hit_rate": 1.0,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "full_hits": 10
+        }
+      },
+      "no_match": {
+        "correct_empty": 4,
+        "questions": 4
+      }
+    },
+    "first_sparse_recall5": 0.9
+  },
+  "operations": {
+    "as_of": "2026-11-19T18:00:00+09:00",
+    "case_hash": "1baf83a83e1f1db33969d801672f82229004cd3d958c70c90511dfe8b07ce929",
+    "questions": 40,
+    "correct_tools": 37,
+    "correct_answers": 35,
+    "groups": [
+      {
+        "group": "history",
+        "label": "재고 스냅샷",
+        "questions": 6,
+        "correct_tools": 6,
+        "correct_answers": 6
+      },
+      {
+        "group": "activity",
+        "label": "이용·재고 변동",
+        "questions": 6,
+        "correct_tools": 5,
+        "correct_answers": 5
+      },
+      {
+        "group": "nearby",
+        "label": "주변 대여소",
+        "questions": 6,
+        "correct_tools": 5,
+        "correct_answers": 5
+      },
+      {
+        "group": "replenishment",
+        "label": "보충·수거 근거",
+        "questions": 6,
+        "correct_tools": 6,
+        "correct_answers": 5
+      },
+      {
+        "group": "plan",
+        "label": "재배치 작업",
+        "questions": 7,
+        "correct_tools": 6,
+        "correct_answers": 6
+      },
+      {
+        "group": "weather",
+        "label": "날씨 관측",
+        "questions": 5,
+        "correct_tools": 5,
+        "correct_answers": 5
+      },
+      {
+        "group": "briefing",
+        "label": "통합 브리핑",
+        "questions": 4,
+        "correct_tools": 4,
+        "correct_answers": 3
+      }
+    ],
+    "examples": [
+      {
+        "id": "O09",
+        "question": "오늘 대여 건수 전체 몇 건인지 알 수 있어?",
+        "note": "전체 대여 건수는 제공되지 않지만, 이 한계를 안내할 도구가 선택되지 않았습니다."
+      },
+      {
+        "id": "O16",
+        "question": "건양대에서 자전거 빌릴 곳 알려줘",
+        "note": "건양대를 기준으로 주변 대여소를 찾아야 하지만, 이름이 정확히 일치하는 한 곳의 재고 조회로 처리했습니다."
+      },
+      {
+        "id": "O22",
+        "question": "청림학사 대여소 60분 기준으로는 몇 대 보충해야 돼?",
+        "note": "질문의 60분을 반영하지 못해 화면에서 선택된 30분 기준의 5대를 보여줬습니다. 시나리오의 60분 보충량은 7대입니다."
+      },
+      {
+        "id": "O31",
+        "question": "병원 수거가 끝나면 바로 어디에 내려놔?",
+        "note": "현재 작업안의 다음 공급 위치를 물었지만 작업안 조회가 실행되지 않았습니다."
+      },
+      {
+        "id": "O32",
+        "question": "현재 대전 기온을 알려줘",
+        "note": "서버는 기온 7.2℃를 표시했지만 생성 안내가 기온 정보가 부족하다고 답했습니다."
+      },
+      {
+        "id": "O37",
+        "question": "오늘 브리핑 해줘. 행사랑 날씨, 진행 작업을 한꺼번에 보고 싶어",
+        "note": "날씨와 작업안은 조회됐지만 복합 질문의 행사 검색이 빈 결과를 냈습니다. 브리핑 버튼에서는 같은 날의 행사 일정이 표시됐습니다."
+      }
+    ],
+    "with_llm": {
+      "model": "qwen3:4b-instruct",
+      "generated": 13,
+      "conflicts": [
+        "O03",
+        "O20",
+        "O24",
+        "O27",
+        "O32",
+        "O33",
+        "O37"
+      ],
+      "correct_answers": 29
+    }
+  }
+}
